@@ -12,6 +12,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#161310">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e1a15'/%3E%3Cpath d='M8 9h16v11h-9l-5 5v-5H8z' fill='none' stroke='%23e0a05f' stroke-width='3'/%3E%3C/svg%3E">
 {% seo %}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,8 +25,10 @@
 <a class="skip" href="#content">Ir al contenido</a>
 <div id="bar"></div>
 <header class="top" lang="es">
-  {%- if track %}
+  {%- if track or site.reader.single %}
   <button id="burger" class="sq" aria-label="Lecciones" aria-expanded="false">☰</button>
+  {%- endif %}
+  {%- if track %}
   <a id="back" href="{{ '/' | relative_url }}">← {{ site.reader.back }}</a>
   {%- endif %}
   <a id="home" href="{{ '/' | relative_url }}">{{ site.reader.home }}</a>
@@ -34,16 +37,21 @@
   <button id="less" class="sq" aria-label="Letra más pequeña">A−</button>
   <button id="more" class="sq" aria-label="Letra más grande">A+</button>
 </header>
-{%- if track %}
-<div class="read">
+{%- comment -%} The home of a single course is also its index, so it gets the sidebar too. {%- endcomment -%}
+{%- if track or site.reader.single %}
+<div class="read{% unless track %} home{% endunless %}">
   <nav id="nav" lang="es" aria-label="Lecciones"><h2><a href="{% if site.reader.single %}{{ '/' | relative_url }}{% else %}{{ '/' | append: track | append: '/' | relative_url }}{% endif %}">{% if site.reader.single %}{{ site.reader.home }}{% else %}{{ track }}{% endif %}</a></h2><div id="progress"></div><div id="lessons" lang="{{ site.lang }}"></div></nav>
-  <main id="content">
+  <main id="content"{% unless track %} class="hub"{% endunless %}>
     <article>
 {{ body }}
     </article>
+    {%- if track %}
     <div id="end" lang="es"></div>
+    {%- endif %}
   </main>
+  {%- if track %}
   <aside lang="es"><div id="toc"></div></aside>
+  {%- endif %}
 </div>
 {%- else %}
 <main id="content" class="hub"><article>

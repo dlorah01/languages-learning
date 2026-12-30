@@ -50,7 +50,7 @@ Lessons stay plain Markdown. Don't put styling, scripts or layout HTML in them; 
 | Questions + an answer key at the end | Review cards with "Lo sabía / A repasar" (see below) |
 | ` ```text ` | A reading or dialogue, in normal type |
 | ` ``` ` without a language | Fixed-width block, for aligned forms or schemes |
-| ` ```mermaid ` | Dark diagram with zoom. Don't set colors in it |
+| ` ```mermaid ` | Diagram with zoom, drawn in the current theme. Don't set colors in it |
 | A single line break | A line break (`hard_wrap: true`), so don't wrap prose by hand |
 | A numbered list that continues a count (starts at 9) | Needs `{: start="9"}` on the line right after its last item; otherwise it shows from 1 |
 
