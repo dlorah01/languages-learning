@@ -308,7 +308,7 @@ Respect copyright: use legitimate sources for works still protected.
 5. What does *un incipit* mean?
 6. Why read Camus before Daoud's *Meursault, contre-enquête*?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Because difficulty depends on syntax, tenses, lexicon, register, variation, structure, and cultural knowledge. 2. The *passé simple*; learn to recognize its forms, not necessarily to use them. 3. E.g., Québec (Gabrielle Roy), Senegal (Mariama Bâ), Martinique (Césaire/Chamoiseau), Algeria (Assia Djebar), Belgium (Simenon). 4. E.g., don't look up every word; use audiobook plus text; keep a journal; track characters; read a page aloud. 5. The opening lines of a work. 6. Daoud's novel responds directly to Camus's *L'Étranger*, so knowing Camus enriches it.

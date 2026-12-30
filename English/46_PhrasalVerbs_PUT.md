@@ -364,6 +364,7 @@ Learn them in pairs: opposites cement meaning.
 14. I put his anger for stress.
 15. Put me a coffee, please.
 16. She put on it.
+{: start="11"}
 
 **C. Pronoun placement — rewrite using a pronoun**
 17. Put on your hat. → ___
@@ -371,21 +372,25 @@ Learn them in pairs: opposites cement meaning.
 19. She put away the dishes. → ___
 20. They put up the new sign. → ___
 21. I can't put up with the noise. → ___ (Does the pronoun go in the middle?)
+{: start="17"}
 
 **D. Choose the meaning of *put off***
 22. "The meeting was put off until next week." → a) discouraged b) postponed c) extinguished d) removed
 23. "The smell put me off my dinner." → a) discouraged b) postponed c) extinguished d) removed
+{: start="22"}
 
 **E. Register upgrade — replace with a formal verb**
 24. We can't put up with this delay. →
 25. She put forward a new idea. →
 26. They put off the launch. →
 27. The firefighters put out the blaze. →
+{: start="24"}
 
 **F. Three-part verbs — complete**
 28. I'd put his behavior ___ ___ stress.
 29. Who ___ you ___ ___ this? (instigated)
 30. I can't ___ ___ ___ his arrogance any more.
+{: start="28"}
 
 *(Answers at the end.)*
 
@@ -453,6 +458,7 @@ You: "Honestly, I **put it off** because I wasn't sure what to say. I put it dow
 14. *I put his anger down to stress.*
 15. *Could I have a coffee, please?* (not *put me*)
 16. *She put it on.*
+{: start="11"}
 
 **C.**
 17. Put it on.
@@ -460,6 +466,7 @@ You: "Honestly, I **put it off** because I wasn't sure what to say. I put it dow
 19. She put them away.
 20. They put it up.
 21. *I can't put up with it.* The pronoun goes after the whole unit, not in the middle.
+{: start="17"}
 
 **D.** 22. b 23. a
 
@@ -468,11 +475,13 @@ You: "Honestly, I **put it off** because I wasn't sure what to say. I put it dow
 25. She **proposed** a new idea.
 26. They **postponed** the launch.
 27. The firefighters **extinguished** the blaze.
+{: start="24"}
 
 **F.**
 28. down to
 29. put / up to
 30. put up with
+{: start="28"}
 
 **Mini Quiz**
 1. Three-part: *put up with, put down to, put up to*. *Put up with* is inseparable.

@@ -149,10 +149,12 @@ Running every past-modal sentence through this single filter question resolves t
 **B. Could have vs. was able to — choose the one matching the intended fact**
 5. Intended: he DID finish on time. "He ___ finish on time."
 6. Intended: he did NOT finish on time, though it was theoretically possible. "He ___ finished on time (if he'd started earlier)."
+{: start="5"}
 
 **C. Fix the error**
 7. "If I had known, I must have told you." (intended: hypothetical result, not deduction)
 8. "I should have go earlier."
+{: start="7"}
 
 *(Answers at the end.)*
 

@@ -159,6 +159,7 @@ For "were": **"If I were you" is a fixed, extremely frequent chunk** (Lesson 3's
 5. "I hope that she be successful." (fix if needed)
 6. "If I was taller, I would play basketball." (fix if needed)
 7. "She suggested that he leaves earlier." (fix if needed)
+{: start="5"}
 
 *(Answers at the end.)*
 

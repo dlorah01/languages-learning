@@ -328,7 +328,7 @@ Think of administration as a board game: the **rules are written** (look for the
 5. What does *à défaut de* mean and why is it important in an official letter?
 6. What is the difference between *un bail* and *un loyer*?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *Pièces jointes* (enclosures/attachments). 2. *Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.* 3. A receipt proving you have filed an application. 4. *Quels sont les documents à fournir ?* / *Pourriez-vous m'indiquer la liste des pièces à fournir ?* 5. "Failing / in the absence of"; it signals consequences if you do not act by a certain point. 6. *Un bail* = the lease contract; *un loyer* = the rent.

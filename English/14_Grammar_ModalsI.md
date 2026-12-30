@@ -162,10 +162,12 @@ No major structural differences for these specific modals between American and B
 4. "I could finish the marathon last year." (specific achievement)
 5. "I will can attend the meeting."
 6. "Do you can drive?"
+{: start="4"}
 
 **C. Choose can/could/may/might based on context**
 7. "___ I ask you a question?" (polite, slightly formal)
 8. "He ___ be at the gym — he usually goes on Tuesdays." (moderate possibility)
+{: start="7"}
 
 *(Answers at the end.)*
 

@@ -285,7 +285,7 @@ Expressions for discussing abstract topics (see also Lesson 89):
 5. What does *autrui* mean, and what is special about its grammar?
 6. Why is *sensible* a false friend?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. It introduces a new premise or step ("now," "yet") that moves the reasoning forward; it is not "gold." 2. *Le fait de remettre l'autorité en question.* 3. *Entendons par X…; On appelle X…; X désigne…; c'est-à-dire…* 4. La dissertation and l'explication de texte. 5. It means "other people, others" in general; it has no article, does not take a plural form, and is used mainly as a complement (*respecter autrui*). 6. It means "sensitive," not "sensible" (which is *sensé* or *raisonnable*).

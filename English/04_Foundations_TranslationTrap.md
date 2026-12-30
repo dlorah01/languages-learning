@@ -133,6 +133,7 @@ A subtle but real symptom: translated sentences often get **Spanish sentence-lev
 **B. Spot the calque and fix it**
 4. "We need to take in count all the options."
 5. "At the end, everything worked well." (fine, but a native speaker often prefers a specific chunk here — what is it, for wrapping up a narrative?)
+{: start="4"}
 
 *(Answers at the end.)*
 

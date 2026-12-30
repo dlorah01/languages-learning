@@ -613,24 +613,30 @@ Every Friday, record 2 minutes on the same topic. Compare with the first week: f
 
 **B. Circumlocution.** Describe each without saying the word (use a formula from 2.5):
 6. colander 7. stapler 8. screwdriver 9. umbrella 10. charger 11. suitcase 12. receipt 13. awkward
+{: start="6"}
 
 **C. Self-correction.** Rewrite each with a smooth correction:
 14. "We'll meet on Monday." (should be Tuesday) 15. "It costs fifty dollars." (should be fifteen) 16. "He's my friend." (should be my colleague) 17. "I have two brothers." (should be three)
+{: start="14"}
 
 **D. Answer-first.** Answer in three sentences (answer, because, example):
 18. Do you prefer working alone or in a team? 19. What's your favorite season? 20. Is it better to rent or buy a home?
+{: start="18"}
 
 **E. Error correction**
 21. "I don't find the word." 22. "What means 'to blank'?" 23. "Let me to think." 24. "How do you call this in English?" 25. "I forgot the word." (searching for it now) 26. "Sorry for my bad English." (said to excuse every sentence; what's a better strategy?)
+{: start="21"}
 
 **F. Register.** Which stalling phrase is better for each context?
 27. A job interview: (a) *Hmm, wait, wait.* (b) *That's a great question; let me gather my thoughts.*
 28. A chat with friends: (a) *Hang on, let me think.* (b) *Please allow me a moment of reflection.*
 29. A phone call with a client: (a) *One moment, please. Let me check that for you.* (b) *Ehhh... este...*
+{: start="27"}
 
 **G. Rewrite simpler.** Make each clear and short:
 30. "If I would have known about the problem before, then I would have been able to prepare it better."
 31. "The thing that happened is that the person that I talked about, he doesn't want to continue with the project."
+{: start="30"}
 
 **H. 60-second talk.** Choose a topic (your job, a trip, your city). Speak for 60 seconds using at least two stalling phrases, one self-correction, and one circumlocution. Record and check.
 

@@ -413,6 +413,7 @@ Review on days 1, 3, 7, 14, 30. Say the sentence aloud each time.
 13. The company ___ bankrupt last year.
 14. Dreams can ___ true.
 15. Can I ___ over to your place this evening? (the listener lives there)
+{: start="11"}
 
 **C. Fix the mistake**
 16. I went to home early.
@@ -422,22 +423,26 @@ Review on days 1, 3, 7, 14, 30. Say the sentence aloud each time.
 20. He comes across confident.
 21. The film goes out in July.
 22. It comes down to decide.
+{: start="16"}
 
 **D. Choose the meaning of *go off***
 23. "The milk has gone off." → a) exploded b) spoiled c) left d) rang
 24. "The alarm went off." → a) exploded b) spoiled c) left d) rang
+{: start="23"}
 
 **E. Register upgrade — replace with a formal verb**
 25. We came up with a new strategy. →
 26. She went through the report carefully. →
 27. The company went under. →
 28. The building plans came about last year. →
+{: start="25"}
 
 **F. Three-part verbs — complete**
 29. He couldn't go ___ ___ the plan, so he cancelled.
 30. I think I'm coming ___ ___ the flu.
 31. She never goes ___ ___ her promises.
 32. How's the project coming ___? (progress)
+{: start="29"}
 
 *(Answers at the end.)*
 
@@ -505,6 +510,7 @@ You: "I think it comes down to timing. I came across a cheaper supplier last wee
 
 **B.**
 11. coming 12. goes 13. went 14. come 15. come
+{: start="11"}
 
 **C.**
 16. *I went home early.*
@@ -514,6 +520,7 @@ You: "I think it comes down to timing. I came across a cheaper supplier last wee
 20. *He comes across as confident.*
 21. *The film comes out in July.*
 22. *It comes down to deciding.* / *It comes down to a decision.*
+{: start="16"}
 
 **D.** 23. b 24. d
 
@@ -522,12 +529,14 @@ You: "I think it comes down to timing. I came across a cheaper supplier last wee
 26. She **examined / reviewed** the report carefully.
 27. The company **became insolvent / went bankrupt**.
 28. The building plans **were drawn up / arose** last year. (*come about* = happen)
+{: start="25"}
 
 **F.**
 29. through with
 30. down with
 31. back on
 32. along
+{: start="29"}
 
 **Mini Quiz**
 1. Because COME is used when moving toward the listener's location. Say "I'm coming!"

@@ -708,18 +708,23 @@ Each week, write one post or story (150 words) and one thank-you or congratulati
 
 **B. Make it more natural**
 4. Greetings! How are you? I hope you are very well. 5. Congratulations by your new house! 6. I send you a big kiss and a hug. 7. Happy birthday for you, God bless you. 8. I'm waiting for your answer.
+{: start="4"}
 
 **C. Tone reading.** What tone does each message suggest?
 9. "Fine." 10. "Fine!" 11. "fine 🙂" 12. "Sure... I guess." 13. "OMG yes!!!"
+{: start="9"}
 
 **D. Show, don't tell.** Rewrite each with a concrete image:
 14. I was exhausted. 15. The party was boring. 16. He was very angry. 17. The city was beautiful.
+{: start="14"}
 
 **E. Notes for occasions.** Write a short message (2–4 sentences) for each:
 18. Thank a friend for a gift (name the gift). 19. Congratulate a colleague on a promotion. 20. Offer condolences to a friend who lost a family member. 21. Invite friends to a barbecue on Saturday. 22. Decline an invitation kindly.
+{: start="18"}
 
 **F. Fix the errors**
 23. I'm agree with you, is a great idea. 24. I'm very exciting for the trip. 25. Thanks God it's Friday! 26. How are you? I'm fine, thank you, and you? 27. Say to your family regards from me. 28. I'm boring, let's do something.
+{: start="23"}
 
 **G. Story rewrite.** Rewrite this opening to be specific and vivid:
 "I have always loved cooking since I was a child, and now it is my passion."

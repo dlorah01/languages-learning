@@ -2,7 +2,6 @@
 layout: default
 title: "Lesson 21 — Relative Clauses"
 nav_order: 22
-permalink: /lessons/21/
 ---
 
 # Lesson 21 — Relative Clauses: Defining vs. Non-Defining, and When to Drop "That/Which/Who"
@@ -153,10 +152,12 @@ Non-defining relative clauses are typically set off with a slight pause and a di
 **B. Can the relative pronoun be dropped? Yes or no**
 3. "The movie (that) we watched last night was boring." (object or subject?)
 4. "The woman (who) lives next door is a doctor." (object or subject?)
+{: start="3"}
 
 **C. Fix the error**
 5. "My mother, that lives in Cali, is visiting me next week."
 6. "The book I bought it was expensive." (redundant pronoun error, related but distinct — fix the doubling)
+{: start="5"}
 
 *(Answers at the end.)*
 

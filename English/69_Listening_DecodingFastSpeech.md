@@ -539,11 +539,13 @@ Predict the likely next word:
 10. It's kinda hard to say.
 11. Howja get here so fast?
 12. I'd've said somethin', but I didn't wanna offend ya.
+{: start="6"}
 
 **C. Anchors.** Write the anchors (stressed content words) only:
 13. "I'm afraid I won't be able to make it to the meeting on Thursday."
 14. "Could you send me the report by the end of the day?"
 15. "She said she'd call me back after lunch, but she never did."
+{: start="13"}
 
 **D. Predict the next word**
 16. "Thank you so much for your ______."
@@ -551,16 +553,19 @@ Predict the likely next word:
 18. "I'll get back to you as soon as I ______."
 19. "Would you mind if I ______ the window?"
 20. "I'm afraid I have some bad ______."
+{: start="16"}
 
 **E. Numbers and negatives.** What is the difference in meaning?
 21. "It's thirteen dollars." vs. "It's thirty dollars."
 22. "I can come." vs. "I can't come."
 23. "It's fifteen minutes away." vs. "It's fifty minutes away."
 24. "He should have called." vs. "He shouldn't have called."
+{: start="21"}
 
 **F. Reconstruct** the speaker's full message from the anchors:
 25. *sorry / late / traffic / forty minutes / start without me*
 26. *flight / delayed / three hours / airport / hotel*
+{: start="25"}
 
 **G. Four-pass practice.** Choose a 1-minute clip (any level B2–C1). Do the four-pass method (9.1) and fill in the table:
 | Pass | What I wrote / found |
@@ -575,6 +580,7 @@ Predict the likely next word:
 28. The speaker is too fast.
 29. You don't know a word.
 30. You want to confirm you understood a plan.
+{: start="27"}
 
 **I. Gap-fill listening (self-made).** Find a transcript of a short video. Blank 10 function words. Listen and fill them. Check.
 

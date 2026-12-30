@@ -232,7 +232,7 @@ Your Spanish intuition is a reliable guide in most cases. Check these **Spanish/
 5. What is the difference between *quoique* and *quoi que*?
 6. Give the modern equivalent of *qu'il fût* and *qu'il vînt*.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *viendra*: *espérer que* takes the indicative. 2. *soit*: *bien que* takes the subjunctive. 3. When the subject of both clauses is the same. 4. The person is sought and may not exist, so it is an idea in the mind. 5. *Quoique* = although; *quoi que* = whatever. 6. *qu'il soit*; *qu'il vienne*.

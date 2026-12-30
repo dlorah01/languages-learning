@@ -171,6 +171,7 @@ Because each form encodes real information: how much planning happened, how cert
 **B. Fix the subordinate clause error**
 6. "I'll text you when I will get home."
 7. "As soon as she will finish, we can leave."
+{: start="6"}
 
 *(Answers at the end.)*
 

@@ -153,10 +153,12 @@ Both causative "have" and causative "get" describe arranging for someone else to
 **B. Causative HAVE — complete correctly**
 4. "I need to have my computer ___ (fix)."
 5. "I'll have my assistant ___ (call) you tomorrow." (no "to")
+{: start="4"}
 
 **C. Fix the error**
 6. "I have hunger and I have cold."
 7. "I make my hair cut yesterday."
+{: start="6"}
 
 *(Answers at the end.)*
 

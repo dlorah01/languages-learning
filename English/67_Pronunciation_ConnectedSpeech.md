@@ -573,30 +573,39 @@ Context and the exact timing of the consonants separate these; connected speech 
 
 **B. Choose the glide: /j/, /w/, or none needed?**
 9. see it 10. go away 11. do it 12. my idea 13. how are you 14. try it 15. so I said 16. the end (the = /ði/)
+{: start="9"}
 
 **C. Elision.** Which sound is typically dropped in casual speech?
 17. next day 18. old man 19. last night 20. mostly 21. just now 22. grand piano
+{: start="17"}
 
 **D. Coalescence.** Rewrite in a fast-speech spelling:
 23. Did you eat? 24. Don't you know? 25. Would you help me? 26. Nice to meet you. 27. What do you want? 28. I'll see you tomorrow.
+{: start="23"}
 
 **E. Weak forms.** Write the weak-form IPA for the underlined word:
 29. fish **and** chips 30. a cup **of** tea 31. I **can** swim. 32. He **was** tired. 33. Tell **him**. 34. Wait **for** me. 35. **Some** water, please. 36. coffee **or** tea
+{: start="29"}
 
 **F. Strong or weak?** Decide whether the underlined word is strong (S) or weak (W):
 37. Where are you **from**? 38. Yes, I **can**. 39. I **can** swim. 40. What are you looking **at**? 41. I said **to**, not from. 42. **Do** you like it? 43. I **do** like it! 44. She's taller than he **is**.
+{: start="37"}
 
 **G. Decode.** Write the full standard English:
 45. Whaddaya doin' tonight? 46. I dunno, I gotta check. 47. Lemme see. 48. Didja see 'em? 49. Coulda been worse. 50. I'm gonna hafta leave soon. 51. Howdja like it? 52. Whatcha gonna do?
+{: start="45"}
 
 **H. Register.** Rewrite each in a form suitable for a formal email:
 53. I'm gonna send the report tomorrow. 54. We shoulda checked. 55. Wanna join the call? 56. I dunno if it's ready.
+{: start="53"}
 
 **I. Error correction.** Find and fix the problem:
 57. "I wanna to go home." 58. "I'm gonna to call you." 59. "I should of called." 60. "I'm gonna the store." 61. Someone says "pick-uh it-uh up." What's wrong, and how do you fix it?
+{: start="57"}
 
 **J. Backward build-up.** Build this sentence from the end in four steps and then say it at natural speed:
 62. "I would have told you if I had known."
+{: start="62"}
 
 **K. Dictation.** Listen to 30 seconds of any natural English dialogue. Write 5 sentences you hear. Then check with a transcript and respell the spots you missed.
 

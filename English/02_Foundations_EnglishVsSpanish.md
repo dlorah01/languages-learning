@@ -145,10 +145,12 @@ tener hambre/sed/frío/calor/miedo/sueño/razón/prisa/cuidado/… → be hungry
 4. *Tengo mucho sueño.*
 5. *Tengo prisa.*
 6. *Tengo razón.*
+{: start="4"}
 
 **C. Fix adjective + noun order**
 7. "The car new"
 8. "A story interesting"
+{: start="7"}
 
 *(Answers at the end.)*
 

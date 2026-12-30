@@ -332,7 +332,7 @@ To "read" any clause, find the switch, the lever, and the safety device. If you 
 6. Explain *tacite reconduction* and why it matters when you subscribe to something.
 7. Give the French for: lease, landlord, tenant, security deposit, notice period.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *Résiliation* ends a contract for the future (usually in continuing contracts); *résolution* cancels the contract for breach, generally with retroactive effect. 2. "Failing / in the absence of"; it introduces what happens if a condition is not met. 3. Obligation: *devra, s'engage à, est tenu de, il incombe à*; permission: *pourra, a la faculté de, est en droit de*. 4. Without affecting or limiting other rights (e.g., a party's right to claim damages). 5. General terms of sale; general terms of use. 6. Automatic renewal unless a notice is given; it matters because you may be bound for another period if you miss the deadline. 7. *un bail, le bailleur, le locataire (le preneur), le dépôt de garantie, le préavis.*

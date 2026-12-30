@@ -829,6 +829,7 @@ Review charts on days 1, 3, 7, 14, 30 (Lesson 51). Test yourself by **choosing**
 13. pleased / ecstatic / happy / delighted
 14. afraid / terrified / nervous / scared
 15. big / huge / large / gigantic
+{: start="11"}
 
 **C. Connotation: choose the positive, neutral, or negative word to match the tone**
 16. My boss is very (thrifty / stingy). — you disapprove.
@@ -836,6 +837,7 @@ Review charts on days 1, 3, 7, 14, 30 (Lesson 51). Test yourself by **choosing**
 18. She's (confident / arrogant). — you admire her.
 19. The child is (curious / nosy). — you're proud.
 20. He's (slim / skinny). — compliment.
+{: start="16"}
 
 **D. Fix the false friend or confusable word**
 21. I assisted the conference yesterday.
@@ -850,6 +852,7 @@ Review charts on days 1, 3, 7, 14, 30 (Lesson 51). Test yourself by **choosing**
 30. The library near my house sells new books.
 31. Please bring the folder with the carpet of documents. (carpeta)
 32. It was a successful... "it was an exit!" (éxito)
+{: start="21"}
 
 **E. say / tell / speak / talk**
 33. He ___ me that he was leaving.
@@ -857,6 +860,7 @@ Review charts on days 1, 3, 7, 14, 30 (Lesson 51). Test yourself by **choosing**
 35. Can I ___ to you for a minute?
 36. Do you ___ Portuguese?
 37. We ___ about politics all night.
+{: start="33"}
 
 **F. look / see / watch / hear / listen**
 38. ___ at this picture!
@@ -864,6 +868,7 @@ Review charts on days 1, 3, 7, 14, 30 (Lesson 51). Test yourself by **choosing**
 40. Let's ___ the match on TV.
 41. I like to ___ to jazz.
 42. Did you ___ the news? (notice/be informed)
+{: start="38"}
 
 **G. Collocation + register upgrade**
 Rewrite using a more precise synonym:
@@ -875,6 +880,7 @@ Rewrite using a more precise synonym:
 48. The company made a lot of money. →
 49. I'm very tired. (strong) →
 50. They said it wasn't true. (doubt/denial) →
+{: start="43"}
 
 **H. Build a contrast chart.** Choose one family (e.g., *surprised / amazed / astonished / shocked / stunned / flabbergasted*) and fill in strength, register, partners, and connotation. Write one personal sentence for each.
 

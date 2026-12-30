@@ -323,7 +323,7 @@ Treat vocabulary as **archaeology**: each word is a layered artifact, with older
 5. Which letters/sounds mark Germanic-origin *h aspiré* words, and what is the consequence for liaison and elision?
 6. Decode: *souterrain, transmettre, atterrir, bilingue*.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *faire, huit, plein, école, université, curieux, rapidement, directeur.* 2. A lost *s* from older French (Latin *s* before a consonant); cf. Spanish *foresta, hospital, isla*. 3. Both come from Latin *hospitalem*; popular evolution gave *hôtel*, learned borrowing gave *hôpital*. 4. Two words from the same Latin source, one popular and one learned: *frêle/fragile*, *entier/intègre*, *loyal/légal*, etc. 5. An initial *h* from a Germanic word that was once pronounced (*héros, haine, honte*); liaison and elision are blocked. 6. *under the earth; to send across (to transmit); to land (to come to earth); two-language (bilingual).*

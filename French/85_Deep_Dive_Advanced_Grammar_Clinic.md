@@ -258,7 +258,7 @@ Correct each sentence (some may be correct).
 9. *Les enfants, fatiguants, se sont couchés tôt.*
 10. *Aussi est-il resté, car il pleuvait.*
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *Peut-être viendra-t-il demain.* or *Peut-être qu'il viendra demain.* 2. Mixed tenses: *Dès qu'il eut fini, il partit.* (or *Dès qu'il a eu fini, il est parti.*) 3. *Je crains qu'il ne vienne.* (subjunctive; *ne* without *pas*). 4. Dangling: *Arrivé à la gare, il constata que son train était déjà parti.* 5. *Les fleurs qu'elle a fait livrer…* (*faire* + infinitive: invariable, and *livrer* stays infinitive). 6. Correct: *Elles se sont téléphoné* (the pronoun is an indirect object: *téléphoner à quelqu'un*), so no agreement. 7. *Une des étudiantes qui ont réussi l'examen…* (plural verb if several succeeded). 8. *Elle est toute contente.* (tout agrees before a feminine adjective starting with a consonant). 9. *fatigués* (participle used as a predicate) or, if you mean "tiring," they are not tiring: *Les enfants, fatigués, se sont couchés tôt.* 10. Correct only if *aussi* means "therefore"; but the *car* clause gives the reason, so the logic is inverted: *Il pleuvait ; aussi est-il resté.*
@@ -300,7 +300,7 @@ Correct each sentence (some may be correct).
 5. Why is *Les lettres qu'il a fait écrire* invariable?
 6. Name three features that lower register and three that raise it.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *peut-être, sans doute, à peine, ainsi, aussi (therefore), en vain, du moins.* 2. The *passé antérieur* is the literary form (passé simple of the auxiliary + participle, *il eut fini*); the *passé surcomposé* is its spoken/regional equivalent built on the passé composé (*il a eu fini*). 3. When it functions as a verb (replaces a relative or causal clause), it is invariable; as an adjective it agrees. 4. It has no negative meaning; it is a formal stylistic marker after verbs of fear, prevention, or conjunctions such as *à moins que* and *avant que*. 5. With *faire* + infinitive, the participle *fait* does not agree. 6. Lower: dropping *ne*, dislocation, *on* for *nous*, slang, tags. Raise: inversion, *ne* alone, subjunctive in concessions, absolute clauses, *lequel*/*dont* constructions.

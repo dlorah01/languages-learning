@@ -244,7 +244,7 @@ Language is a river: **usage is the water** (always flowing), while **institutio
 6. State, in one sentence each, one argument in favor of and one argument against the midpoint, without taking a side.
 7. What is the Loi Toubon about?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. It maintains the dictionary and issues recommendations; it has no power to force usage. 2. e.g., *un smoking* (tuxedo), *un pressing* (dry cleaner), *un footing* (a jog). 3. *courriel, logiciel, télétravail.* 4. Evasive, rigid political or bureaucratic jargon. 5. Doublets (*les étudiantes et les étudiants*), epicene nouns (*le corps enseignant*), neutral phrasing (*les personnes concernées*). 6. For: it makes women visible and reflects equality. Against: it complicates reading and accessibility. 7. A 1994 law requiring French in contexts such as consumer information, workplace documents, and advertising.

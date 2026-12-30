@@ -37,7 +37,7 @@ title: "Lesson 72: Phase 5 Interleaved Review #2"
 
 **A5.** What does *Tu me fais marcher !* mean? What does *Bref,* do in a story?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 A1. Hook, setting, complication, escalation, climax, resolution + evaluation. Setting: imparfait; action: passé composé (or narrative present).
@@ -69,7 +69,7 @@ A5. "You're pulling my leg!"; it cuts a digression and returns to the point or w
 4. Qu'est-ce que la cohabitation ?
 5. Que mange-t-on traditionnellement à la Chandeleur ?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 B1. The presidency; the Prime Minister's office; the Ministry of Economy and Finance; the Foreign Ministry; the Assemblée nationale.
@@ -104,7 +104,7 @@ B3. 1. La prise de la Bastille (1789) / la fête nationale. 2. *Liberté, Égali
 
 **C4. Numbers.** Write in words: 80, 81, 200, 201, 3 000.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 C1. 1. achetées. 2. lavé (COD *les mains* after). 3. lavée. 4. parlé (COI). 5. fait (always invariable). 6. sortie / sorti. 7. entendues (singers perform the action). 8. entendu (the song does not sing).
@@ -125,7 +125,7 @@ C4. *quatre-vingts, quatre-vingt-un, deux cents, deux cent un, trois mille.*
 
 **D4.** Do a 30-second sprint (no stopping): *Décris ta journée idéale.*
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 D1. e.g., *C'est un outil qu'on utilise pour visser. / C'est un objet qu'on ouvre quand il pleut. / C'est la situation d'une personne qui n'a pas de travail. / C'est un appareil qui sert à changer de chaîne sans se lever.*
@@ -155,7 +155,7 @@ D4. Free: check for no switching to Spanish/English, use of fillers, and pace.
 
 **E6. Writing.** Name the connector: (concession) *Certes... ___* ; (turning point) ___ ; (consequence) ___.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 E1. 1. ait. 2. viendras. 3. soit. 4. partions. 5. livriez.

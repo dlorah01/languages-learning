@@ -156,10 +156,12 @@ No major systematic differences in these prepositions' core usage or frequency b
 **B. Fix the despite/although error**
 5. "Despite it was late, she kept working."
 6. "Although the bad weather, they went hiking."
+{: start="5"}
 
 **C. Identify the correct grammatical structure**
 7. "Without ___ (ask) permission, he took the car." (gerund)
 8. "Despite ___ (be) exhausted, she finished the marathon." (gerund)
+{: start="7"}
 
 *(Answers at the end.)*
 

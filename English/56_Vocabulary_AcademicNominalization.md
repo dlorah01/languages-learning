@@ -800,6 +800,7 @@ Review on days 1, 3, 7, 14, 30.
 16. interpret → ___ → ___ → —
 17. identify → ___ → ___ → —
 18. economize → ___ → ___ → ___
+{: start="11"}
 
 **C. Add the light verb** (conduct / draw / make / pose / play / have / provide / raise / reach / face)
 19. The researchers ___ a survey of 500 students.
@@ -812,6 +813,7 @@ Review on days 1, 3, 7, 14, 30.
 26. The two sides ___ an agreement.
 27. Developing countries ___ major challenges.
 28. The author ___ a strong argument.
+{: start="19"}
 
 **D. Hedge it.** Rewrite each claim with an appropriate hedge:
 29. Fast food causes obesity.
@@ -819,6 +821,7 @@ Review on days 1, 3, 7, 14, 30.
 31. Economic growth reduces poverty.
 32. Technology will replace teachers.
 33. Bilingual children are more intelligent.
+{: start="29"}
 
 **E. Choose the right reporting verb** (suggests / demonstrates / claims / admits / argues)
 34. The data ___ that the effect is small but real. (tentative)
@@ -826,6 +829,7 @@ Review on days 1, 3, 7, 14, 30.
 36. The company ___ that its product is safe. (doubtful)
 37. The author ___ that the policy was flawed. (reasoned position)
 38. The minister ___ that mistakes were made. (reluctant)
+{: start="34"}
 
 **F. Fix the mistake**
 39. We will discuss about the results.
@@ -840,6 +844,7 @@ Review on days 1, 3, 7, 14, 30.
 48. Is important to note that the sample was small.
 49. The study was realized in 2020.
 50. He did a deep analysis of the problem.
+{: start="39"}
 
 **G. Register upgrade (informal → academic)**
 51. *A lot of people lost their jobs because the factory shut down.*
@@ -847,11 +852,13 @@ Review on days 1, 3, 7, 14, 30.
 53. *We looked into the problem and found out that prices went up.*
 54. *Kids who don't get enough sleep do worse at school.*
 55. *There are lots of reasons why people move abroad.*
+{: start="51"}
 
 **H. De-nominalize (reduce zombie nouns)**
 56. *The utilization of the new technology resulted in the facilitation of communication.*
 57. *The implementation of the evaluation of the programme took place in March.*
 58. *There was a reduction in the number of complaints due to the improvement of the service.*
+{: start="56"}
 
 **I. Paragraph upgrade.** Rewrite in an academic style (about 60–80 words):
 > "Lots of young people use social media a lot. Some think it's bad because it makes them sad. But it also helps them to talk with friends. I think the problem is that they use it too much."

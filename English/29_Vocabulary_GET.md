@@ -153,10 +153,12 @@ This use directly overlaps with "become" but is far more common in everyday casu
 **B. Complete with the correct causative GET structure**
 4. "I need to get someone ___ (paint) the fence." (persuade someone to do it)
 5. "I got my report ___ (check) before submitting it." (something done for me)
+{: start="4"}
 
 **C. British or American past participle — choose correctly for the given variety**
 6. (American English) "I've ___ (get) much better at this." 
 7. (British English) "I've ___ (get) much better at this."
+{: start="6"}
 
 *(Answers at the end.)*
 

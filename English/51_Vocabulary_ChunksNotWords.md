@@ -509,6 +509,7 @@ Notice the upgrades: *let you know* (not *inform you that I want*), *decided* (v
 18. ___ out of time
 19. ___ an agreement
 20. ___ a break
+{: start="11"}
 
 **C. Find the chunks.** Underline every multi-word chunk in this passage (there are at least 8):
 > "As a matter of fact, I'm not sure what to do about it. It's up to you, but if you ask me, we should take our time and look into the options before we make a final decision. At the end of the day, it's a question of priorities."
@@ -524,6 +525,7 @@ Notice the upgrades: *let you know* (not *inform you that I want*), *decided* (v
 28. He is married with a doctor.
 29. In my opinion, the weather is very cold today, no?
 30. I informed him that I want to leave the company.
+{: start="21"}
 
 **E. Notebook practice.** Take the chunk *draw a conclusion* and complete a notebook entry: gist, context sentence about your own life, register, related chunks, and a "trap" (a Spanish-influenced error).
 
@@ -532,6 +534,7 @@ Notice the upgrades: *let you know* (not *inform you that I want*), *decided* (v
 32. The company wants to (provide / cause) support for its employees.
 33. Heavy smoking can (lead to / benefit from) lung disease.
 34. The new law will (suffer from / benefit from) wide public support.
+{: start="31"}
 
 **G. Upgrade a plain paragraph with chunks**
 Rewrite using at least five chunks from this lesson:
@@ -541,11 +544,13 @@ Rewrite using at least five chunks from this lesson:
 35. The more you practice, ___
 36. The more I think about it, ___
 37. The sooner we start, ___
+{: start="35"}
 
 **I. Design flashcards.** Convert the following into **production cards** with a gap in a context sentence:
 38. *make progress*
 39. *run out of*
 40. *get the hang of*
+{: start="38"}
 
 *(Answers at the end.)*
 
@@ -630,6 +635,7 @@ You: "It's going well. I'm still getting the hang of things, but I've made a lot
 18. run (out of time)
 19. reach (an agreement) — also *come to / make an agreement*
 20. take (a break) — also *have a break*
+{: start="11"}
 
 **C.** Chunks: *as a matter of fact; what to do about it; it's up to you; if you ask me; take our time; look into; make a final decision; at the end of the day; a question of priorities.* (Also: *I'm not sure*.)
 
@@ -644,6 +650,7 @@ You: "It's going well. I'm still getting the hang of things, but I've made a lot
 28. *He is married to a doctor.*
 29. *In my opinion, it's very cold today, isn't it?* (Tag question; also drop "In my opinion" for a simple observation.)
 30. *I told him that I wanted to leave the company.* / *I let him know that I wanted to leave.*
+{: start="21"}
 
 **E.** (Model answer)
 - Chunk: *draw a conclusion (from something)*
@@ -658,6 +665,7 @@ You: "It's going well. I'm still getting the hang of things, but I've made a lot
 32. provide
 33. lead to
 34. benefit from
+{: start="31"}
 
 **G.** (Model answer)
 > "I think we should make a decision quickly. There are plenty of options, but I'm not sure which is best. Let me know what you think. We're short on time / running out of time."
@@ -666,11 +674,13 @@ You: "It's going well. I'm still getting the hang of things, but I've made a lot
 35. …the better you get.
 36. …the less sure I am.
 37. …the sooner we finish.
+{: start="35"}
 
 **I.** (Model answers)
 38. *We've been making steady ___ on the project this month.* → *progress*
 39. *We've ___ ___ ___ milk; can you buy some?* → *run out of*
 40. *It took me a few weeks to ___ the ___ ___ the new software.* → *get the hang of*
+{: start="38"}
 
 **Mini Quiz**
 1. Any four: pronunciation, spelling, word parts, collocations, grammar patterns, register/constraints, associations, concept/referents.

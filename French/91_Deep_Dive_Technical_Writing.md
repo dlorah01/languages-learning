@@ -326,7 +326,7 @@ Adapt French verbs from English with the *-er* ending when the team does (*commi
 5. Why is *librairie* a false friend?
 6. Name three style rules for technical French.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. The infinitive (manuals, impersonal procedures) and the imperative with *vous* (software guides, tutorials addressed to the reader). 2. *doit*, *devrait / il est recommandé de*, *peut / est autorisé à*. 3. 5 % is a relative change; 5 points is an absolute change in percentage points (e.g., from 20 % to 25 %). 4. *bibliothèque; jeu de données; octet; téléverser; valeur aberrante.* 5. It means "bookshop," not "library." 6. E.g., one idea per sentence; one term per concept; active voice; important information first; define abbreviations.

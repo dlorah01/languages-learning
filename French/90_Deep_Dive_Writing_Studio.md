@@ -248,7 +248,7 @@ For texts of 1,000+ words (reports, articles, personal projects):
 5. What spacing rules apply before `? ! : ;`?
 6. Why can too many connectors weaken a text?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Plan, draft, macro-revision, meso-revision, micro-revision, proofreading. 2. One summary sentence per paragraph, read as a list to check structure. 3. E.g., *faire une présentation → présenter*; *prendre la décision de → décider*; *mettre en place → instaurer*. 4. With « guillemets » (spaces inside) or with a dash for each turn; “ ” inside « » for nested quotes. 5. A (non-breaking) space before and after `:`; a space before `? ! ;` (and one after). 6. They add heaviness and may mark logical links that aren't really there; clear logic often needs none.

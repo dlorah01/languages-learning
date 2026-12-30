@@ -215,7 +215,7 @@ Each proverb is a **token** that transmits an entire stance (patience, caution, 
 5. Why is it better to use half a proverb?
 6. Which expression means "to have it both ways"?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *...récolte la tempête / ...craint l'eau froide / ...l'oiseau fait son nid.* 2. To arrive at exactly the right moment. 3. *couper les cheveux en quatre / tourner autour du pot / en avoir ras le bol.* 4. *En casa de herrero, cuchillo de palo.* 5. It sounds natural: speakers assume the listener knows the rest, and it avoids sounding preachy. 6. *avoir le beurre et l'argent du beurre.*

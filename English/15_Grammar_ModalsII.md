@@ -154,10 +154,12 @@ Because it communicates something real about the *nature* of the obligation — 
 **B. Fix the meaning error**
 5. "You don't have to park there — it's reserved for staff only." (intended meaning: prohibition)
 6. "I must to call the doctor today."
+{: start="5"}
 
 **C. Identify: is this personal/internal obligation (must) or external (have to)?**
 7. "I must finish this novel — I promised myself I would."
 8. "I have to renew my passport before the trip."
+{: start="7"}
 
 *(Answers at the end.)*
 

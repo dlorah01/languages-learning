@@ -2,7 +2,6 @@
 layout: default
 title: "Lesson 28 — Discourse Markers & Linking Words"
 nav_order: 29
-permalink: /lessons/28/
 ---
 
 # Lesson 28 — Discourse Markers & Linking Words (however, whereas, given that, in that...)
@@ -163,10 +162,12 @@ Sentence-initial discourse markers (However, Moreover, Nevertheless) typically g
 
 **B. Fix the "due to" error**
 4. "Due to it was snowing, the flight was delayed."
+{: start="4"}
 
 **C. Identify the function (contrast/addition/cause/result/clarification)**
 5. "In other words, we need more time."
 6. "Given that the budget is fixed, we'll need to prioritize."
+{: start="5"}
 
 *(Answers at the end.)*
 

@@ -602,28 +602,35 @@ Which will take the longest to say in natural English? Explain.
 6. Can you tell me where the station is?
 7. I'd like to have a cup of coffee.
 8. They haven't finished the project yet.
+{: start="4"}
 
 **C. Natural syllable count (how many syllables in typical natural speech?)**
 9. every 10. different 11. interesting 12. family (casual) 13. vegetable 14. camera 15. business 16. temperature 17. Wednesday 18. probably (casual)
+{: start="9"}
 
 **D. Write the weak forms (IPA) for the underlined function words**
 19. I want **to** go. 20. a cup **of** coffee 21. bread **and** butter 22. I **can** swim. 23. He was waiting **for** her. 24. **Do** you like it?
+{: start="19"}
 
 **E. Reading with beats.** Write the sentence below with CAPS on the beats, then say it with a tap:
 25. "We need to send the report to the client before the meeting on Friday."
+{: start="25"}
 
 **F. Syllable-timed or stress-timed?** Which sounds more natural in English?
 26. (a) /aɪ ˈwɑːnt ˈtuː ˈɡoʊ ˈtuː ðiː ˈstɔːr/ (b) /aɪ ˈwɑːnt tə ˈɡoʊ tə ðə ˈstɔːr/
 27. (a) "Do-you-have-a-pen?" with equal beats (b) "D'you have a PEN?" with one main beat
+{: start="26"}
 
 **G. Fix the rhythm.** Rewrite so the beats are clear and the small words reduced (show with CAPS and slashes for weak words):
 28. I am going to the market to buy some vegetables.
 29. She has been working at the hospital for a long time.
 30. It is a very important meeting for all of us.
+{: start="28"}
 
 **H. Place the pauses.** Mark thought-group boundaries (|):
 31. When I arrived at the office this morning I noticed that the lights were off and nobody was there.
 32. The report which we sent last week has been approved by the board.
+{: start="31"}
 
 **I. Chant and record.** Record yourself chanting Chant A and Chant B from 9.3 on a steady beat. Note whether your taps stay even and whether the small words shrink.
 

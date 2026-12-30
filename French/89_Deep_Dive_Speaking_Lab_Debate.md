@@ -261,7 +261,7 @@ Topic: *Faut-il instaurer le télétravail obligatoire deux jours par semaine ?*
 5. Which mood follows *je ne pense pas que*?
 6. Give three ways to buy time without saying *euh*.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Position; argument 1 + example; argument 2 + example; counter-argument + response; conclusion. 2. Position, Raison, Exemple, Position. 3. E.g., *Je ne suis pas sûr(e) de partager votre avis.* / *Certes, mais…* / *Permettez-moi de nuancer.* 4. *Permettez-moi de finir.* / *Laissez-moi terminer.* 5. The subjunctive (*Je ne pense pas que ce soit possible.*). 6. E.g., *Alors…, Écoutez…, Disons que…, Comment dire…, Voyons…*

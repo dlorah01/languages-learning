@@ -707,6 +707,7 @@ Shadow 1 minute of casual conversation. Focus on **speed and reduction** of mark
 12. He's that actor, ___, the one from the series.
 13. ___, let's get started. (begin a meeting)
 14. I'm not from Spain, ___. I'm from Colombia.
+{: start="7"}
 
 **C. Fix the mistake**
 15. Then, what do you think? (opening a new question)
@@ -717,6 +718,7 @@ Shadow 1 minute of casual conversation. Focus on **speed and reduction** of mark
 20. How are you? — I'm very tired, my back hurts, and I have a lot of work...
 21. Or be, it's not very important.
 22. The actual situation is difficult. (meaning "current")
+{: start="15"}
 
 **D. Match marker and function**
 23. Mm-hm → (a) hold the floor (b) listening signal (c) correct yourself
@@ -724,6 +726,7 @@ Shadow 1 minute of casual conversation. Focus on **speed and reduction** of mark
 25. Anyway → (a) return/close (b) thinking (c) agreement
 26. Um → (a) filler (b) conclusion (c) contrast
 27. By the way → (a) topic shift (b) correction (c) check
+{: start="23"}
 
 **E. Cut the clutter.** Reduce to a natural version with at most two markers:
 > *"Well, like, you know, basically, I mean, I was, like, going to, you know, the shop, and, like, I saw, you know, this guy, and, like, he was, like, super weird."*
@@ -732,6 +735,7 @@ Shadow 1 minute of casual conversation. Focus on **speed and reduction** of mark
 28. *In my opinion, the proposal is insufficient.* 
 29. *I would like to change the subject.* 
 30. *It is unfortunate that the project failed.* 
+{: start="28"}
 
 **G. Backchannel practice.** Write 6 different natural backchannel responses to someone telling you: "I missed my flight and had to sleep at the airport."
 
@@ -741,6 +745,7 @@ Shadow 1 minute of casual conversation. Focus on **speed and reduction** of mark
 33. *Okay?* (check)
 34. *Okay.* (accept)
 35. *Right?* (confirm)
+{: start="31"}
 
 **I. Role-play.** Write a 6-line dialogue where you (a) meet a colleague in the corridor, (b) make small talk, (c) correct a mistake with *actually*, and (d) end the conversation with *anyway*.
 

@@ -224,7 +224,7 @@ Imagine your essay as a bridge: the **problématique** is the river you must cro
 5. Give two connectors of concession and one structure for conceding.
 6. What are the French typography rules for `?` and `:`?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Accroche, contexte, définition, problématique, annonce du plan. 2. Affirmation, explication, exemple, transition. 3. It introduces a turning point or a counter-point ("yet/now"). 4. *La diminution des temps de transport a accru la satisfaction des employés.* 5. *Bien que, même si, quoique...*; the structure *certes... mais...* 6. A space before `?` and `:` (ideally non-breaking).

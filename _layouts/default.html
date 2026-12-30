@@ -1,0 +1,54 @@
+{%- comment -%} One layout for the hub, the track indexes and every lesson. Behaviour lives in assets/js/reader.js. {%- endcomment -%}
+{%- assign parts = page.path | split: '/' -%}
+{%- assign v = site.time | date: '%s' -%}
+{%- comment -%} kramdown escapes the closing tag of a one-line <details>, which would swallow the rest of the lesson. {%- endcomment -%}
+{%- assign body = content | replace: '&lt;/details&gt;</p>', '</p></details>' | replace: '&lt;/details&gt;</li>', '</details></li>' -%}
+{%- comment -%} "track" is the course a page belongs to; the hub has none. With reader.single, every page but the home is the same course. {%- endcomment -%}
+{%- if site.reader.single -%}{%- if page.path != 'index.md' -%}{%- assign track = 'curso' -%}{%- endif -%}{%- elsif parts.size > 1 -%}{%- assign track = parts[0] -%}{%- endif -%}
+{%- capture prefix -%}{{ site.reader.id }}:{%- endcapture -%}
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}" data-theme="{{ site.reader.theme }}" style="--fs:{{ site.reader.size }}px">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e1a15'/%3E%3Cpath d='M8 9h16v11h-9l-5 5v-5H8z' fill='none' stroke='%23e0a05f' stroke-width='3'/%3E%3C/svg%3E">
+{% seo %}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ v }}">
+<script>try{var r=document.documentElement,g=function(k){return JSON.parse(localStorage.getItem('{{ prefix }}'+k))};if(g('fs'))r.style.setProperty('--fs',g('fs')+'px');if(g('theme'))r.dataset.theme=g('theme')}catch(e){}</script>
+<script defer src="{{ '/assets/js/reader.js' | relative_url }}?v={{ v }}"></script>
+</head>
+<body data-base="{{ '/' | relative_url }}" data-v="{{ v }}" data-track="{{ track }}" data-path="{{ page.path | replace: '.md', '' }}" data-prefix="{{ prefix }}" data-fs="{{ site.reader.size }}"{% if site.reader.single %} data-single="1"{% endif %}>
+<a class="skip" href="#content">Ir al contenido</a>
+<div id="bar"></div>
+<header class="top" lang="es">
+  {%- if track %}
+  <button id="burger" class="sq" aria-label="Lecciones" aria-expanded="false">☰</button>
+  <a id="back" href="{{ '/' | relative_url }}">← {{ site.reader.back }}</a>
+  {%- endif %}
+  <a id="home" href="{{ '/' | relative_url }}">{{ site.reader.home }}</a>
+  <button id="find"><span>{{ site.reader.search }}</span><kbd>⌘K</kbd></button>
+  <button id="theme">Claro</button>
+  <button id="less" class="sq" aria-label="Letra más pequeña">A−</button>
+  <button id="more" class="sq" aria-label="Letra más grande">A+</button>
+</header>
+{%- if track %}
+<div class="read">
+  <nav id="nav" lang="es" aria-label="Lecciones"><h2><a href="{% if site.reader.single %}{{ '/' | relative_url }}{% else %}{{ '/' | append: track | append: '/' | relative_url }}{% endif %}">{% if site.reader.single %}{{ site.reader.home }}{% else %}{{ track }}{% endif %}</a></h2><div id="progress"></div><div id="lessons" lang="{{ site.lang }}"></div></nav>
+  <main id="content">
+    <article>
+{{ body }}
+    </article>
+    <div id="end" lang="es"></div>
+  </main>
+  <aside lang="es"><div id="toc"></div></aside>
+</div>
+{%- else %}
+<main id="content" class="hub"><article>
+{{ body }}
+</article></main>
+{%- endif %}
+</body>
+</html>

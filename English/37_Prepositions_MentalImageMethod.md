@@ -140,9 +140,11 @@ Prepositions are function words and, per Lesson 1's rhythm principle, are typica
 
 **B. Predict the abstract extension**
 4. Given that "on" has a core image of surface contact/support, predict what "on" might mean in the abstract expression "on schedule." (think about what "contact/support" might extend to)
+{: start="4"}
 
 **C. Identify a fixed exception vs. a predictable extension**
 5. "in the morning" vs. "at night" — which one is the "expected" pattern and which is the fixed exception, based on this lesson's method?
+{: start="5"}
 
 *(Answers at the end.)*
 

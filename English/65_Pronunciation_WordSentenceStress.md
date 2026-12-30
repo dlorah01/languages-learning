@@ -778,12 +778,14 @@ Use your body: tap a finger, nod, or sway on stressed syllables. Movement ties r
 18. They will ___ the results. (present)
 19. I ___ to that. (object)
 20. What is that ___? (object)
+{: start="13"}
 
 **C. Compound or phrase? Choose the stress for each meaning**
 21. a place to grow plants: a green house / a greenhouse
 22. a house painted green: a green house / a greenhouse
 23. a sausage in a bun: a hot dog / a hotdog (stress pattern?)
 24. a dog that is warm: a hot dog
+{: start="21"}
 
 **D. Mark the stressed words in each sentence (CAPS for content words you would stress)**
 25. I want to go to the store.
@@ -792,29 +794,35 @@ Use your body: tap a finger, nod, or sway on stressed syllables. Movement ties r
 28. He's been working here for three years.
 29. Could you send me the report by Friday?
 30. I don't think it's a good idea.
+{: start="25"}
 
 **E. Weak forms: write the IPA (weak forms in normal speech)**
 31. *I can go to the shop and buy some bread.*
 32. *He was waiting for them at the station.*
+{: start="31"}
 
 **F. Focus: which word carries the main stress in the reply?**
 33. A: Did you buy the red car? B: No, I bought the blue car.
 34. A: Did Ana buy the car? B: No, Luis bought the car.
 35. A: Did you sell the car? B: No, I bought the car.
 36. A: Did you buy the bike? B: No, I bought the car.
+{: start="33"}
 
 **G. Meaning change.** *I didn't say she stole the money.* Which word do you stress to mean:
 37. someone else said it?
 38. she took something else?
 39. I implied it but didn't say it?
 40. someone else stole the money?
+{: start="37"}
 
 **H. Spanish cognates: write the English stress pattern**
 41. importante 42. familia 43. animal 44. doctor 45. chocolate 46. democracia 47. interesante 48. necesario 49. teléfono 50. problema
+{: start="41"}
 
 **I. Telegram.** Reduce each sentence to its content words, then say the full sentence with correct rhythm:
 51. *I would like to book a table for two people at eight o'clock.*
 52. *They haven't finished the project yet.*
+{: start="51"}
 
 **J. Record yourself.** Read the passage in 12.5 twice: first with equal stress on every word, then with the marked stress pattern. Listen and note three differences.
 

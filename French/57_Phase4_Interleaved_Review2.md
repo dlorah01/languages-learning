@@ -34,7 +34,7 @@ Rewrite each sentence in the register requested.
 4. *(Casual → neutral)* « Franchement, ce mec est trop relou. »
 5. Say "Can you help me?" in **three registers** (formal, neutral, friendly).
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *Désolé pour le retard !* / *Excuse-moi, je suis en retard.*
@@ -59,7 +59,7 @@ Complete each idiom, then explain its meaning in French.
 7. Avoir un poil dans la ___. (main)
 8. Tomber dans les ___. (pommes)
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *cordes* (heavy rain). 2. *cœur* (to be generous). 3. *mer* (it's not that hard). 4. *lapin* (to stand someone up). 5. *tête* (to cost a fortune). 6. *sel* (to put in one's two cents). 7. *main* (to be lazy). 8. *pommes* (to faint).
@@ -84,7 +84,7 @@ Choose the natural verb (*faire, prendre, mettre, donner, avoir, tenir, passer, 
 9. ___ un compte rendu
 10. ___ envie de
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *prendre* 2. *poser* 3. *faire* 4. *prendre* (or *avoir* rendez-vous) 5. *prendre* (or *donner* la parole à quelqu'un) 6. *passer* 7. *prendre* 8. *mettre* 9. *faire* 10. *avoir*
@@ -107,7 +107,7 @@ Fill the gaps (*à, de, en, dans, sur, pour, par, avec, chez, depuis, pendant, i
 9. Je compte ___ toi. / Je compte ___ finir demain.
 10. ___ moi, c'est plus simple.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *à* / *à* (*penser à*); with a person: *penser à lui*. 2. *à*. 3. *en* Colombie, *à* Bogotá. 4. *depuis*. 5. *pendant*. 6. *il y a* une heure. 7. *à* travailler / *de* travailler (*commencer à*, *finir de*). 8. *chez* mon cousin, *à* déménager. 9. *sur* toi / *finir* with no preposition (*compter finir*). 10. *Chez* moi.
@@ -152,7 +152,7 @@ Explain **one concept from your field** for 60 seconds using the four moves: dé
 5. What does « Ce n'est pas mal » usually mean? And « On verra » ?
 6. Soften: « Tu as tort. »
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *contrarié, agacé, en colère, furieux*.
@@ -176,7 +176,7 @@ Answer from memory:
 5. What do you do at step 3 of the five-pass listening technique?
 6. Why are French subtitles better than English or Spanish subtitles?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. About 20–30% intensive and 70–80% extensive. 2. Whether a text is too hard (more than five unknown words on a page). 3. The *passé simple*; recognition only. 4. About 70–90% comprehension. 5. Read the transcript and diagnose **why** you missed each segment (vocabulary, reduction, liaison, speed, slang). 6. They connect sound to spelling, show hidden liaison/elision, and keep your brain in French.
@@ -195,7 +195,7 @@ Translate into natural French (not word for word).
 5. "Do you mind if I open the window?" / *¿Te importa si abro la ventana ?*
 6. "That doesn't ring a bell." / *Eso no me suena.*
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *J'ai hâte de te rencontrer.* / *J'ai hâte de faire ta connaissance.*
@@ -219,7 +219,7 @@ Find and correct the error in each sentence.
 5. *J'ai peur de que tu partes.*
 6. *Je suis fatigué de ma journée, c'est une bonne journée.*
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *librairie* = bookshop; to borrow you go to the *bibliothèque*.

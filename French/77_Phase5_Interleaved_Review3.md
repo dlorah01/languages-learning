@@ -47,7 +47,7 @@ title: "Lesson 77: Phase 5 Interleaved Review #3"
 
 **A4.** Use two of the idioms above in a short dialogue (4 lines).
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 A1. 1. ...récolte la tempête. 2. ...craint l'eau froide. 3. ...l'oiseau fait son nid. 4. ...que jamais. 5. ...tel fils. 6. ...qui rira le dernier. 7. ...on ne regarde pas la bride. 8. ...les plus mal chaussés.
@@ -77,7 +77,7 @@ déclarer · affirmer · prétendre · reconnaître · dénoncer · démentir
 
 **B5.** Say in French: headline, lead paragraph, byline, to cross-check sources, fake news.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 B1. 1. Reported but unconfirmed (journalistic conditional). 2. Reported but unconfirmed. 3. A true hypothetical (si-clause, Lesson 29).
@@ -111,7 +111,7 @@ B5. *le titre; le chapeau; la signature; recouper les sources; une infox / une f
 
 **C5.** Write the layout labels in French: Subject, Enclosures, Place and date.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 C1. 1-a, 2-b, 3-c, 4-d, 5-e.
@@ -143,7 +143,7 @@ C5. *Objet / P.J. (pièces jointes) / Fait à ..., le ...*
 
 **D6.** What is the Loi Toubon (1994) about, and what does *la langue de bois* mean?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 D1. 1-b, 2-a, 3-c, 4-d.
@@ -178,7 +178,7 @@ D6. A law requiring French in contexts like consumer information, workplace docu
 
 **E6. Rhetoric (Lesson 65).** Name the figure: 1. « Un silence assourdissant. » 2. « Ce n'est pas mal. » (= excellent) 3. « Cette réunion est un champ de bataille. »
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 E1. 1. sache. 2. est (*il paraît que* + indicative). 3. ait. 4. puisses.

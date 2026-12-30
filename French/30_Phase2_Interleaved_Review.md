@@ -26,14 +26,17 @@ Lessons 26–29 introduced four genuinely complex systems in quick succession: t
 **B. Relative Clauses (Lesson 27)**
 3. Choose qui or que: "Le film ___ j'ai vu était bon." / "L'homme ___ parle est mon voisin."
 4. How does French express "whose," and which relative pronoun handles it?
+{: start="3"}
 
 **C. Reported Speech (Lesson 28)**
 5. Convert to past reported speech: Il a dit: « Je suis fatigué. »
 6. What does "qu'est-ce que" become in a reported question?
+{: start="5"}
 
 **D. Conditional (Lesson 29)**
 7. What two components form the conditional?
 8. Complete: "Si j'avais de l'argent, je ___ (voyager) plus."
+{: start="7"}
 
 ---
 

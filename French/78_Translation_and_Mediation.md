@@ -219,7 +219,7 @@ Imagine three rooms (Spanish, English, French). **Doors** between them let you c
 5. Why is machine translation risky for tu/vous?
 6. What is the CEFR term for conveying meaning between languages or people?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Transposition (verb → gerund). 2. Changing the point of view: *It's not difficult → C'est facile*. 3. *J'ai hâte. / Elle a 30 ans. / Tu m'as manqué(e). / Ça dépend.* 4. e.g., accidental *se* (*se me cayó*), *me gusta* structure, *hace + time*, obligatory subject pronouns, the partitive. 5. It lacks context to choose the correct register. 6. Mediation (*médiation*).

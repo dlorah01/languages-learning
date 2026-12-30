@@ -180,7 +180,7 @@ Imagine a movie. The **imparfait** is the *camera panning* across the scene: dus
 5. What is the function of the plus-que-parfait in the pattern *elle avait traversé... lorsqu'elle aperçut...*?
 6. Why is « ne ... point » rare in speech?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Passé simple = plot; imparfait = background. 2. *fut, eut, fit, vit, vint*. 3. A lingering, open, atmospheric feeling. 4. An absolute participial construction; it replaces a clause like *alors que son cœur battait*. 5. It sets what was already done before the sudden event. 6. It is a literary or archaic negation; spoken French uses *pas* (and often drops *ne*).

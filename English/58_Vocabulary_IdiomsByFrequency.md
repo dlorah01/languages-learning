@@ -740,6 +740,7 @@ Keep an "idiom log" from series, podcasts, news, and workplace messages. For eac
 14. Don't worry about the mistake. It's ___.
 15. We don't have a choice; we'll have to ___ and pay.
 16. ___, you have to decide what's best for you.
+{: start="9"}
 
 **C. Fix the Spanish-influenced idiom**
 17. The exam was bread eaten.
@@ -751,6 +752,7 @@ Keep an "idiom log" from series, podcasts, news, and workplace messages. For eac
 23. It's raining jugs.
 24. You hit the nail in the head.
 25. At the end of the days, it's your choice.
+{: start="17"}
 
 **D. Decode from context**
 26. *"He's been burning the midnight oil to finish his thesis."* → He is (a) wasting money (b) working very late (c) cooking late.
@@ -758,6 +760,7 @@ Keep an "idiom log" from series, podcasts, news, and workplace messages. For eac
 28. *"Losing that contract was a blessing in disguise."* → (a) It was a secret good (b) It turned out to be good (c) It was a disguise.
 29. *"She stole the show at the party."* → (a) She robbed (b) She got the most attention (c) She left early.
 30. *"I wouldn't hold my breath."* → (a) I don't expect it will happen (b) I'm nervous (c) I'm swimming.
+{: start="26"}
 
 **E. Tier sorting.** Decide whether each idiom is Tier 1 (use), Tier 2 (selective) or Tier 3 (recognize): *no big deal; Pandora's box; spill the beans; on the same page; kick the bucket; Achilles' heel; cut corners; the elephant in the room; at the end of the day; a Pyrrhic victory.*
 
@@ -768,12 +771,14 @@ Keep an "idiom log" from series, podcasts, news, and workplace messages. For eac
 34. It was an unexpected call.
 35. They disagree on this issue.
 36. It was very expensive.
+{: start="31"}
 
 **G. Find the register problem**
 37. In a formal report: *"The project is a piece of cake."*
 38. In a condolence message: *"I heard your grandfather kicked the bucket."*
 39. In a legal letter: *"We'll cut to the chase."*
 40. In a job interview: *"I'm over the moon to be here."* (Is it appropriate? Discuss.)
+{: start="37"}
 
 **H. Mixed idioms.** Correct: 41. *We'll burn that bridge when we come to it.* 42. *He is a wolf in sheep's skin.* 43. *It's a drop in the sea.*
 

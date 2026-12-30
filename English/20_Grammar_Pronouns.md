@@ -2,7 +2,6 @@
 layout: default
 title: "Lesson 20 — Pronouns"
 nav_order: 21
-permalink: /lessons/20/
 ---
 
 # Lesson 20 — Pronouns: Personal, Possessive, Reflexive, Reciprocal, Indefinite
@@ -174,9 +173,11 @@ Object pronouns (me, him, her, us, them) reduce heavily in connected speech, con
 **B. Reflexive or reciprocal? Choose correctly**
 4. "The two old friends hadn't seen ___ in years." (mutual)
 5. "She looked at ___ in the mirror before leaving." (self-directed)
+{: start="4"}
 
 **C. Possessive determiner or possessive pronoun**
 6. "Is this ___ book?" (before a noun) / "No, it's not ___; it's ___." (standing alone, referring to someone else's)
+{: start="6"}
 
 *(Answers at the end.)*
 

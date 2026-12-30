@@ -705,6 +705,7 @@ deeply regret / appreciate / respect / care / affect; strongly believe / recomme
 22. He's ___ lost without his phone.
 23. They were ___ unaware of the problem.
 24. I ___ agree with you. (agreement)
+{: start="11"}
 
 **C. Fix the mistake**
 25. I'm very exhausted.
@@ -723,11 +724,13 @@ deeply regret / appreciate / respect / care / affect; strongly believe / recomme
 38. It was a so nice day.
 39. My results were very unique.
 40. She is highly sad.
+{: start="25"}
 
 **D. Compare and choose** (quite UK / pretty US / fairly / rather)
 41. The restaurant was ___ good — I'd go back, but I wouldn't rave about it. (mild)
 42. The answer was ___ impossible. (completely; UK)
 43. "How was the concert?" "___ good, actually." (better than expected, UK)
+{: start="41"}
 
 **E. Replace "very + adjective" with a stronger collocation**
 44. very worried →
@@ -737,6 +740,7 @@ deeply regret / appreciate / respect / care / affect; strongly believe / recomme
 48. very different →
 49. very small →
 50. very sure →
+{: start="44"}
 
 **F. Softening practice.** Rewrite politely using a downtoner or negative softener.
 51. "Your report is bad."
@@ -744,6 +748,7 @@ deeply regret / appreciate / respect / care / affect; strongly believe / recomme
 53. "That's wrong."
 54. "The service was terrible."
 55. "We're late."
+{: start="51"}
 
 **G. Comparatives and *too/enough***. Correct if needed.
 56. The new model is very faster.
@@ -751,6 +756,7 @@ deeply regret / appreciate / respect / care / affect; strongly believe / recomme
 58. She's old enough to drive. (check)
 59. The coffee is enough hot.
 60. It's too late to call.
+{: start="56"}
 
 **H. Build sentences.** Use each collocation in a sentence about your own life: *deeply grateful; highly unlikely; fully aware; bitterly cold; fast asleep; painfully obvious; widely known; perfectly reasonable.*
 

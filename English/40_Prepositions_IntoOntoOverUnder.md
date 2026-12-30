@@ -146,6 +146,7 @@ No major systematic differences in these core distinctions between American and 
 5. "She threw a blanket ___ the sleeping baby." (covering/contact)
 6. "His grade was ___ the class average." (pure scale position)
 7. "The mouse ran ___ the table to hide." (covering/contact)
+{: start="4"}
 
 *(Answers at the end.)*
 

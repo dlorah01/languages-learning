@@ -161,10 +161,12 @@ Used identically across all registers — no formality distinction applies to ch
 6. "The concert starts in 8 PM."
 7. "I'll call you in night."
 8. "The exam is in Monday."
+{: start="6"}
 
 **C. Physical, time, or abstract? Identify the layer**
 9. "in a good mood"
 10. "on the ceiling"
+{: start="9"}
 
 *(Answers at the end.)*
 

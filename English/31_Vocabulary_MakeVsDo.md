@@ -137,10 +137,12 @@ No major systematic differences — make/do collocations function identically in
 **B. Fix the collocation error**
 6. "He does good money as a consultant."
 7. "We need to do a plan for next year."
+{: start="6"}
 
 **C. Identify: creation/production (make) or activity/task (do)?**
 8. "make an impression"
 9. "do the shopping"
+{: start="8"}
 
 *(Answers at the end.)*
 

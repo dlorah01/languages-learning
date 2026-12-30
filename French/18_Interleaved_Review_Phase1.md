@@ -26,42 +26,52 @@ You've just completed 12 dense lessons (6–17) covering the entire core grammat
 **B. Gender & Articles (Lesson 8)**
 3. Is "la mer" masculine or feminine — and how does this compare to Spanish "el mar"?
 4. What happens to "le" and "la" before a vowel sound?
+{: start="3"}
 
 **C. Negation & Questions (Lesson 9)**
 5. Negate this sentence with "ne...jamais": "Je mange de la viande."
 6. Turn "tu pars" into a neutral-register question using est-ce que.
+{: start="5"}
 
 **D. Vocabulary Families (Lesson 10)**
 7. Give the French for "always," "never," and "sometimes."
 8. What's the difference between savoir and connaître?
+{: start="7"}
 
 **E. Determiners (Lesson 11)**
 9. Why can "son livre" mean both "his book" and "her book"?
 10. What's the vowel-rule exception for "ma" → "mon"?
+{: start="9"}
 
 **F. Passé Composé Formation (Lesson 12)**
 11. Which auxiliary does "aller" take, and does its past participle agree with the subject?
 12. Give the irregular past participle for "faire" and "voir."
+{: start="11"}
 
 **G. Passé Composé vs. Imparfait (Lesson 13)**
 13. Fill in the aspect: "Il ___ (pleuvoir - imparfait) quand je ___ (sortir - passé composé)."
 14. What does "j'ai su" mean differently from "je savais"?
+{: start="13"}
 
 **H. Prepositions (Lesson 14)**
 15. Contract "à + les" and "de + le."
 16. Why is "chez" hard to translate into English?
+{: start="15"}
 
 **I. Comparatives (Lesson 15)**
 17. What's the irregular comparative of "bon"?
 18. "Elle chante mieux" — is "mieux" an adjective or adverb, and how do you know?
+{: start="17"}
 
 **J. Register (Lesson 16)**
 19. What's the safest default register with a stranger?
 20. Why does "vous" function differently from any single Spanish form?
+{: start="19"}
 
 **K. Verb Deep-Dive (Lesson 17)**
 21. What's wrong with "faire une décision," and what's correct?
 22. Translate: "It made me want to sleep."
+{: start="21"}
 
 ---
 

@@ -14,7 +14,7 @@ Pick a language below to jump into its roadmap and lessons.
 <a class="lang-card" href="German">
   <span class="lang-flag">🇩🇪</span>
   <p class="lang-name">German</p>
-  <p class="lang-meta">31 lessons · Phases 0–4 complete</p>
+  <p class="lang-meta">46 lessons · Phases 0–7 complete</p>
   <span class="lang-status active">Active</span>
 </a>
 

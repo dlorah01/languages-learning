@@ -316,7 +316,7 @@ An exam is a game with a **published rulebook** (the grid) and **recurring level
 6. What is the main trap in a synthesis of documents?
 7. Why should you always check the official sample papers and rules?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *Diplôme d'études en langue française* / *Diplôme approfondi de langue française*; they are permanent diplomas that do not expire. 2. Listening, reading, writing, speaking; each out of 25 points (total 100), with minimum thresholds per skill. 3. A synthesis neutrally restates and organizes the content of documents without opinion; an argued essay develops your own position. 4. A clear *problématique*, structure with signposts, nuanced arguments with examples, natural delivery and interaction in the discussion. 5. DELF/DALF are lifetime diplomas for a specific level; TCF/TEF are score-based tests valid typically for two years and give a level. 6. Summarizing document by document and adding opinions instead of integrating by themes. 7. Formats, durations, scoring, and requirements change and vary by center and purpose.

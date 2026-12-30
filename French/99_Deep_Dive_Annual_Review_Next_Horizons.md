@@ -254,7 +254,7 @@ A half-day agenda:
 5. Write a SMART goal template in French.
 6. Give three ways to prevent attrition.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Weekly (10 min), monthly (30 min), quarterly (2 h), annual (half-day). 2. Self-assessment is biased; objective evidence (recordings, tests, feedback) provides reliable comparison. 3. E.g., comfort zone → raise difficulty; passive-only habits → schedule output; fossilized errors → targeted correction with feedback. 4. A routine small enough to maintain even in a busy week (e.g., 20 min input, a short output task, one weekly conversation, 10 min review). 5. *D'ici [date], je serai capable de [action observable] avec [critère], en [moyens et fréquence].* 6. E.g., integrate French into daily life, keep interacting with people, create projects, rotate modalities, plan bridge routines, keep records.

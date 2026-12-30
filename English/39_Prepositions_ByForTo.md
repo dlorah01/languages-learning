@@ -157,10 +157,12 @@ Minor lexical differences exist (e.g., "twenty to three" for telling time is mor
 **B. Fix the infinitive error**
 6. "I want for learn English fluently."
 7. "She called for ask about the job."
+{: start="6"}
 
 **C. For or since? Choose correctly**
 8. "I've known her ___ we were children." (starting point)
 9. "I've known her ___ fifteen years." (duration)
+{: start="8"}
 
 *(Answers at the end.)*
 

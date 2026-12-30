@@ -152,10 +152,12 @@ No major systematic grammatical difference in passive voice formation between Am
 4. *Se rompió la ventana.* (someone/something broke it, unknown/unimportant agent)
 5. *Se conocieron en la universidad.* (reciprocal — they met each other)
 6. *Se venden casas en esta zona.*
+{: start="4"}
 
 **C. Fix the passive formation error**
 7. "The letter sent yesterday."
 8. "The cake was bake by my grandmother."
+{: start="7"}
 
 *(Answers at the end.)*
 

@@ -262,7 +262,7 @@ Picture every professional message as a gift: **courtesy is the wrapping, firmne
 5. What does *Je reviens vers vous* mean in negotiation?
 6. Why is *un agenda* a false friend?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *l'ordre du jour, le compte rendu / le PV, l'échéance / le délai.* 2. *Je comprends votre point de vue, mais..., Je ne suis pas certain que ce soit la meilleure approche, Permettez-moi de nuancer.* 3. *À condition que* / *pourvu que* + subjunctive. 4. *Augmenter de* = increase by that amount; *atteindre* = reach a level. 5. "I'll get back to you." 6. It means a personal planner/diary, not a meeting agenda.

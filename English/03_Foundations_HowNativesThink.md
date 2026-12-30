@@ -137,6 +137,7 @@ Chunks aren't just stored as word sequences — they're stored with their own bu
 **B. Identify the chunk**
 4. In "As far as I know, the meeting starts at 9," which words form the fixed discourse chunk?
 5. In "Nice to meet you, likewise," which two-word phrase is a fixed social-routine chunk?
+{: start="4"}
 
 *(Answers at the end.)*
 

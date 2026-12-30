@@ -812,27 +812,34 @@ Each week, listen to 30 minutes of the variety you know less. Note three new wor
 
 **B. Spelling.** Convert to American spelling:
 11. behaviour 12. realise 13. theatre 14. cancelled 15. licence (noun) 16. kerb 17. tyre 18. aluminium 19. pyjamas 20. programme (TV)
+{: start="11"}
 
 **C. Vocabulary.** Give the British equivalent:
 21. apartment 22. elevator 23. truck 24. sidewalk 25. gas 26. trunk (of a car) 27. cookie 28. French fries 29. potato chips 30. vacation 31. subway (trains) 32. parking lot 33. diaper 34. flashlight 35. sneakers
+{: start="21"}
 
 **D. Dangerous words.** Explain the difference in US and UK usage:
 36. pants 37. chips 38. public school 39. pissed 40. rubber 41. first floor 42. football 43. biscuit
+{: start="36"}
 
 **E. Dates and times.** What do these mean?
 44. 03/04/2026 (US) and (UK) 45. "Half ten" (UK) 46. "Quarter of six" (US) 47. "Quarter to six" (UK) 48. "Monday through Friday" vs. "Monday to Friday"
+{: start="44"}
 
 **F. Grammar preferences.** Rewrite the sentence in the other variety's typical style:
 49. "I've just eaten." (to US-style) 50. "Do you have a pen?" (to UK-style) 51. "I'll see you on the weekend." (to UK) 52. "She has gotten better." (to UK) 53. "The team is playing well." (UK may use plural: how?)
+{: start="49"}
 
 **G. Pronunciation.** Match the pronunciation to US (A) or UK (B):
 54. /ˈʃɛdjuːl/ 55. /ˈskɛdʒuːl/ 56. /təˈmɑːtəʊ/ 57. /təˈmeɪtoʊ/ 58. /ˈtjuːzdeɪ/ 59. /ˈtuːzdeɪ/ 60. /dɑːns/ 61. /dæns/
+{: start="54"}
 
 **H. Consistency edit.** Make this paragraph consistently American, then consistently British:
 "Our organisation will analyze the colour data and send a cheque to the center in the autumn. The programme manager has learnt that the lorry will arrive on Monday through Friday."
 
 **I. Identify the variety**
 62. "I'm popping to the shops to get some crisps." 63. "I'll grab the check and meet you at the elevator." 64. "He's gone to hospital with a broken leg." 65. "She's in the hospital after her surgery."
+{: start="62"}
 
 **J. Your style sheet.** Create a one-page style sheet for your own writing: chosen variety, spelling rules, date format, quotation marks, serial comma, and ten key vocabulary choices.
 

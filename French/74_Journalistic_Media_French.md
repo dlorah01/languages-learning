@@ -254,7 +254,7 @@ At first you will mostly use lens 1. Over months, lenses 2 and 3 switch on autom
 5. Say in French: "headline", "lead paragraph", "byline", "fact-check", "to cross-check sources".
 6. What are three questions you ask in critical reading?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. The information is reported but unconfirmed ("reportedly"). 2. The present of narration brings immediacy and economy to recent events. 3. An éditorial is an argumentative piece expressing a position; a dépêche is a factual agency report. 4. *Prétendre* signals doubt or skepticism; *déclarer* is neutral. 5. *le titre; le chapeau; la signature; vérifier les faits / une vérification des faits; recouper les sources.* 6. e.g., genre, source, attribution verbs, conditional, date, omissions, vocabulary framing, verification.

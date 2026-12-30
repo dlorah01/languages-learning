@@ -233,7 +233,7 @@ Singing along improves breath control, articulation, and rhythm. If you are shy,
 5. What labels in a dictionary signal slang or vulgarity?
 6. Why is it safer to recognize slang than to use it?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Because the melody and meter give it a beat, so it adds a syllable (as in verse). 2. A slang system that reverses syllables: *femme → meuf*, *fou → ouf*, *lourd → relou*. 3. Singers may break or add liaisons to fit the melody. 4. E.g., raï (Algeria), zouk (Antilles), Québécois chanson, rumba congolaise, mbalax (Senegal). 5. *fam., pop., arg., vulg.* 6. Slang changes quickly and varies by region and group; misuse can sound dated, comic, or offensive.

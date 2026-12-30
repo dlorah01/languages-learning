@@ -665,24 +665,30 @@ Keep a categorized list: introducing a topic, stating a thesis, describing evide
 
 **B. Topic sentences.** Write a topic sentence for a paragraph supporting each thesis:
 4. *Public transport investment reduces inequality more than road building.* (one reason) 5. *Remote work weakens mentoring.* (one reason)
+{: start="4"}
 
 **C. Register.** Rewrite in academic style:
 6. "Kids use phones a lot, and it's bad for them." 7. "The government looked into the problem and found out that lots of people didn't have enough money." 8. "We can't say that for sure."
+{: start="6"}
 
 **D. Hedging.** Adjust the strength of each claim:
 9. "Social media destroys relationships." 10. "This proves that the policy works." 11. "Everyone prefers online shopping."
+{: start="9"}
 
 **E. Sentence clarity.** Rewrite in two shorter sentences:
 12. "The government, which has been trying for years to implement policies to reduce poverty without much success, announced that it would invest more in education, although experts doubt it will help."
+{: start="12"}
 
 **F. Correct the errors**
 13. "The society needs the education." 14. "A lot of researches say that…" 15. "However the data show a different result." 16. "The results were surprising, they contradicted the hypothesis." 17. "Actually, the number of students is increasing." (meaning "currently") 18. "In conclusion, as a conclusion…" 19. "It depends of the context." 20. "He realized an experiment."
+{: start="13"}
 
 **G. Paraphrase.** Paraphrase and cite (the source is invented):
 "Employees who work from home two or three days per week report the highest levels of job satisfaction." (Rivera, 2022)
 
 **H. Connectors.** Fill in with a suitable connector (*however, therefore, for example, in addition, although*):
 21. Remote work saves commuting time. ______, it can reduce informal contact. 22. ______ remote work is popular, it is not suitable for all roles. 23. Some cities have promoted cycling. ______, Bogotá's Ciclovía closes main roads to cars every Sunday. 24. Costs have risen sharply; ______, many firms have reduced hiring.
+{: start="21"}
 
 **I. Reverse outline.** Take one of your past essays. Write one phrase per paragraph. Identify one paragraph to split, merge, or move.
 

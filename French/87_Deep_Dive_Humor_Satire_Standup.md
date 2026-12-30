@@ -224,7 +224,7 @@ A graded path:
 5. Why is explaining a pun in translation difficult?
 6. Give two safe techniques for producing humor as a learner.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. A pun; an understatement that says less to imply more; the alteration of a fixed phrase or proverb to produce a new meaning. 2. "That figures / I'm not surprised" (often ironic). 3. Non-literal, ironic or humorous meaning that the listener must infer from tone and context. 4. Any three of: bureaucracy, strikes and transport, food and etiquette, regional rivalries, the *râleur*, language rules, work culture. 5. The pun depends on sounds or double meanings specific to the language; translation destroys the mechanism. 6. Self-deprecation and situational or understatement humor.

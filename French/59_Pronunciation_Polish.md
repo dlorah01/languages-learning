@@ -179,7 +179,7 @@ Share the recording with a tutor or native speaker occasionally: external feedba
 4. When does a schwa usually drop, and when must it be kept?
 5. Name two English-speaker habits that hurt French rhythm.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. On the last syllable of the group (lengthening and pitch). 2. It rises, signaling continuation; without it speech sounds choppy. 3. Say [i] and round your lips as for [u]. 4. It drops after a single consonant mid-phrase; it is kept when dropping would produce three consecutive consonants. 5. Vowel reduction/schwa and diphthongization (also strong word stress).

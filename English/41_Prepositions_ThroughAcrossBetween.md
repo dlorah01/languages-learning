@@ -149,9 +149,11 @@ No major systematic differences in these prepositions' core usage between Americ
 4. "The inheritance was split ___ the two brothers."
 5. "The disease spread rapidly ___ the population."
 6. "Tensions grew ___ the three rival companies as each pursued the same contract." (distinct, pairwise relationships, despite three entities)
+{: start="4"}
 
 **C. Within or in? Choose the more precise option for emphasizing a limit**
 7. "Please submit your application ___ 48 hours of receiving this email." (emphasizing not exceeding this limit)
+{: start="7"}
 
 *(Answers at the end.)*
 

@@ -932,6 +932,7 @@ Before a meeting or call: (1) write your **one-sentence goal**; (2) choose 3 fra
 23. Hope you are fine.
 24. Let's do a presentation to the client.
 25. Waiting for your answer.
+{: start="11"}
 
 **C. Make it polite and professional**
 26. Give me the numbers.
@@ -941,12 +942,14 @@ Before a meeting or call: (1) write your **one-sentence goal**; (2) choose 3 fra
 30. Your idea is bad.
 31. Send me the invoice.
 32. Tell me what happened.
+{: start="26"}
 
 **D. Describe the trend.** Use appropriate verbs/prepositions.
 33. Sales: 10m → 12m (Q1 to Q2).
 34. Costs: 8% → 8% (no change).
 35. Profit: 5m → 3m (dropped sharply).
 36. Customers: 1,000 → 1,500 (steady growth).
+{: start="33"}
 
 **E. Complete the number language**
 37. Revenue rose ___ 4% to $20 million.
@@ -954,6 +957,7 @@ Before a meeting or call: (1) write your **one-sentence goal**; (2) choose 3 fra
 39. Prices increased ___ $2 ___ $5.
 40. There was a 10% fall ___ sales.
 41. The company's market share peaked ___ 30%.
+{: start="37"}
 
 **F. Match the jargon with the meaning**
 42. touch base — (a) detailed analysis (b) brief contact (c) cancel
@@ -961,6 +965,7 @@ Before a meeting or call: (1) write your **one-sentence goal**; (2) choose 3 fra
 44. deep dive — (a) holiday (b) detailed analysis (c) failure
 45. ballpark figure — (a) rough estimate (b) exact number (c) stadium price
 46. action item — (a) task from a meeting (b) product (c) meeting room
+{: start="42"}
 
 **G. STAR practice.** Prepare a 90-second answer to: "Tell me about a time you solved a problem under pressure." Write in STAR format with concrete numbers.
 

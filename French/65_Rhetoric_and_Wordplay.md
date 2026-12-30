@@ -206,7 +206,7 @@ Think of figures as tools for **three jobs**: **paint** (metaphor, comparison: m
 5. What are the four spellings of [vɛʁ]?
 6. When someone says « Bravo, champion ! » after you spill coffee, what do they mean?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Saying less to suggest more: *Ce n'est pas mal.* 2. The comparison uses *comme* or a similar word; the metaphor identifies directly. 3. *Logos, éthos, pathos.* 4. Oxymore. 5. *ver, verre, vers, vert.* 6. Irony: you made a mistake.

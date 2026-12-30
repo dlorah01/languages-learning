@@ -2,7 +2,6 @@
 layout: default
 title: "Lesson 26 — Parallelism & Sentence Balance"
 nav_order: 27
-permalink: /lessons/26/
 ---
 
 # Lesson 26 — Parallelism & Sentence Balance
@@ -136,9 +135,11 @@ Rhetorical parallelism (Section 2d) is often reinforced with matching stress/rhy
 **B. Fix the correlative conjunction mismatch**
 4. "He neither called me nor did he text me."
 5. "The company not only increased profits but also was expanding into new markets."
+{: start="4"}
 
 **C. Fix the resume bullet point list for parallelism**
 6. "Led cross-functional teams, improving customer satisfaction, and reduced costs by 15%."
+{: start="6"}
 
 *(Answers at the end.)*
 

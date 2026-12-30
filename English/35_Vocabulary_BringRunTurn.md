@@ -142,10 +142,12 @@ Fixed idiomatic expressions with "turn" and "run" (turn a blind eye, run in the 
 **B. Fix the "become" pattern error**
 5. "We are getting out of gas." (intending the fixed depletion pattern)
 6. "The leaves get orange in October." (intending the fixed color-change pattern)
+{: start="5"}
 
 **C. Identify the meaning family (literal/operate/manage/become/depletion)**
 7. "This medication runs in the family." (assume this means it's a hereditary trait affecting the family, not literally "running")
 8. "Turn the volume up." (literal)
+{: start="7"}
 
 *(Answers at the end.)*
 

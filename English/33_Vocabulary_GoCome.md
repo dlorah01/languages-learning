@@ -137,9 +137,11 @@ No major systematic difference — the go/come and take/bring perspective system
 **B. Take or bring? Choose based on the same perspective logic**
 4. "Please ___ your umbrella with you when you leave my house." (away from me, with the addressee)
 5. "Could you ___ some wine when you come to dinner tonight?" (toward me, at my place)
+{: start="4"}
 
 **C. Fix the perspective error**
 6. "I will go to your office tomorrow to drop off the documents." (spoken to the person whose office it is)
+{: start="6"}
 
 *(Answers at the end.)*
 

@@ -704,6 +704,7 @@ In writing and speeches, check each sentence: if there are two or more hedges, r
 13. This doesn't make sense.
 14. You are late again.
 15. No, I can't help you.
+{: start="9"}
 
 **C. Fix the error**
 16. I think that no.
@@ -716,6 +717,7 @@ In writing and speeches, check each sentence: if there are two or more hedges, r
 23. According to me, it's too expensive.
 24. It seems me that it's wrong.
 25. Could you to help me?
+{: start="16"}
 
 **D. Choose the best softener** (a bit / I'm afraid / I was wondering / apparently / kind of / to be honest / I don't think)
 26. ___ if you could lend me your pen.
@@ -725,16 +727,19 @@ In writing and speeches, check each sentence: if there are two or more hedges, r
 30. ___, I didn't enjoy the book.
 31. I'm ___ tired.
 32. ___ it's a good idea.
+{: start="26"}
 
 **E. Over-hedged → fix.** Rewrite clearly and professionally:
 33. *Um, I just kind of wanted to maybe ask if you could possibly send me the report, if you have time, sorry.*
 34. *I think that perhaps we might possibly be able to deliver on Friday, I guess.*
+{: start="33"}
 
 **F. UK/US quite.** What does each probably mean?
 35. UK: *The film was quite good.*
 36. US: *The film was quite good.*
 37. UK: *That's an interesting idea.* (in a meeting)
 38. UK: *I'll bear it in mind.*
+{: start="35"}
 
 **G. Dial it.** Rewrite *It will rain tomorrow* at three certainty levels (90%, 50%, 20%).
 
@@ -747,6 +752,7 @@ In writing and speeches, check each sentence: if there are two or more hedges, r
 40. *We should grab lunch sometime!* (said while leaving)
 41. *It's not bad.* (UK)
 42. *I hear what you're saying, but…*
+{: start="39"}
 
 *(Answers at the end.)*
 

@@ -108,12 +108,15 @@ Picture your mouth and nose as two rooms connected by a door (the soft palate/ve
 **Level 2 — nasal vowel in a short phrase:**
 5. **un bon vin** [œ̃ bɔ̃ vɛ̃] — "a good wine"
 6. **cinq enfants** [sɛ̃k ɑ̃fɑ̃] — "five children" (note: two different nasal vowels in one short phrase!)
+{: start="5"}
 
 **Level 3 — all four nasal vowels in one sentence (the classic drill from Lesson 1, now with full understanding):**
 7. **Un bon vin blanc.** [œ̃ bɔ̃ vɛ̃ blɑ̃] — "A good white wine." — contains [œ̃], [ɔ̃], [ɛ̃], [ɑ̃] in sequence
+{: start="7"}
 
 **Level 4 — natural sentence density:**
 8. **Mon oncle habite en France depuis longtemps.** [mɔ̃n‿ɔ̃kl abit ɑ̃ fʁɑ̃s dəpɥi lɔ̃tɑ̃] — "My uncle has lived in France for a long time." — five nasal vowels in one natural sentence
+{: start="8"}
 
 ---
 

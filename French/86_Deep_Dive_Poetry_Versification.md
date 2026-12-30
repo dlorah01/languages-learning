@@ -227,7 +227,7 @@ Start with **fables** (short, narrative, humorous) and **Verlaine** (musical, sh
 5. What is the difference between rimes croisées and embrassées?
 6. What is diérèse?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. 12; after the 6th syllable. 2. No. 3. It elides (does not count). 4. Feminine (the final *-ent* is silent, like a mute *e*). 5. Croisées = ABAB; embrassées = ABBA. 6. Pronouncing a vowel sequence as two syllables (e.g., *na-ti-on*) to meet the count.

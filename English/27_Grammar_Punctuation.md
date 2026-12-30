@@ -2,7 +2,6 @@
 layout: default
 title: "Lesson 27 — Advanced Punctuation"
 nav_order: 28
-permalink: /lessons/27/
 ---
 
 # Lesson 27 — Advanced Punctuation (semicolons, colons, em dashes, comma splices)
@@ -151,9 +150,11 @@ While punctuation itself isn't spoken, each mark corresponds to a distinct spoke
 **B. Semicolon or colon? Choose correctly and punctuate**
 3. "I have one request ___ please arrive on time." (elaboration)
 4. "The team worked all weekend ___ they were determined to meet the deadline." (two related independent clauses)
+{: start="3"}
 
 **C. Fix the colon error**
 5. "The ingredients you need are: flour, sugar, and eggs."
+{: start="5"}
 
 *(Answers at the end.)*
 

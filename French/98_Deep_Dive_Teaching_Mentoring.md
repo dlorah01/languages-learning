@@ -272,7 +272,7 @@ Useful teaching frames: *On utilise… quand… ; Il faut accorder… avec… ; 
 5. How should you handle a grammar question you aren't sure about?
 6. What proportion of talk time should the learner have in a conversation session?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Why it matters; the core rule; contrast with Spanish/English; examples; common errors; practice. 2. A recast repeats the learner's sentence correctly without interrupting; delayed correction collects errors and reviews them after the activity. 3. E.g., omitting subject pronouns, omitting articles (*Je mange pain*), confusing gender, mispronouncing *u/ou*, using false friends, omitting *ne* or the auxiliary. 4. Experts forget what it was like not to know and skip steps or use jargon. 5. Say you will check, consult a reliable reference, and return with the answer. 6. Roughly 70–80 percent.

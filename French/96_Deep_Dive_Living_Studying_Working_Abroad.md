@@ -279,7 +279,7 @@ Living abroad in a second language involves **language fatigue** and **culture s
 5. Which register do you use with professors and officials?
 6. What does *copain/copine* mean? Why might it be ambiguous?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. A proof of address (utility bill, lease, etc.). 2. A permanent contract versus a fixed-term contract. 3. *postuler à un poste* / *poser sa candidature*. 4. A mid-term or end-of-semester exam. 5. *Vous* (formal). 6. "Friend/pal," or "boyfriend/girlfriend" depending on context; use *ami(e)* or *pote* to be clearer.

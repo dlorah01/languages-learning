@@ -204,7 +204,7 @@ Record a **2-minute talk** in French answering: *Quels sont mes objectifs avec l
 5. What is the difference between DELF and DALF levels?
 6. Why is "the garden" a better metaphor than "the building" for Phase 5?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Input, output, feedback and repair. 2. Errors fossilize and become invisible; fluent speech hides them. 3. A tiny version of your practice on hard days, so you never do zero. 4. Speaking samples, listening comprehension percentage, reading speed, vocabulary retention, writing samples, official tests. 5. DELF covers A1–B2; DALF covers C1–C2. 6. Because mastery requires ongoing care rather than a finish line.

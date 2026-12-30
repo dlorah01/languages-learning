@@ -140,10 +140,12 @@ Modal + perfect combinations reduce heavily and predictably in speech: "must hav
 **B. Choose perfect simple or perfect continuous based on result vs. process**
 3. "I ___ (write) this report for six hours — I really need a break." (process/duration emphasis)
 4. "I ___ (write) the report — you can read it now." (result emphasis)
+{: start="3"}
 
 **C. Modal + aspect — choose the right combination**
 5. "I can't find my phone anywhere. I ___ (must/leave) it at the office." (deduction about a past action)
 6. "Don't disturb them — they ___ (might/work) on something important right now." (guess about an ongoing present action)
+{: start="5"}
 
 *(Answers at the end.)*
 

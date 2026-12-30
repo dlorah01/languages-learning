@@ -599,6 +599,7 @@ a piece of advice / information / news / evidence / furniture / equipment / lugg
 33. There has been ___ progress this year.
 34. It's a ___ problem, nothing to worry about.
 35. He felt a ___ pain in his back.
+{: start="21"}
 
 **C. Fix the mistake**
 36. I did a mistake in the report.
@@ -616,6 +617,7 @@ a piece of advice / information / news / evidence / furniture / equipment / lugg
 48. I have 25 years.
 49. He assisted the meeting.
 50. There is a big quantity of people.
+{: start="36"}
 
 **D. Match noun hubs with verb sets**
 51. decision — ___
@@ -623,6 +625,7 @@ a piece of advice / information / news / evidence / furniture / equipment / lugg
 53. risk — ___
 54. deadline — ___
 Choices: (a) meet, miss, extend, set  (b) pay, draw, attract, catch  (c) make, reach, postpone, reverse  (d) take, run, minimize, assess
+{: start="51"}
 
 **E. Build a noun hub.** For the noun **opportunity**, write 4 verbs and 4 adjectives that collocate with it. Then write two personal sentences.
 
@@ -635,16 +638,19 @@ Choices: (a) meet, miss, extend, set  (b) pay, draw, attract, catch  (c) make, r
 58. The article talks about problems. → The article ___ problems.
 59. The government will give help. → The government will ___ assistance.
 60. The results show a big change. → The results show a ___ change.
+{: start="55"}
 
 **H. Prosody check.** Which verb is natural?
 61. The storm (caused / enjoyed) severe damage.
 62. The company (benefited from / suffered) heavy losses.
 63. Students (achieve / suffer) good grades with practice.
 64. The new policy (sparked / enjoyed) controversy.
+{: start="61"}
 
 **I. Rewrite with natural collocations**
 65. "I want to do a question to you about the project because I have a big preoccupation with the time."
 66. "He made a big error and now he has a strong fever and a strong pain in his head."
+{: start="65"}
 
 *(Answers at the end.)*
 

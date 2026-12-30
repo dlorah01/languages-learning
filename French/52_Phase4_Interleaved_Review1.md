@@ -30,23 +30,27 @@ Lessons 47–51 are about **naturalness**: matching register, using idioms and c
 4. Which idiom means "to pitch in and help"?
 5. Why is "il pleut des chats et des chiens" a mistake?
 6. What does *avoir le cafard* mean?
+{: start="3"}
 
 ### C. Collocations (Lesson 49)
 7. Say in French: "to make a decision," "to ask a question," "to meet a deadline," "to implement."
 8. What is a "light verb"? Name three.
 9. Which preposition follows *s'habituer*, *penser*, and *rêver*?
+{: start="7"}
 
 ### D. Prepositions (Lesson 50)
 10. "I've lived here for three years" (still true) vs. "I lived there for three years" (finished): say both in French.
 11. What is the difference between *dans deux heures* and *en deux heures*?
 12. *En vélo* or *à vélo*? *En train* or *à train*?
 13. *Pour* or *par*: "a gift ___ you" / "written ___ Marie."
+{: start="10"}
 
 ### E. Writing (Lesson 51)
 14. Where do spaces go in French punctuation (?, !, :, ;)?
 15. Write the formal closing formula and the neutral closing formula.
 16. Are days, months, and languages capitalized in French?
 17. What is *objet* and where does it go?
+{: start="14"}
 
 ### F. Spaced Review from Earlier Phases
 18. (Lesson 26) Give the subjunctive of *avoir* for *je* and *nous*.
@@ -54,6 +58,7 @@ Lessons 47–51 are about **naturalness**: matching register, using idioms and c
 20. (Lesson 24) Replace the noun with a pronoun: "Je parle de ce projet." / "Je vais à Paris."
 21. (Lesson 31) What is the more natural alternative to "Le français est parlé ici"?
 22. (Lesson 45) How is *je ne sais pas* usually reduced in fast casual speech?
+{: start="18"}
 
 ---
 

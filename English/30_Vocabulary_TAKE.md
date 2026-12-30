@@ -153,10 +153,12 @@ No major systematic differences in the core "take" collocations. One minor excep
 **B. Fix the collocation error**
 5. "The wedding will make place in June."
 6. "I always make notes during meetings."
+{: start="5"}
 
 **C. Take, tolerate, or duration — identify the meaning**
 7. "I can't take this noise anymore."
 8. "It takes about an hour to bake this cake."
+{: start="7"}
 
 *(Answers at the end.)*
 

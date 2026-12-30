@@ -1,5 +1,5 @@
 ---
-title: "Lesson 11 — Dativ: The "To/For" Case"
+title: 'Lesson 11 — Dativ: The "To/For" Case'
 layout: default
 nav_order: 11
 ---

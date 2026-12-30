@@ -698,16 +698,20 @@ Each week, rewrite three real emails (or imagined ones) using the template bank.
 
 **B. Greetings and sign-offs.** Choose a suitable greeting and sign-off:
 6. To your friendly teammate Sam. 7. To a client, Ms. Alvarez, first contact. 8. To an unknown hiring manager. 9. To a UK recruiter, Mr. Hughes (a named person), a formal letter-style email.
+{: start="6"}
 
 **C. Rewrite politely**
 10. "Send me the report today." 11. "I need the information now." 12. "Tell me the time of the meeting." 13. "You didn't answer my email."
 14. "I want that you confirm the date."
+{: start="10"}
 
 **D. Fix the translated phrases**
 15. "Without more, I say goodbye." 16. "I send you attached the invoice." 17. "I'm waiting for your news." 18. "Please be informed that the office is closed." 19. "I have a doubt about the contract." 20. "Remember me the meeting, please." 21. "Cordial greeting," 22. "I hope your answer."
+{: start="15"}
 
 **E. Grammar in emails.** Correct:
 23. "I look forward to hear from you." 24. "Thank you for inform me." 25. "Please find attach the file." 26. "Sorry for the inconvenients." 27. "We have some informations for you." 28. "The meeting is in Monday at three."
+{: start="23"}
 
 **F. Order the email.** Put the parts in a logical order: (a) Best regards, Ana (b) Hi Carlos, (c) Could you send me the figures by Thursday? (d) Subject: Request: Q3 figures (e) Thanks so much for your help. (f) I'm preparing the Q3 report for Friday's meeting.
 

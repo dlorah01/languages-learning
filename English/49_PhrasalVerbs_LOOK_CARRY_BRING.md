@@ -314,6 +314,7 @@ Notice that in professional writing, formal verbs like *investigate, conduct, im
 6. **Linking:** *look it up* → /lʊk ɪ ˈtʌp/ ("loo-ki-tup"). *Bring it up* → /brɪŋ ɪ ˈtʌp/ ("brin-gi-tup"): in fast speech the /ŋ/ links to the vowel with a light /g/ sound. *Carry on* → /ˈkæri ɒn/ with a glide /j/ between: "carry-yon".
 7. **Reduction:** *looking forward to* often becomes /ˈlʊkɪŋ ˈfɔːrwərd tə/ with a weak *to*. In emails you write it in full; in speech it contracts.
 8. **Minimal pairs for LOOK/LUCK/LAKE:** /lʊk/, /lʌk/, /leɪk/. Practice the three.
+{: start="6"}
 
 ---
 
@@ -501,6 +502,7 @@ Review days 1, 3, 7, 14, 30; say the sentence aloud.
 17. "Things are looking up." → a) searching b) improving c) being checked
 18. "They carried off the plan perfectly." → a) stole b) succeeded with c) delayed
 19. "Look out!" → a) search b) be careful c) admire
+{: start="16"}
 
 **C. Fix the mistake**
 20. I'm looking my keys.
@@ -514,6 +516,7 @@ Review days 1, 3, 7, 14, 30; say the sentence aloud.
 28. The meeting was carried on to Friday.
 29. I was looking forward to your answer to me.
 30. She carries a red dress.
+{: start="20"}
 
 **D. Pronoun placement — rewrite using a pronoun**
 31. Look up the number. → ___
@@ -521,6 +524,7 @@ Review days 1, 3, 7, 14, 30; say the sentence aloud.
 33. Carry out the plan. → ___
 34. Look after the kids. → ___ (pronoun after the whole verb)
 35. Look into the matter. → ___
+{: start="31"}
 
 **E. Register upgrade — replace with a formal verb**
 36. We will look into the matter. →
@@ -528,12 +532,14 @@ Review days 1, 3, 7, 14, 30; say the sentence aloud.
 38. The reforms brought about change. →
 39. He looked up to his teacher. →
 40. They brought in new rules. →
+{: start="36"}
 
 **F. Three-part verbs — complete**
 41. I'm really looking ___ ___ the holidays.
 42. He looks ___ ___ people who haven't studied.
 43. I look ___ ___ my older brother.
 44. Look ___ ___ for typos before you submit.
+{: start="41"}
 
 *(Answers at the end.)*
 
@@ -600,6 +606,7 @@ You: "I'll look into it right away. I'll bring it up with the shipping team and 
 
 **B.**
 16. b 17. b 18. b 19. b
+{: start="16"}
 
 **C.**
 20. *I'm looking for my keys.*
@@ -613,6 +620,7 @@ You: "I'll look into it right away. I'll bring it up with the shipping team and 
 28. *The meeting was brought forward / put off to Friday.* (depending on direction: "brought forward" = earlier; "put off/pushed back" = later)
 29. *I was looking forward to your reply.*
 30. *She is wearing a red dress.*
+{: start="20"}
 
 **D.**
 31. Look it up.
@@ -620,6 +628,7 @@ You: "I'll look into it right away. I'll bring it up with the shipping team and 
 33. Carry it out.
 34. Look after them.
 35. Look into it.
+{: start="31"}
 
 **E.**
 36. We will **investigate** the matter.
@@ -627,12 +636,14 @@ You: "I'll look into it right away. I'll bring it up with the shipping team and 
 38. The reforms **effected / caused** change.
 39. He **admired** his teacher.
 40. They **introduced** new rules.
+{: start="36"}
 
 **F.**
 41. forward to
 42. down on
 43. up to
 44. out
+{: start="41"}
 
 **Mini Quiz**
 1. *Look at* = direct your eyes or consider; *look for* = search; *look into* = investigate.

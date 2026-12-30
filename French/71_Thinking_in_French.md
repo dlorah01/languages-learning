@@ -199,7 +199,7 @@ Imagine your mind as a forest. For each idea, the **Spanish trail** is a wide, w
 5. Give three French phrases you can use when you cannot find a word.
 6. What does the weekly check measure?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Bilinguals keep all languages active and improve at selecting one; the goal is direct retrieval. 2. Describing a missing word in French so you stay in the language; it trains direct retrieval and keeps conversation flowing. 3. Labeling, commenting, planning, reasoning, feeling. 4. Natives retrieve ready-made phrases and fill in slots instead of building word by word. 5. *Comment dit-on... ?, C'est un truc qui sert à..., Je cherche le mot... c'est quand on..., Comment ça s'appelle ?* 6. Switches to Spanish/English and long pauses in a spontaneous monologue.

@@ -38,7 +38,7 @@ c) « Salut, ton chauffage est cassé. »
 
 **A4.** Fix the false friend: « Je suis excité de te voir. »
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 A1. *Je vous prie de bien vouloir m'envoyer le fichier.* / *Pouvez-vous m'envoyer le fichier ?* / *Tu peux m'envoyer le fichier ?*
@@ -59,7 +59,7 @@ a) to faint b) to stand someone up c) to feel low d) to butt in e) to cost a for
 
 **B3.** Use *avoir hâte de*, *tenir à*, *se rendre compte que* in sentences about your life.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 B1. 1-b, 2-e, 3-c, 4-d, 5-a.
@@ -91,7 +91,7 @@ B3. Answers vary: check for correct prepositions (*avoir hâte **de***, *tenir *
 
 **C3. Recognize.** Give the modern equivalent: *qu'il fût; qu'elle eût; il vint; ils firent*.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 C1. 1. à 2. à 3. sur 4. au / à 5. depuis 6. il y a.
@@ -112,7 +112,7 @@ Read this short passage, then answer in French.
 3. Rewrite the first two sentences in spoken French (passé composé).
 4. Find one collocation to add to your mining log.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Plot: *resta, ouvrit, sortit*. Background: *tombait, savait*. Earlier: *avait promis*. 2. It reveals a decision/foreboding and leaves tension (the conditional marks future-in-the-past). 3. *La pluie tombait sans bruit sur la place déserte. Louis est resté un long moment immobile, la main sur la poignée, puis il a ouvert la porte et il est sorti.* 4. *tenir parole* (to keep one's word) is a good candidate.

@@ -156,10 +156,12 @@ No major structural differences. Both varieties use this system identically. One
 4. "The ground is wet — it ___ (rain) last night." (confident deduction)
 5. "She ___ (not/receive) my email — that's why she hasn't replied." (confident negative deduction)
 6. "You ___ (call) me — I was really worried!" (criticism/regret)
+{: start="4"}
 
 **C. Identify: neutral deduction or implied criticism?**
 7. "You should have double-checked the numbers before submitting the report."
 8. "The report should have arrived by now, based on the shipping schedule."
+{: start="7"}
 
 *(Answers at the end.)*
 

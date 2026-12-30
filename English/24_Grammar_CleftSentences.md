@@ -2,7 +2,6 @@
 layout: default
 title: "Lesson 24 — Cleft Sentences"
 nav_order: 25
-permalink: /lessons/24/
 ---
 
 # Lesson 24 — Cleft Sentences (It was John who..., What I need is...)
@@ -140,10 +139,12 @@ The emphasized element in an it-cleft ("It was **JOHN** who...") or the final el
 **B. Convert to a wh-cleft**
 3. "I need more time." (emphasize "more time") → What ___
 4. "Her attitude surprised me the most." → What ___
+{: start="3"}
 
 **C. Fix the error**
 5. "Maria was who organized the event."
 6. "The vase John broke." (attempting emphasis, Spanish-style fronting)
+{: start="5"}
 
 *(Answers at the end.)*
 

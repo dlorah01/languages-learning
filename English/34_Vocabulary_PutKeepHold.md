@@ -145,10 +145,12 @@ No major systematic differences in core meaning or collocations across American 
 
 **B. Complete with keep + gerund**
 5. "He ___ (interrupt) me during the presentation." (repeated, mildly frustrating)
+{: start="5"}
 
 **C. Fix the collocation error**
 6. "I need to hold a secret from my sister."
 7. "She puts a diary every day." (intending an ongoing habit)
+{: start="6"}
 
 *(Answers at the end.)*
 

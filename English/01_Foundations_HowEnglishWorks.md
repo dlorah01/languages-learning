@@ -169,9 +169,11 @@ You'll see this same skeleton reused constantly starting in Lesson 6.
 **B. Add the missing dummy subject**
 4. "___ is important to arrive early."
 5. "___'s no reason to worry."
+{: start="4"}
 
 **C. Identify content vs. function words**
 6. Underline only the words you'd *stress* in natural speech: *"I think she's already left for the airport."*
+{: start="6"}
 
 *(Answers at the end of this file.)*
 

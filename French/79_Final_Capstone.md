@@ -73,7 +73,7 @@ This is a **diagnostic and a celebration**. It is not an official exam; it is a 
 3. *Les lettres qu'il m'a écrit sont arrivés.*
 4. *Elle est très sensible, elle prend toujours des décisions rationnelles.*
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 **Part A.** 1. *Il pleuvait quand nous sommes sortis.* 2. *Si j'avais plus de temps, je voyagerais davantage.* 3. *viennes / finissions.* 4. *sache.* 5. *prises.* 6. *parlé / embrassées.* (*se parler* = COI, no agreement; *s'embrasser* = COD, agreement.) 7. *viendra.* 8. *soit.* 9. *partirait.* 10. *Je lui donne le livre. / Nous en parlons. / Elle les a vus hier.*
@@ -97,7 +97,7 @@ This is a **diagnostic and a celebration**. It is not an official exam; it is a 
 
 **Part B (5 minutes).** Describe in French, without naming it: *un tournevis, le chômage, une télécommande* (circumlocution).
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *prendre / poser / passer / faire / prendre.* 2. *lapin / tête / gorge / sel / éponge.* 3. *...craint l'eau froide. / ...l'oiseau fait son nid. / ...récolte la tempête.* 4. *mettre en œuvre; reposer sur / s'appuyer sur; consister à; tenir compte de / prendre en compte.* 5. *Actuellement* = currently / *en fait* = actually; *assister à* = attend / *aider* = assist; *éventuellement* = possibly / *finalement* = eventually; *une conférence* = lecture / *une réunion* = meeting. 6. content < heureux < ravi < comblé; agacé < énervé < en colère < furieux.

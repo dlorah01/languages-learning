@@ -733,24 +733,31 @@ Once a month, choose one old text, edit it, and compare. Record the three bigges
 
 **B. Nominalization → verb**
 5. We conducted an investigation of the problem. 6. There was a significant improvement in performance. 7. The team made a decision to postpone the launch. 8. The implementation of the policy caused a reduction in costs.
+{: start="5"}
 
 **C. Passive → active (where appropriate)**
 9. The report was prepared by the finance team. 10. Mistakes were made during the process. (rewrite so someone is responsible) 11. The samples were heated to 80°C. (keep passive? why?)
+{: start="9"}
 
 **D. Tone repair.** Rewrite politely and clearly:
 12. "You didn't send the files." 13. "Answer my email." 14. "As per my last email, the deadline is Friday." 15. "I'm very disappointed with your work." 16. "I need this ASAP!!!"
+{: start="12"}
 
 **E. Clarity.** Fix the ambiguity:
 17. "Laura told Carmen that she should apply." 18. "Walking into the room, the lights were off." 19. "He only wants the red one." (he wants no other color) 20. "The team reviewed the report and the plan, which was approved."
+{: start="17"}
 
 **F. Parallelism**
 21. "She enjoys cooking, to paint, and going for walks." 22. "The job requires organizing events, to manage budgets, and communication with clients."
+{: start="21"}
 
 **G. Spanish-influenced patterns.** Edit:
 23. "In relation with the project, it is necessary to make reference to the budget." 24. "A total of 20 persons assisted to the conference." 25. "With the objective of improving the service, we proceeded to realize a survey." 26. "In the last years, the informations are more accessible."
+{: start="23"}
 
 **H. Commonly confused words.** Choose the correct word:
 27. The (affect/effect) of the new policy was immediate. 28. I'd like to (advice/advise) you to wait. 29. We got fewer/less complaints this year. 30. (Its/It's) important to check (your/you're) work. 31. The results were better (then/than) expected. 32. Please (accept/except) our apologies.
+{: start="27"}
 
 **I. Full edit.** Edit this email for tone, style, and clarity (aim for under 60 words):
 > "Dear Ms. Vargas, I am writing to you in order to inform you that in relation to the invoice number 2231, we have detected that exists an error in the amount, due to the fact that the amount that appears is superior to what was agreed. It is necessary that you make the correction of it as soon as possible. I remain attentive to your news. Attentively, Pedro."

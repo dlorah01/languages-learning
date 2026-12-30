@@ -172,9 +172,11 @@ No major structural difference. One stylistic note: in casual speech, especially
 5. "If it will snow, we will build a snowman."
 6. "If I would win the lottery, I would buy a house."
 7. "If I would have known, I would have told you."
+{: start="5"}
 
 **C. Construct a mixed conditional**
 8. Combine: "I didn't learn to swim as a kid" (past, unreal) + "I'm afraid of water now" (present result) into one mixed conditional sentence.
+{: start="8"}
 
 *(Answers at the end.)*
 

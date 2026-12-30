@@ -797,6 +797,7 @@ Review on days 1, 3, 7, 14, 30.
 8. 8 p.m. arriving at a restaurant: ___ (Good evening / Good night)
 9. 11 p.m. leaving a friend's house: ___ (Good evening / Good night)
 10. Leaving work to see a colleague tomorrow: ___ (Until tomorrow / See you tomorrow)
+{: start="7"}
 
 **C. Fix the mistake**
 11. Welcome. (said after "Thank you")
@@ -809,17 +810,20 @@ Review on days 1, 3, 7, 14, 30.
 18. No, no, it's nothing. It's old. (reply to "I love your jacket")
 19. I go now.
 20. What are you? (asking nationality)
+{: start="11"}
 
 **D. Respond to the compliment (accept it naturally)**
 21. *You did a great job on the report.*
 22. *Your English is really good.*
 23. *I love your bag.*
 24. *You look great today.*
+{: start="21"}
 
 **E. Decline politely** (thanks + decline + reason + alternative)
 25. *Do you want to come to the cinema tonight?* (you have an exam tomorrow)
 26. *Would you like to join us for dinner on Friday?* (you're traveling)
 27. *Can you help me move on Saturday?* (you have a family event)
+{: start="25"}
 
 **F. Ritual or real?** Decide whether each is probably a real plan or a ritual goodbye.
 28. *We should grab lunch sometime.*
@@ -827,14 +831,17 @@ Review on days 1, 3, 7, 14, 30.
 30. *Let's keep in touch.*
 31. *Drop by anytime!*
 32. *Can I get you a coffee tomorrow morning?*
+{: start="28"}
 
 **G. Exit lines.** Write a three-part exit (signal + reason + warm wish) for each:
 33. at a party;
 34. in the hallway at work;
 35. after a long phone call with a friend.
+{: start="33"}
 
 **H. Topic check.** Mark each as Safe (S), Careful (C), or Avoid (A) with a new acquaintance:
 36. the weather; 37. salary; 38. weekend plans; 39. someone's weight; 40. travel; 41. politics; 42. a TV series; 43. someone's age; 44. health problems; 45. food.
+{: start="36"}
 
 **I. Role-play.** Write a 10-line dialogue: you meet a person at a conference, introduce yourself, make small talk (job + travel), receive a compliment, and exit.
 
@@ -842,6 +849,7 @@ Review on days 1, 3, 7, 14, 30.
 46. *Would you like something to drink?* (you do, water)
 47. *More pasta?* (you don't; you're full)
 48. *Can I help you with that bag?* (you do)
+{: start="46"}
 
 *(Answers at the end.)*
 

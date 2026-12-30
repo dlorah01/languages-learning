@@ -33,7 +33,7 @@ Answer in French, one or two sentences each.
 4. Citez trois façons concrètes de mesurer vos progrès.
 5. Quelle est la différence entre le DELF et le DALF ?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. L'entrée (input), la production (output), et le retour d'information avec correction. 2. Les erreurs se fossilisent et deviennent invisibles ; la fluidité les masque. 3. Faire une version minimale de sa pratique les jours difficiles, pour ne jamais faire zéro. 4. Enregistrements mensuels, test d'écoute, vitesse de lecture, rétention du lexique, échantillons écrits, examens officiels. 5. Le DELF couvre A1–B2, le DALF C1–C2.
@@ -59,7 +59,7 @@ Answer in French, one or two sentences each.
 
 **B4.** Explain in two sentences the "recognize vs. produce" strategy.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 B1. 1-c, 2-b, 3-a, 4-d, 5-e.
@@ -87,7 +87,7 @@ B4. Understand all varieties, but pick a main target for production; recognize r
 
 **C4.** Correct the typography: *Il a dit: "Quelle surprise!" et il est parti...*
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 C1. Accroche, contexte, définition/délimitation, problématique, annonce du plan; conclusion: bilan, ouverture.
@@ -117,7 +117,7 @@ C4. *Il a dit : « Quelle surprise ! » et il est parti...* (spaces before : and
 
 **D4.** Name the three modes of persuasion and give one linguistic cue for each.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 D1. 1. métaphore; 2. litote; 3. oxymore; 4. anaphore; 5. chiasme; 6. hyperbole.
@@ -147,7 +147,7 @@ D4. Logos (*Les chiffres montrent que...*), éthos (*Après vingt ans d'expérie
 2. « Je note le rendez-vous dans mon agenda de réunion. »
 3. « Cette solution supporte ce format. »
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 E1. *l'ordre du jour, le compte rendu / le PV, l'échéance / le délai, une action à mener, présider une réunion / animer, prendre la parole.*
@@ -181,7 +181,7 @@ E5. 1. *assister* = attend; use *aider*. 2. *agenda* = planner; use *l'ordre du 
 **F5. Prepositions (Lesson 50).**
 1. Il s'intéresse ___ l'art. 2. Je compte ___ toi. 3. Elle habite ___ Brésil. 4. Je travaille ici ___ trois ans.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 F1. 1. viendra; 2. fasse; 3. puisse; 4. est parti.

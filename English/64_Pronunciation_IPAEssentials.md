@@ -682,12 +682,15 @@ Each day pick 5 words you hear. Write the IPA from memory, then check in the dic
 
 **B. Write the IPA (US) for these words**
 11. fish 12. three 13. judge 14. sing 15. house 16. very 17. zoo 18. shoe 19. think 20. bed
+{: start="11"}
 
 **C. Minimal pairs: write the IPA of both words**
 21. bad / bed 22. full / fool 23. pin / bin 24. vest / best 25. sink / think 26. peace / peas 27. share / chair 28. law / low
+{: start="21"}
 
 **D. Identify the sound (underlined portion): write the symbol**
 29. **th**ink 30. **th**is 31. si**ng** 32. **sh**oe 33. mea**s**ure 34. **ch**eese 35. **j**am 36. **y**es 37. **h**ouse 38. b**oo**k 39. f**oo**d 40. c**u**p
+{: start="29"}
 
 **E. Odd one out (different vowel sound)**
 41. seat, sit, feet, green
@@ -695,6 +698,7 @@ Each day pick 5 words you hear. Write the IPA from memory, then check in the dic
 43. food, book, blue, shoe
 44. think, three, this, thing
 45. bed, said, head, bad
+{: start="41"}
 
 **F. Fix the Spanish-influenced pronunciation: write the correct IPA**
 46. *school* pronounced "eschool"
@@ -704,15 +708,19 @@ Each day pick 5 words you hear. Write the IPA from memory, then check in the dic
 50. *pin* pronounced "bin"
 51. *Wednesday* pronounced "wed-nes-day"
 52. *sing* pronounced "sing-g"
+{: start="46"}
 
 **G. Count the syllables and mark stress (use ˈ)**
 53. /ɪkˈskjuːz/ 54. /ˈkʌmftərbəl/ 55. /əˈbaʊt/ 56. /ˌɪntəˈrʌpt/
+{: start="53"}
 
 **H. Voicing: choose /s/, /z/ or /ɪz/ for the plural**
 57. cats 58. dogs 59. buses 60. books 61. dishes 62. days
+{: start="57"}
 
 **I. -ed endings: choose /t/, /d/ or /ɪd/**
 63. walked 64. played 65. wanted 66. missed 67. cleaned 68. needed
+{: start="63"}
 
 **J. Self-recording task.** Record yourself reading: *Six sick sheep sit in the ship. I think the thin thief thought of three things.* Compare with a dictionary audio and write three differences you hear.
 

@@ -298,7 +298,7 @@ Conversation topics: food, travel, culture, work, local news are common; direct 
 5. What is *la galette des rois* and what does the *fève* do?
 6. How do you ask for tap water in a restaurant?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *Bonjour* (plus *madame/monsieur*). 2. *Le menu* is a fixed-price meal; *la carte* is the list of dishes. 3. Québec: *déjeuner* = breakfast, *dîner* = lunch, *souper* = dinner; France: *petit-déjeuner* = breakfast, *déjeuner* = lunch, *dîner* = dinner. 4. A flat with two main rooms (living room and one bedroom). 5. A cake eaten around 6 January; the person who finds the *fève* (charm) becomes king or queen for the day. 6. *Une carafe d'eau, s'il vous plaît.*

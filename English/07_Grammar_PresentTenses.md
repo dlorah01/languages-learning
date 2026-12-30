@@ -184,10 +184,12 @@ For stative verbs, use this filter question: **"Is this something I'm actively *
 4. I ___ (know) her for five years.
 5. I ___ (run) — that's why I'm out of breath. (emphasize ongoing activity, recently stopped)
 6. He ___ (finish) the report — it's on your desk now.
+{: start="4"}
 
 **C. Spot and fix the stative-verb error**
 7. "I am wanting to ask you something."
 8. "This soup is tasting delicious." (assume passive perception, not active testing)
+{: start="7"}
 
 *(Answers at the end.)*
 

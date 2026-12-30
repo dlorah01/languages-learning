@@ -443,6 +443,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *Could you help me with this, please?*
 2. *Can you give me a hand with this?*
 1. *Help me out, would you?* / *Gimme a hand?*
+{: start="5"}
 
 **B. Asking for information**
 5. *I should be grateful if you would inform me of the date of the meeting.*
@@ -450,6 +451,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *When is the meeting, please?*
 2. *When's the meeting?*
 1. *Meeting—when?*
+{: start="5"}
 
 **C. Asking permission**
 5. *May I be permitted to leave early?*
@@ -457,6 +459,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *Is it okay if I leave early?*
 2. *Can I head out early?*
 1. *I'm off early, yeah?*
+{: start="5"}
 
 **D. Apologizing**
 5. *I sincerely apologize for any inconvenience this may have caused.*
@@ -464,6 +467,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *Sorry about that.*
 2. *My bad.* (US) / *Sorry, mate.* (UK)
 1. *Oops, my fault!*
+{: start="5"}
 
 **E. Thanking**
 5. *I wish to express my sincere gratitude for your invaluable assistance.*
@@ -471,6 +475,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *Thanks a lot for your help.*
 2. *Thanks! You're a lifesaver.*
 1. *Cheers! / Thanks a million!*
+{: start="5"}
 
 **F. Declining an invitation**
 5. *Regrettably, I shall be unable to attend.*
@@ -478,6 +483,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *Sorry, I can't make it.*
 2. *I'll have to pass, thanks.*
 1. *Nah, can't make it, sorry.*
+{: start="5"}
 
 **G. Disagreeing**
 5. *With respect, I am unable to concur with that assessment.*
@@ -485,6 +491,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *I don't think I agree.*
 2. *I'm not sure about that.*
 1. *No way. / Come on, that's rubbish.*
+{: start="5"}
 
 **H. Giving bad news**
 5. *We regret to inform you that your application has been unsuccessful.*
@@ -492,6 +499,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *I'm sorry to say that it didn't work out.*
 2. *Bad news: it fell through.*
 1. *It's a no-go.*
+{: start="5"}
 
 **I. Complaining**
 5. *I wish to lodge a formal complaint regarding the service I received.*
@@ -499,6 +507,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *I'm not happy with the service.*
 2. *The service was pretty bad, honestly.*
 1. *That service was rubbish / a joke.*
+{: start="5"}
 
 **J. Ending a conversation**
 5. *I must take my leave. It has been a pleasure.*
@@ -506,6 +515,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *I should get going. Nice talking to you.*
 2. *Gotta run. Catch you later.*
 1. *Laters. / I'm off.*
+{: start="5"}
 
 **K. Greeting**
 5. *Good afternoon. How do you do?*
@@ -513,6 +523,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *Hello, nice to meet you.*
 2. *Hi! How's it going?*
 1. *Hey! What's up? / Alright? (UK)*
+{: start="5"}
 
 **L. Asking someone to wait**
 5. *I would be obliged if you could wait a moment.*
@@ -520,6 +531,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *Could you hold on a second, please?*
 2. *Hang on a sec.*
 1. *Gimme a sec.*
+{: start="5"}
 
 **M. Giving advice**
 5. *It would be advisable to consult a specialist.*
@@ -527,6 +539,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *You should talk to a specialist.*
 2. *You'd better see a specialist.*
 1. *Just go see someone, man.*
+{: start="5"}
 
 **N. Agreeing**
 5. *I entirely concur.*
@@ -534,6 +547,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *I agree.*
 2. *Yeah, totally.*
 1. *You bet! / Exactly!*
+{: start="5"}
 
 **O. Saying "I don't know"**
 5. *I am afraid I am unable to provide that information at present.*
@@ -541,6 +555,7 @@ Review on days 1, 3, 7, 14, 30.
 3. *I'm not sure.*
 2. *No idea.*
 1. *Dunno. / Search me.*
+{: start="5"}
 
 ### 12.2 One message, four registers
 
@@ -642,6 +657,7 @@ Review on days 1, 3, 7, 14, 30.
 12. *Help me.*
 13. *Send me the file.*
 14. *Be quiet.*
+{: start="9"}
 
 **C. Change the register**
 Make formal → neutral:
@@ -651,6 +667,7 @@ Make informal → formal:
 17. *Can you find out when the meeting is?*
 18. *We need to put off the launch.*
 19. *Sorry, I can't make it.*
+{: start="15"}
 
 **D. Fix the register mistake**
 20. (Email to a professor you don't know) *Hey, I wanna ask something about the exam.*
@@ -664,6 +681,7 @@ Make informal → formal:
 28. (Email) *Please revert back to me ASAP.*
 29. (Asking someone to repeat) *What?*
 30. (Greeting a new client) *What's up?*
+{: start="20"}
 
 **E. Phrasal ↔ Latinate**
 Give the formal equivalent:
@@ -678,6 +696,7 @@ Give the informal equivalent:
 38. *assist* →
 39. *purchase* →
 40. *inform* →
+{: start="31"}
 
 **F. Softening disagreement.** Make these less direct:
 41. *You're wrong.*
@@ -685,6 +704,7 @@ Give the informal equivalent:
 43. *I don't like it.*
 44. *This is a bad idea.*
 45. *You made a mistake.*
+{: start="41"}
 
 **G. Build a ladder.** For the function "refusing an offer of food," write five rungs from very formal to slang.
 
@@ -695,6 +715,7 @@ Give the informal equivalent:
 47. *Could you close the window.* (↘ falling, flat)
 48. *Thanks!* (high, bright)
 49. *Thanks.* (low, flat)
+{: start="46"}
 
 *(Answers at the end.)*
 
@@ -817,6 +838,7 @@ You: "I think the structure is really clear, and your examples are strong. One t
 3. *No, thanks, I'm full.*
 2. *I'm good, thanks.*
 1. *Nah, I'm stuffed.*
+{: start="5"}
 
 **H.** (Model)
 (a) *Running late, traffic's awful. Start without me!*

@@ -304,6 +304,7 @@ A resume might say *"established a new department"* (formal); in an interview, *
 
 6. **Linking:** *turn it on* → /tɜːr nɪ ˈtɒn/ ("tur-ni-ton"). *Set it up* → /sɛ ˈtɪ ˈtʌp/. In fast speech, the /t/ often becomes a flap in US English.
 7. **Distinguish the three vowels in "set, sit, seat":** /ɛ/, /ɪ/, /iː/. Practice minimal pairs: *set–sit–seat*, *bed–bid–bead*.
+{: start="6"}
 
 ---
 
@@ -483,6 +484,7 @@ Review days 1, 3, 7, 14, 30. Always say the sentence aloud.
 15. "The talks broke down." → a) ended in failure b) became friendly c) were analyzed
 16. "Let's break down the budget." → a) end it b) analyze it c) escape from it
 17. "The alarm was set off by smoke." → a) delayed b) triggered c) established
+{: start="13"}
 
 **C. Fix the mistake**
 18. Turn on it, please.
@@ -493,6 +495,7 @@ Review days 1, 3, 7, 14, 30. Always say the sentence aloud.
 23. They put up a company in 2015.
 24. Turn out the TV. (American English)
 25. He set about to fix the car.
+{: start="18"}
 
 **D. Pronoun placement — rewrite using a pronoun**
 26. Set up the equipment. → ___
@@ -500,6 +503,7 @@ Review days 1, 3, 7, 14, 30. Always say the sentence aloud.
 28. Break down the costs. → ___
 29. Turn in your essay. → ___
 30. Set aside some money. → ___
+{: start="26"}
 
 **E. Register upgrade — replace with a formal verb**
 31. They set up a foundation. →
@@ -507,11 +511,13 @@ Review days 1, 3, 7, 14, 30. Always say the sentence aloud.
 33. The storm set back the schedule. →
 34. A fire broke out. →
 35. The report sets out our objectives. →
+{: start="31"}
 
 **F. Three-part verbs — complete**
 36. She broke ___ ___ him last summer.
 37. He is set ___ becoming a pilot. (determined)
 38. They set ___ ___ painting the room as soon as they arrived.
+{: start="36"}
 
 *(Answers at the end.)*
 
@@ -580,6 +586,7 @@ You: "Honestly, it would have set me back on my own goals. I'd set out to start 
 
 **B.**
 13. b 14. a 15. a 16. b 17. b
+{: start="13"}
 
 **C.**
 18. *Turn it on, please.*
@@ -590,6 +597,7 @@ You: "Honestly, it would have set me back on my own goals. I'd set out to start 
 23. *They set up a company in 2015.*
 24. *Turn off the TV.*
 25. *He set about fixing the car.*
+{: start="18"}
 
 **D.**
 26. Set it up.
@@ -597,6 +605,7 @@ You: "Honestly, it would have set me back on my own goals. I'd set out to start 
 28. Break it down.
 29. Turn it in.
 30. Set some aside. (the pronoun "some" goes in the middle; alternative: *Set it aside.*)
+{: start="26"}
 
 **E.**
 31. They **established** a foundation.
@@ -604,11 +613,13 @@ You: "Honestly, it would have set me back on my own goals. I'd set out to start 
 33. The storm **delayed** the schedule.
 34. A fire **erupted**.
 35. The report **outlines / states** our objectives.
+{: start="31"}
 
 **F.**
 36. up with
 37. on
 38. about
+{: start="36"}
 
 **Mini Quiz**
 1. (a) Machine fails: *The car broke down.* (b) Person cries or collapses: *She broke down in tears.* (c) Analyze: *Break down the costs.* (Also: talks fail.)

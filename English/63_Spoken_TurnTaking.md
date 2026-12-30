@@ -701,6 +701,7 @@ Review on days 1, 3, 7, 14, 30.
  (a) *Shut up, I'm talking.* (b) *Just a second, let me finish this point.* (c) *No, no, no!*
 10. You're running out of time:
  (a) *Hurry up!* (b) *Sorry, I'm going to have to stop you there because we're short on time.* (c) *Enough.*
+{: start="9"}
 
 **C. Fix the language**
 11. I'm listening you.
@@ -711,12 +712,14 @@ Review on days 1, 3, 7, 14, 30.
 16. You understand me?
 17. Continue, please.
 18. Can you repeat me?
+{: start="11"}
 
 **D. Show you're listening.** Write a different natural response (backchannel, paraphrase, question or empathy) for each:
 19. *I got a new job!*
 20. *My flight was canceled, and I had to sleep at the airport.*
 21. *We think the launch should be delayed until June because of the supplier.*
 22. *I'm not sure I can do this presentation.*
+{: start="19"}
 
 **E. Decode the signal.** Is the speaker finished (F), continuing (C), or inviting an answer (I)?
 23. *…and that's why we decided to stop.* (falling pitch, pause)
@@ -724,17 +727,20 @@ Review on days 1, 3, 7, 14, 30.
 25. *Do you agree?* (rising pitch)
 26. *So… uh… the reason is…* (drawn out)
 27. *What do you think, Ana?*
+{: start="23"}
 
 **F. Entering and exiting.** Write a short script for each:
 28. Joining a group of colleagues chatting at lunch.
 29. Interrupting a long explanation to ask for clarification.
 30. Returning the floor after interrupting.
+{: start="28"}
 
 **G. Chair the meeting.** Write four phrases a chair could use to: (a) give the floor to someone; (b) limit time; (c) park a topic; (d) close.
 
 **H. Paraphrase.** Paraphrase using *So you're saying…*:
 31. *We have a deadline on Friday, but the data won't be ready until Thursday night.*
 32. *I like the design, but I'm not convinced about the price.*
+{: start="31"}
 
 **I. Role-play.** Write an 8-line meeting dialogue in which you (a) wait for a gap, (b) interrupt politely to ask a clarification, (c) return the floor, and (d) later hold the floor when interrupted.
 

@@ -140,10 +140,12 @@ Phrasal verb particles typically carry their own stress, often equal to or even 
 4. "I can't believe he ___ ___ ___ lying to his boss for so long." (avoided consequences)
 5. "Let's ___ ___ ___ business — we have a lot to discuss." (start focusing seriously)
 6. "I couldn't ___ my point ___ during the meeting." (communicate successfully)
+{: start="4"}
 
 **C. Casual (phrasal verb) or formal (single-word)? Identify the register**
 7. "She recovered from the flu quickly."
 8. "She got over the flu quickly."
+{: start="7"}
 
 *(Answers at the end.)*
 

@@ -193,7 +193,7 @@ Think of French like the Spanish you already know: Colombian, Mexican, Argentine
 5. Why is "recognize vs. produce" a useful strategy?
 6. What is Nouchi?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. /t/ and /d/ become [ts] and [dz] before /i, y/: *tu* → [tsy], *dire* → [dziʁ]. 2. E.g., *char* vs. *voiture*, *magasiner* vs. *faire les magasins*, *fin de semaine* vs. *week-end*. 3. 70 and 90; Belgium and Switzerland. 4. Lunch (the midday meal). 5. You understand everything but commit to one target for production, avoiding mixed or inappropriate usage. 6. Urban slang from Côte d'Ivoire mixing French and local languages.

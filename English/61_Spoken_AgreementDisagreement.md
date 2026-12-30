@@ -806,6 +806,7 @@ Shadow short clips of civil debates, interviews, or meeting scenes. Focus on the
 12. Haven't you eaten? (you haven't) — ___
 13. Isn't she your sister? (she is) — ___
 14. You don't smoke, do you? (you don't) — ___
+{: start="9"}
 
 **C. Fix the mistake**
 15. I am agree with you.
@@ -818,6 +819,7 @@ Shadow short clips of civil debates, interviews, or meeting scenes. Focus on the
 22. I very agree.
 23. You are wrong.
 24. We are agree.
+{: start="15"}
 
 **D. Rewrite the blunt sentence at two levels** (moderate and soft)
 25. That's a bad idea.
@@ -826,17 +828,20 @@ Shadow short clips of civil debates, interviews, or meeting scenes. Focus on the
 28. This doesn't make sense.
 29. You made a mistake in the report.
 30. No, we can't do that.
+{: start="25"}
 
 **E. Choose the right strength** (completely / partly / slightly / strongly)
 31. I ___ agree. I like part of the plan but not all of it.
 32. I ___ disagree. This is a serious mistake.
 33. I ___ see it differently. It's a small point.
 34. I ___ agree. You're 100% right.
+{: start="31"}
 
 **F. Build a four-step ramp (acknowledge, soften, reason, bridge)** for each situation:
 35. Your colleague proposes cutting the testing phase.
 36. A friend wants to invest all his savings in one stock.
 37. Your manager asks you to finish a report by tomorrow (it's not possible).
+{: start="35"}
 
 **G. Decode** (what does the speaker probably mean?)
 38. *I hear what you say.* (UK)
@@ -844,6 +849,7 @@ Shadow short clips of civil debates, interviews, or meeting scenes. Focus on the
 40. *Let's circle back to that.* (US)
 41. *I'm not sure that's the right fit.* (US)
 42. *With respect…*
+{: start="38"}
 
 **H. Receiving disagreement.** Write three different responses to a colleague who says *I don't think this will work.* (1) accept, (2) ask for more, (3) hold your position kindly.
 

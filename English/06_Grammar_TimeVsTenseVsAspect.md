@@ -170,6 +170,7 @@ When unsure which aspect to use, ask: "Am I taking a photo of the whole thing, f
 4. "I ___ (live) in this city for ten years." (ongoing from past to now)
 5. "Right now, she ___ (work) on the report." (in progress at this moment)
 6. "Every day, he ___ (walk) to work." (habit/general fact)
+{: start="4"}
 
 *(Answers at the end.)*
 

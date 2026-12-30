@@ -2,7 +2,6 @@
 layout: default
 title: "Lesson 23 — Inversion & Emphasis"
 nav_order: 24
-permalink: /lessons/23/
 ---
 
 # Lesson 23 — Inversion & Emphasis (Never have I..., Little did I know...)
@@ -145,10 +144,12 @@ Inverted sentences typically carry strong emphatic stress on the fronted negativ
 **B. Convert to formal conditional inversion (drop "if")**
 4. "If you need any help, don't hesitate to call." → ___
 5. "If I had more time, I would finish this properly." → ___
+{: start="4"}
 
 **C. Fix the inversion error**
 6. "Never I have felt so relieved."
 7. "If had I known, I would have come earlier."
+{: start="6"}
 
 *(Answers at the end.)*
 

@@ -152,10 +152,12 @@ Minor differences exist in specific fixed expressions: "in hospital" (UK, no art
 5. "I need some informations about the schedule."
 6. "She gave me a good advice."
 7. "They bought new furnitures for the office."
+{: start="5"}
 
 **C. Zero article or "the"? (proper nouns and general statements)**
 8. "I visited ___ France last summer." (most countries: zero)
 9. "___ United States has fifty states." (known exception — takes "the")
+{: start="8"}
 
 *(Answers at the end.)*
 

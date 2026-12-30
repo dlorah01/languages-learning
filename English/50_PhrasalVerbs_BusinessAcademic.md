@@ -390,6 +390,7 @@ A caution: some business phrasal verbs are **jargon** (*circle back, ping, loop 
    - Final consonant clusters: *rolled out* /roʊld aʊt/ (final /d/ links to *out*), *called off* /kɔld ɔf/.
    - /θ/ in *through, think*; /ð/ in *with*. Practice *walk through*: /wɔk θruː/.
 7. **Rhythm:** English is stress-timed (Lesson 1). In "I'll follow up on it with the team," only *FOL-low UP* and *TEAM* get strong stress; the rest compresses.
+{: start="3"}
 
 ---
 
@@ -582,6 +583,7 @@ Review days 1, 3, 7, 14, 30; then once a month. Say the sentence aloud.
 18. "She pushed back on the plan." → a) delayed b) resisted c) supported
 19. "I can't make out what he's saying." → a) hear clearly b) understand with difficulty c) repeat
 20. "The pilot panned out." → a) failed b) developed (well) c) ended
+{: start="16"}
 
 **C. Fix the mistake**
 21. I'm following up about my last email.
@@ -596,6 +598,7 @@ Review days 1, 3, 7, 14, 30; then once a month. Say the sentence aloud.
 30. Walk through me the budget.
 31. Run by me it first.
 32. We might eventually cancel the event. (meaning "possibly")
+{: start="21"}
 
 **D. Pronoun placement — rewrite using a pronoun**
 33. Point out the error. → ___
@@ -604,6 +607,7 @@ Review days 1, 3, 7, 14, 30; then once a month. Say the sentence aloud.
 36. Call off the meeting. → ___
 37. Draw on the research. → ___ (inseparable)
 38. Fill in the new colleague. → ___ (use "me")
+{: start="33"}
 
 **E. Register upgrade — replace with a formal verb**
 39. We'll look into the complaint. →
@@ -613,6 +617,7 @@ Review days 1, 3, 7, 14, 30; then once a month. Say the sentence aloud.
 43. The data back up our claim. →
 44. Let's wrap up. →
 45. She drew on previous studies. →
+{: start="39"}
 
 **F. Three-part verbs — complete**
 46. The product didn't live ___ ___ expectations.
@@ -620,10 +625,12 @@ Review days 1, 3, 7, 14, 30; then once a month. Say the sentence aloud.
 48. I'll get ___ ___ you tomorrow.
 49. She came ___ ___ a brilliant solution.
 50. We're looking ___ ___ to the launch.
+{: start="46"}
 
 **G. Rewrite in natural business English**
 51. "I will return to you with a response after I have investigated the matter."
 52. "We have decided to reduce the scale of the project and gradually discontinue the old system."
+{: start="51"}
 
 *(Answers at the end.)*
 
@@ -695,6 +702,7 @@ You: "Yes. I looked into it this morning and ruled out a quality problem. The de
 
 **B.**
 16. b 17. b 18. b 19. b 20. b
+{: start="16"}
 
 **C.**
 21. *I'm following up on my last email.*
@@ -709,6 +717,7 @@ You: "Yes. I looked into it this morning and ruled out a quality problem. The de
 30. *Walk me through the budget.*
 31. *Run it by me first.*
 32. *We might possibly cancel the event.* (*Eventually* = in the end.)
+{: start="21"}
 
 **D.**
 33. Point it out.
@@ -717,6 +726,7 @@ You: "Yes. I looked into it this morning and ruled out a quality problem. The de
 36. Call it off.
 37. Draw on it.
 38. Fill me in.
+{: start="33"}
 
 **E.**
 39. We will **investigate** the complaint.
@@ -726,6 +736,7 @@ You: "Yes. I looked into it this morning and ruled out a quality problem. The de
 43. The data **support / substantiate** our claim.
 44. Let's **conclude / finish**.
 45. She **used / drew upon** previous studies.
+{: start="39"}
 
 **F.**
 46. up to
@@ -733,10 +744,12 @@ You: "Yes. I looked into it this morning and ruled out a quality problem. The de
 48. back to
 49. up with
 50. forward to
+{: start="46"}
 
 **G.**
 51. "I'll look into it and get back to you."
 52. "We've decided to scale back the project and phase out the old system."
+{: start="51"}
 
 **Mini Quiz**
 1. *Follow up on* + thing (request, issue); *follow up with* + person.

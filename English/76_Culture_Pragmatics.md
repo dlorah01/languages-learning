@@ -716,23 +716,29 @@ David jokes, *Oh great, another meeting*, in a team call. The manager takes it p
 
 **B. Real invitation or friendly phrase?**
 7. "Let's catch up soon!" 8. "Are you free Saturday at 7 for dinner?" 9. "You should come over sometime." 10. "Drop by anytime." 11. "Come to my party on the 14th at 8."
+{: start="7"}
 
 **C. Respond naturally**
 12. "Great presentation!" 13. "Would you like some more rice?" (you do) 14. "How are you?" (a cashier) 15. "I love your jacket." 16. "Can you work this Saturday?" (you can't)
+{: start="12"}
 
 **D. Refusals.** Write a clear, polite refusal (2 sentences) for each:
 17. A colleague asks you to cover a shift. 18. A friend invites you to a trip you can't afford. 19. Your manager asks for the report by tomorrow, but you need two more days.
+{: start="17"}
 
 **E. Small talk.** Which topics are generally safer with a new colleague?
 20. weather 21. salary 22. weekend plans 23. religion 24. travel 25. age
+{: start="20"}
 
 **F. Case analysis.** Choose one of the case studies in 12.2. Explain (3–4 sentences) what went wrong and what could be done differently. Then write a short script of what the person might say.
 
 **G. Humor.** Identify the type (self-deprecation, understatement, sarcasm, pun, banter):
 26. "I'm not saying I'm bad at cooking, but the smoke alarm is my dinner bell." 27. "Oh, brilliant." (after a failed demo) 28. "Nice haircut. Did you lose a bet?" (between friends) 29. "It's a bit chilly." (in a blizzard) 30. "I used to be a baker, but I couldn't make enough dough."
+{: start="26"}
 
 **H. Tone.** Rewrite to be diplomatic:
 31. "That's a terrible idea." 32. "You're late." 33. "I don't want to go." 34. "Your report is confusing."
+{: start="31"}
 
 **I. Role-play.** With a partner, role-play: (a) turning a vague invitation into a plan; (b) responding to a compliment; (c) clarifying an indirect message from a manager; (d) declining politely.
 

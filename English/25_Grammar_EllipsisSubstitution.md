@@ -2,7 +2,6 @@
 layout: default
 title: "Lesson 25 — Ellipsis & Substitution"
 nav_order: 26
-permalink: /lessons/25/
 ---
 
 # Lesson 25 — Ellipsis & Substitution (so do I, I think so, don't have to)
@@ -147,10 +146,12 @@ No major structural difference. Minor lexical note: "So do I" / "Neither do I" p
 **B. So/neither agreement — choose correctly**
 3. "I love hiking." "___ do I." (agreement, positive)
 4. "I can't stand loud music." "___ can I." (agreement, negative)
+{: start="3"}
 
 **C. Substitute with one/ones**
 5. "I need new shoes. These ___ are too old." (referring to "shoes")
 6. "Do you have a spare charger? I forgot ___." (referring to "a charger")
+{: start="5"}
 
 *(Answers at the end.)*
 

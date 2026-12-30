@@ -17,7 +17,7 @@ markdown: kramdown
 kramdown:
   input: GFM
   syntax_highlighter: rouge
-  hard_wrap: false
+  hard_wrap: true
 
 plugins:
   - jekyll-relative-links
@@ -26,7 +26,18 @@ plugins:
 
 show_downloads: false
 
+# Study reader (_layouts/default.html + assets/js/reader.js). See CLAUDE.md.
+reader:
+  id: languages        # prefix of the progress saved in each browser; changing it loses the progress
+  single: false        # false: one course per folder
+  home: "Languages Learning"
+  back: "Idiomas"
+  search: "Buscar en los idiomas"
+  theme: dark          # dark | light, until the reader picks one
+  size: 17             # text size in px
+
 exclude:
   - README.md
+  - CLAUDE.md
   - Gemfile
   - Gemfile.lock

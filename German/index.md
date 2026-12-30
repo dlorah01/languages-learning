@@ -18,6 +18,7 @@ A personal, systematically-built German curriculum for a native Spanish speaker 
 16. [Where German Comes From: History & the Germanic Family Tree](Lesson-16-German-History-Germanic-Family.md)
 17. [How Germans Organize Ideas: Thinking in a Different Shape](Lesson-17-Thinking-In-German.md)
 18. [The Sound System: IPA, Vowels, Umlauts, and Rhythm](Lesson-18-Sound-System.md)
+{: start="16"}
 
 *(Note: these were taught after Phase 2 rather than first, once the case system wrapped up — see the roadmap for the actual teaching order. Listed here first because it's the logical starting point of the curriculum.)*
 
@@ -39,6 +40,7 @@ A personal, systematically-built German curriculum for a native Spanish speaker 
 13. [Prepositions That Always Take One Case](Lesson-13-Fixed-Case-Prepositions.md)
 14. [Two-Way Prepositions (Wechselpräpositionen)](Lesson-14-Two-Way-Prepositions.md)
 15. [Verb + Preposition Combos, wo-/da-compounds](Lesson-15-Verb-Preposition-Combos.md)
+{: start="10"}
 
 ### Phase 3 — Verbs in Depth ✅ Complete
 19. [Weak, Strong & Mixed Verbs — Ablaut Patterns](Lesson-19-Weak-Strong-Mixed-Verbs.md)
@@ -50,12 +52,14 @@ A personal, systematically-built German curriculum for a native Spanish speaker 
 25. [Konjunktiv II — Hypotheticals, Politeness, Würde](Lesson-25-Konjunktiv-II.md)
 26. [Participles as Adjectives & Extended Participial Phrases](Lesson-26-Participles-As-Adjectives.md)
 27. [Infinitive Constructions — um...zu, ohne...zu, statt...zu](Lesson-27-Infinitive-Constructions.md)
+{: start="19"}
 
 ### Phase 4 — Nouns, Adjectives, Gender ✅ Complete
 28. [Grammatical Gender — Predictable Endings, Compound Noun Rule](Lesson-28-Grammatical-Gender.md)
 29. [Plural Formation — Five Patterns, Dative Plural Connection](Lesson-29-Plural-Formation.md)
 30. [Adjective Endings — One Mental Model for the Whole Table](Lesson-30-Adjective-Endings.md)
 31. [Compound Nouns — Decomposition, Stress, Productivity](Lesson-31-Compound-Nouns.md)
+{: start="28"}
 
 ### Phase 5 — The Native Layer ✅ Complete
 32. [Modal Particles — doch, ja, mal, denn, wohl, eben/halt, eigentlich, nämlich, schon](Lesson-32-Modal-Particles.md)
@@ -64,12 +68,14 @@ A personal, systematically-built German curriculum for a native Spanish speaker 
 35. [Discourse Markers & Spoken Shortcuts](Lesson-35-Discourse-Markers.md)
 36. [Austrian & Swiss German Differences](Lesson-36-Austrian-Swiss-German.md)
 37. [Register Control — Sie vs. du, Switching Etiquette](Lesson-37-Register-Sie-Du.md)
+{: start="32"}
 
 ### Phase 6 — Vocabulary as Systems ✅ Complete
 38. [Word Families & Semantic Fields — Bureaucracy Vocabulary Cluster](Lesson-38-Word-Families-Semantic-Fields.md)
 39. [Professional Vocabulary — Meetings, Email, Cognates, Academic Connectors](Lesson-39-Professional-Vocabulary.md)
 40. [Emotional Vocabulary — Intensity Staircase, Dative Constructions, Sarcasm](Lesson-40-Emotional-Vocabulary.md)
 41. [Synonym Clusters — Choosing the Right Word](Lesson-41-Synonym-Clusters.md)
+{: start="38"}
 
 ### Phase 7 — Skills Integration ✅ Complete
 42. [Listening Strategy — Connected Speech Reductions, Top-Down Processing, Chunking](Lesson-42-Listening-Strategy.md)
@@ -77,6 +83,7 @@ A personal, systematically-built German curriculum for a native Spanish speaker 
 44. [The Thinking-in-German Habit System](Lesson-44-Thinking-In-German-System.md)
 45. [Conversation Simulations — Bürgeramt, Doctor, Workplace, Small Talk](Lesson-45-Conversation-Simulations.md)
 46. [Immersion Media — A Progressive Tiered Listening Path](Lesson-46-Immersion-Media.md)
+{: start="42"}
 
 ---
 

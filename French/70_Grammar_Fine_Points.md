@@ -242,7 +242,7 @@ Imagine written French as a machine with hidden wires: the audible words you hea
 5. What does the circumflex in *forêt* and *hôpital* reveal?
 6. Write in French: 80, 81, 200, 201, 3 000.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. What is the COD? Is it before the auxiliary? If yes, agree with it. 2. *Parler à* takes a COI (*se* = à elles), so no agreement; *laver* takes a COD (*se* = elles), so it agrees. 3. Replace by *avait*: *il a faim* → *il avait faim* ✔; *à* cannot be replaced. 4. *Ils vont manger / Ils ont mangé* (*vendre / vendu*). 5. A lost *s* in older French (*forest, hospital*), still visible in Spanish *foresta*, *hospital*. 6. *quatre-vingts, quatre-vingt-un, deux cents, deux cent un, trois mille.*

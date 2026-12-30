@@ -574,39 +574,47 @@ Write ↘, ↗, ↘↗, ↗↘, or → for the most likely tune:
 10. She doesn't like fish.
 11. Can you open the window?
 12. I'm not sure about that.
+{: start="9"}
 
 **C. Same words, different meanings.** Describe the meaning of each:
 13. "Fine." ↘ vs. "Fine?" ↗ vs. "Fine!" (sharp, low)
 14. "Really?" ↗ vs. "Really?!" (↗↘, wide)
 15. "Okay." ↘ vs. "Okay?" ↗ vs. "Okay..." ↘↗
+{: start="13"}
 
 **D. Lists and numbers.** Mark the arrows:
 16. I need eggs, milk, cheese, and rice.
 17. My number is 310 555 1234.
 18. Do you want to pay by cash or by card?
+{: start="16"}
 
 **E. Focus.** Where does the nuclear stress fall (CAPS) if the speaker means:
 19. "I didn't say HE stole it" (someone else said it)
 20. "I didn't SAY he stole it" (I only implied)
 21. "I didn't say he STOLE it" (he borrowed it)
+{: start="19"}
 
 **F. Tag questions.** Which tune (↗ or ↘)?
 22. "It's cold today, isn't it?" (you expect agreement)
 23. "You're coming to the party, aren't you?" (you really don't know)
+{: start="22"}
 
 **G. Politeness.** Which is warmer, A or B? Why?
 24. A: "Could you help me?" (↗, wide range) B: "Could you help me." (↘, narrow)
 25. A: "Thanks." (↘, flat) B: "Thanks!" (↗↘, wider)
+{: start="24"}
 
 **H. Fix the intonation.** What's the problem and the fix?
 26. In an interview: "I have five years of experience? In project management? And I speak three languages?"
 27. At a restaurant: "Do you have a table for two." (falling, flat)
 28. After someone's story: "Oh. Great." (flat) when you want to sound genuinely happy.
+{: start="26"}
 
 **I. Fall-rise practice.** Add a fall-rise and a "but…" continuation:
 29. "I like the idea."
 30. "It's a good restaurant."
 31. "I understand."
+{: start="29"}
 
 **J. Record and analyze.** Record yourself reading the café dialogue (12.2 #1) twice: first flat, then with the tunes. Write three differences you hear.
 

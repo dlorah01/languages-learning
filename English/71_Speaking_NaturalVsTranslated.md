@@ -589,18 +589,23 @@ Pick 3 patterns each month (e.g., make/do collocations; polite requests; *It's/T
 12. (a) Could you send me the file? (b) Send me the file.
 13. (a) I currently work at a bank. (b) I actually work at a bank. (meaning "at this time")
 14. (a) There are many people outside. (b) Have many people outside.
+{: start="9"}
 
 **C. Latinate → everyday.** Rewrite for a conversation with a friend:
 15. "I need to obtain more information." 16. "We should commence the meeting." 17. "I would like to inquire about the price." 18. "He resides in Medellín." 19. "I attempted to call you." 20. "Please utilize this room."
+{: start="15"}
 
 **D. Rewrite politely**
 21. "Give me your phone number." 22. "I don't like your idea." 23. "You must send it today." 24. "I need that you help me." 25. "Tell me what time it is."
+{: start="21"}
 
 **E. Fix the sentence (translated → natural)**
 26. "I am waiting for your news." 27. "We are in the 2026." 28. "My boss is a person very strict." 29. "In my opinion, I think that it is a bad idea." 30. "Thanks for your attention." (said at the end of a presentation — is it wrong? what's more natural?) 31. "I will make a reservation in the restaurant." 32. "I have a doubt." (about a task)
+{: start="26"}
 
 **F. Translate the intention.** Write what you would naturally say in English for each Spanish intention:
 33. *Estoy atrasado, discúlpame.* 34. *Avísame cuando tengas noticias.* 35. *No estoy de acuerdo contigo, pero te entiendo.* 36. *Quisiera pedirte un favor.* 37. *No me interesa.*
+{: start="33"}
 
 **G. Email rewrite.** Make this email natural and polite:
 > "Dear Sir, I am writing to you for to inform you that I want that you send me the information about the product. I am waiting for your news. Without more, I say goodbye."

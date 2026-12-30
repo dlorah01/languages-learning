@@ -215,7 +215,7 @@ Conversation is a rally. You hit the ball (a story, a question), the other perso
 5. What does *Bref,* do in a story?
 6. What does *Tu me fais marcher !* mean?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Hook, setting, complication, escalation, climax, resolution + evaluation. 2. To add drama and immediacy at key moments, like a camera cut. 3. *Ah bon ?* (neutral), *Sérieux ?* (casual), *Je vois* (neutral), *Carrément* (casual), *N'importe quoi !* (casual), *Vraiment ?* (neutral). 4. Formal: *Permettez-moi de vous interrompre un instant.* Casual: *Attends, attends...* / *Excuse-moi de t'interrompre, mais...* 5. It cuts a digression and returns to the main point or wraps up. 6. "You're pulling my leg!"

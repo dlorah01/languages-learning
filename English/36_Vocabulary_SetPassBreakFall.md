@@ -147,10 +147,12 @@ Fixed collocations in this lesson (break the ice, fall asleep, pass away) are be
 **B. Fix the collocation error**
 5. "I get asleep around 11 PM every night."
 6. "He violated his promise to call me back."
+{: start="5"}
 
 **C. Fall (sudden/complete state) or get (gradual)? Choose the more precise verb**
 7. "I ___ (fall/get) ill right after the trip — it happened so fast."
 8. "I've been ___ (fall/get) more tired as the week goes on." (gradual)
+{: start="7"}
 
 *(Answers at the end.)*
 

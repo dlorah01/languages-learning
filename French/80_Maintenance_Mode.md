@@ -232,7 +232,7 @@ A sourdough starter stays alive and improves with **small, regular feedings**, n
 5. Name three deep-dive options and one use case for each.
 6. What are the four weeks of the deep-dive template?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Hear, read, speak, and write French regularly. 2. Record, listen and diagnose, compare, update the error journal, review the mining log, plan next month, log it. 3. A restart plan: Friday listening, Saturday reading/writing/speaking, Sunday recording and planning. 4. Active skills (speaking, writing, retrieval) decay first; receptive skills (reading, listening) are more stable. 5. Free answers (e.g., legal French for a contract, test preparation for DALF, theatre for cultural depth). 6. Map, absorb, produce, consolidate.

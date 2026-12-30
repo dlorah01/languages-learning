@@ -2,7 +2,6 @@
 layout: default
 title: "Lesson 19 — Determiners & Quantifiers"
 nav_order: 20
-permalink: /lessons/19/
 ---
 
 # Lesson 19 — Determiners & Quantifiers (some/any/much/many/few/little/a lot of...)
@@ -149,10 +148,12 @@ No major systematic difference in the core grid. British English has a slightly 
 **B. Few/a few or little/a little — match the intended emotional tone**
 4. "I have ___ money left, so I should be fine for the trip." (positive/sufficient)
 5. "I have ___ money left, so I'm worried about the trip." (negative/insufficient)
+{: start="4"}
 
 **C. Some or any**
 6. "Do you want ___ tea?" (offer)
 7. "I don't have ___ questions right now." (negative statement)
+{: start="6"}
 
 *(Answers at the end.)*
 

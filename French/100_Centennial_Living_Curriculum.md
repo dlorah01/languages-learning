@@ -175,7 +175,7 @@ Record yourself reading it aloud. Keep the text and recording in your portfolio;
 5. What intervals does the spaced-repetition schedule use?
 6. Why is real interaction irreplaceable?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Phase 0 Foundations (A1); Phase 1 Core System (A1→A2); Phase 2 Expansion (A2→B1); Phase 3 Fluency Build (B1→B2); Phase 4 Native Naturalness (B2→C1); Phase 5 Mastery & Maintenance (C1→C2+). 2. Phonology, morphosyntax, lexicon, pragmatics/register, discourse, listening decoding, productive fluency, cultural/literary competence. 3. E.g., automatic gender, ready-made collocations, effortless register shifts, catching irony, thinking in French, predicting while listening, a recognizable writing voice. 4. Purpose and mental model; core tables; Spanish/English/French comparison; common mistakes; four-week plan; progressive practice; mini quiz; spaced-repetition flags; next step. 5. Day 2, 7, 21, 60, then on demand. 6. Pragmatics, social conventions, and cultural intuition are learned through real exchanges with people and feedback.

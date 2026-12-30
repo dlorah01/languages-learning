@@ -136,6 +136,7 @@ Not the focus of this lesson, but worth flagging: Model 1 (Retrieve, Don't Build
 
 **B. Apply Model 2 (concept first) — describe the concept before the English**
 3. You want to express that a plan didn't work out as expected. State the bare concept in one phrase (no Spanish, no English yet), then produce the natural English sentence.
+{: start="3"}
 
 *(Answers at the end.)*
 

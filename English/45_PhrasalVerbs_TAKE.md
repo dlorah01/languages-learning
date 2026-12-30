@@ -347,6 +347,7 @@ Link the particle to a **physical direction**, then to the meaning:
 13. I took up to swim last summer.
 14. The news was aback me.
 15. Do you take me as a fool?
+{: start="11"}
 
 **C. Pronoun placement — rewrite using a pronoun**
 16. Take off your hat. → ___
@@ -354,17 +355,20 @@ Link the particle to a **physical direction**, then to the meaning:
 18. She took down the notice. → ___
 19. He took after his father. → ___ (Can you replace "his father" with "him" and keep the order?)
 20. I'll take Maria up on her offer. → ___ (with a pronoun for Maria)
+{: start="16"}
 
 **D. Choose the meaning of *take off***
 21. "His career took off after the film." →
  a) clothes removed b) plane left c) suddenly successful d) time away
 22. "I'm taking Monday off." →
  a) clothes removed b) plane left c) suddenly successful d) time away
+{: start="21"}
 
 **E. Register upgrade — replace the phrasal verb with a formal verb**
 23. We will take on this project. →
 24. The board took over the firm. →
 25. She took back her statement. →
+{: start="23"}
 
 *(Answers at the end.)*
 
@@ -434,6 +438,7 @@ You (choose): "That sounds great, I'll **take you up on that**!" / "Thanks, but 
 13. *I took up swimming last summer.* (noun or gerund, not infinitive)
 14. *The news took me aback.* / *I was taken aback by the news.*
 15. *Do you take me for a fool?*
+{: start="11"}
 
 **C.**
 16. Take it off.
@@ -441,6 +446,7 @@ You (choose): "That sounds great, I'll **take you up on that**!" / "Thanks, but 
 18. She took it down.
 19. *He took after him.* Order stays fixed because *take after* is inseparable. ("Take him after" is impossible.)
 20. *I'll take her up on it.* / *I'll take her up on her offer.*
+{: start="16"}
 
 **D.** 21. c 22. d
 
@@ -448,6 +454,7 @@ You (choose): "That sounds great, I'll **take you up on that**!" / "Thanks, but 
 23. We will **undertake** this project.
 24. The board **assumed control of** the firm.
 25. She **retracted** her statement.
+{: start="23"}
 
 **Mini Quiz**
 1. take after, take to, take for.

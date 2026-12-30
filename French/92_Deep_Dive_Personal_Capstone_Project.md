@@ -223,7 +223,7 @@ Translate a 400–600 word passage into French; write a 300-word commentary in F
 5. Name two common pitfalls and their fixes.
 6. What are the five questions of the final reflection?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. It runs all your separate skills together under real constraints and reveals the weakest one. 2. *Je vais [produire quoi] pour [qui] afin de [objectif], d'ici [date].* 3. E.g., message, organization, accuracy, range, register, naturalness, delivery, cultural fit, impact. 4. The deliverable, process evidence (drafts), feedback record, a reflection, a recording sample, and an error log. 5. E.g., project too big → cut scope; perfectionism → set a deadline and ship; no audience → find at least one real reader. 6. Réussites, difficultés, erreurs récurrentes, lacunes lexicales, prochaine étape.

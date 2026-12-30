@@ -2,7 +2,6 @@
 layout: default
 title: "Lesson 22 — Reported Speech"
 nav_order: 23
-permalink: /lessons/22/
 ---
 
 # Lesson 22 — Reported Speech: Backshifting and When You *Don't* Backshift
@@ -163,10 +162,12 @@ No major systematic structural difference. British English speakers may be sligh
 **B. Decide: backshift needed, or keep original tense? (still-true fact test)**
 4. Direct (spoken yesterday, still true today): "Water boils at 100 degrees Celsius." Reported today: She said that water ___ (boil) at 100 degrees.
 5. Direct (spoken last week about a temporary situation): "I'm staying at a hotel this week." Reported now (the situation has ended): She said she ___ (stay) at a hotel that week.
+{: start="4"}
 
 **C. Fix the error**
 6. "He told me he will help me tomorrow." (in a past-tense reporting sentence)
 7. "She said that she woulded call back."
+{: start="6"}
 
 *(Answers at the end.)*
 

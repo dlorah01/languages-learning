@@ -419,7 +419,7 @@ A consultation is a mini detective story, and the vocabulary follows four questi
 6. What number do you call for medical emergencies in France?
 7. Explain the difference between *un psychologue* and *un psychiatre*.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *J'ai mal à la tête. / J'ai mal aux genoux. / Je me suis cassé le bras. / J'ai un rhume (Je suis enrhumé). / J'ai des vertiges (Je me sens étourdi).* 2. A doctor; the field of medicine; a drug. 3. Where, what kind, when, what else (location, quality, timing, associated signs). 4. *Prenez un comprimé trois fois par jour, après les repas, pendant une semaine.* 5. To be fasting / on an empty stomach. 6. 15 (SAMU) or 112. 7. A psychiatrist is a medical doctor who can prescribe medication; a psychologist provides therapy and assessment but does not prescribe.

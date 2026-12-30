@@ -169,10 +169,12 @@ Adjective/verb + preposition pairs are stored and produced as fluent chunks (per
 **B. Choose the correct preposition based on meaning (look at/for/after)**
 6. "Can you ___ my kids while I run an errand?" (take care of)
 7. "I've been ___ my phone all morning; I can't find it." (searching)
+{: start="6"}
 
 **C. Fix the error**
 8. "I'm agree with your point."
 9. "She's afraid from spiders."
+{: start="8"}
 
 *(Answers at the end.)*
 

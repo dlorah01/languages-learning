@@ -221,7 +221,7 @@ Imagine every French text and conversation with invisible footnotes. At A1 you s
 6. What is *la Chandeleur*, and what is traditionally eaten?
 7. What is the Académie française?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. The presidency, the Prime Minister's office, the Ministry of Economy and Finance. 2. The storming of the Bastille (1789) and the national day (made official in 1880); *Liberté, Égalité, Fraternité*. 3. 6e, 5e, 4e, 3e (descending), ending with the *brevet*; the *bac* is the end-of-lycée exam. 4. A hypocrite; a miser. 5. When the president and the prime minister come from opposing political camps. 6. 2 February, with crêpes. 7. The institution (1635) that oversees the French language and its dictionary.

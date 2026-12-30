@@ -258,7 +258,7 @@ This is the same method as Lesson 49 (collocations), applied to speech.
 5. Name two features of Quebec French that affect listening.
 6. What goes in an error log?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. *je suis*; *il y a*; *tu as*. 2. No lexical stress, plus liaison and enchaînement connect words into continuous chains. 3. Intensive: short, repeated, with transcription and analysis; extensive: long, for meaning and volume. 4. They let you read in your own language instead of decoding French sounds. 5. Affrication of *t/d* before high vowels (*tu* → "tsu") and diphthongization of long vowels; also distinct vocabulary. 6. Date, source, what was heard, what was said, cause category, fix.
