@@ -122,6 +122,15 @@ From Lesson 23: narrate one sentence of your morning routine using a reflexive v
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. It replaces *de* + a thing or a quantity: *J'en veux deux*. Spanish has no such pronoun and simply leaves it out; English uses "some", "of it" or nothing.
+2. It replaces *à* + a place or a thing: *J'y vais, j'y pense*. It is the pronoun for the "toward / at" idea of *à*.
+3. me/te/se/nous/vous → le/la/les → lui/leur → y → en, and then the verb.
+
+---
+
 ## Next Up
 
 **Lesson 25: Phase 1 Capstone Review — Full Interleaved Assessment.**

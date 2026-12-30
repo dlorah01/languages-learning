@@ -94,3 +94,13 @@ In a written message today (email, WhatsApp, a note to yourself), use one real G
 2. Fill in with a genitive preposition: "___ des schlechten Wetters bleiben wir drinnen."
 3. Convert to colloquial: "Das Buch meines Bruders ist interessant." → von + Dativ version
 4. Masculine noun ending: "der Preis ___ Autos" (das Auto → correct genitive form with -s)
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. die Tasche **der** Frau
+2. **Wegen** des schlechten Wetters bleiben wir drinnen.
+3. Das Buch von meinem Bruder ist interessant.
+4. der Preis **des** Autos

@@ -172,6 +172,17 @@ Also pick topics you **care about**; motivation beats theoretical level.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. 70-90%.
+2. Blind listen, second listen writing down what you catch, read the transcript, listen again with it, shadow (and listen without the transcript a day later).
+3. They connect the sound with the French spelling and show the words that liaison and reductions hide. With subtitles in another language you read and stop listening.
+4. [ʃɛpa], "chais pas".
+5. Active: a short clip replayed and worked on, 15-20 minutes a day. Passive: background volume, 30 minutes a day or more.
+
+---
+
 ## Next Up
 
 **Lesson 57: Phase 4 Interleaved Review #2.** A mixed retrieval session over Lessons 47–56: registers, idioms, collocations, prepositions, emotional vocabulary, and reading/listening strategies.

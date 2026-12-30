@@ -113,6 +113,15 @@ From Lesson 40: contrast "beau" and "joli" in one sentence.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Because natives use fillers to gain time and show their attitude. Without them, speech sounds clipped, formal or rehearsed.
+2. Very casual, youth-oriented speech. Avoid them in formal emails, academic writing and professional situations.
+3. As an all-purpose marker: it confirms ("exactly"), closes an idea, presents something or fills a pause.
+
+---
+
 ## Next Up
 
 **Lesson 42: Advanced Sentence Architecture — Gerunds, Participial Clauses, and Complex Subordination.**

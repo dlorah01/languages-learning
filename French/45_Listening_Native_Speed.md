@@ -110,6 +110,15 @@ From Lesson 44: recall one of the four humor categories covered.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Dropping *ne*: *je ne sais pas → je sais pas*, often *chais pas*.
+2. They contract: *t'es* [tɛ] and *t'as* [ta].
+3. Top-down uses context and expectations to predict the meaning. Bottom-up builds it from the sounds and words you actually hear. Good listeners combine both.
+
+---
+
 ## Next Up
 
 **Lesson 46: Phase 3 Capstone Review — Full Assessment Before Phase 4.**

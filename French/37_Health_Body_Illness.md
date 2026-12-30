@@ -119,6 +119,15 @@ From Lesson 36: distinguish partir/quitter/laisser with one example each.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *Avoir mal à* + article + body part, with the usual contractions: *mal à la tête, mal au dos, mal aux yeux*.
+2. Les yeux.
+3. With the present + *depuis*: *Je me sens fatigué depuis trois jours*. English needs "I have been feeling".
+
+---
+
 ## Next Up
 
 **Lesson 38: Phase 2 Capstone Review — Full Assessment Before Phase 3.**

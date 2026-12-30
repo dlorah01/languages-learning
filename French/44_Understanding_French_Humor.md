@@ -94,6 +94,15 @@ From Lesson 42: build one sentence using a gerund correctly.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. It depends on shared references, social norms, tone and timing, not only on words and grammar.
+2. French irony tends to be flat and understated: it says less than it means, and tone and context carry the rest. American sarcasm is often more marked and direct.
+3. Any one: wordplay, irony and understatement, self-deprecation and social commentary, or dark humor.
+
+---
+
 ## Next Up
 
 **Lesson 45: Listening Strategies for Native Speed — Decoding Reductions and Fast Speech.**

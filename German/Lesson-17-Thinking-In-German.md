@@ -68,3 +68,13 @@ Notice one piece of German bureaucratic/professional writing today (email, form,
 2. Why is German vocabulary described as "LEGO-like" compared to Spanish/English?
 3. True or false: German directness in feedback is generally intended as rudeness.
 4. Restructure frame-first: "I can't come today because I'm sick." → build the weil-clause first.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Content-first gives the main point early and adds details afterwards. Frame-first sets up the context first (reasons, time, objects) and resolves the sentence at the end, often with the verb.
+2. Because a limited set of words combines freely into new compounds, where Spanish and English usually need a phrase.
+3. False. It normally reflects a preference for clarity and efficiency.
+4. Weil ich krank bin, kann ich heute nicht kommen.

@@ -88,3 +88,13 @@ Use "Genau!" as your agreement response at least once today instead of a plain "
 2. What does "Ach so!" signal?
 3. Give the full form of the contraction "drauf."
 4. Which is more casual: "Das ist richtig" or "Stimmt!"?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. **Also**: *Also, ich denke...*
+2. Sudden understanding: "Oh, I see!"
+3. **darauf**
+4. **Stimmt!**

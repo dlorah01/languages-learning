@@ -114,6 +114,15 @@ From Lesson 16: decide whether tu or vous would apply to 2 people in your life, 
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *Prendre*: *prendre une décision*. It is a fixed combination, so *faire* sounds wrong even though Spanish or English might suggest it.
+2. Any two: to put on clothes (*mettre un manteau*), to take time (*mettre deux heures*), to turn on (*mettre la radio*).
+3. Ça me donne envie de dormir.
+
+---
+
 ## Next Up
 
 **Lesson 18: Interleaved Review — Phase 1 So Far (Lessons 6–17 Consolidation).**

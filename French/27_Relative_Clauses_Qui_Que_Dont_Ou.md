@@ -102,6 +102,15 @@ From Lesson 26: give one sentence using "il faut que" with correct subjunctive.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Look at what follows. If a verb comes next, use *qui* (it is the subject). If a subject comes next, use *que* (it is the object).
+2. Both replace *de* + something: *je parle de ce livre → j'en parle → le livre dont je parle*.
+3. With *dont*, because possession is expressed with *de*: *la femme dont le fils est médecin*.
+
+---
+
 ## Next Up
 
 **Lesson 28: Reported Speech — Discours Indirect.**

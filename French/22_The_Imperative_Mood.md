@@ -112,6 +112,15 @@ From Lesson 21: describe your current emotion using être + adjective, aloud.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. The *tu* form loses its final *-s*: *tu parles → Parle !* (It comes back before *y* and *en*: *Vas-y !*)
+2. Affirmative: after the verb, with a hyphen (*Donne-moi le livre*). Negative: before the verb (*Ne me donne pas le livre*).
+3. It means "please" + infinitive in formal or written French: *Veuillez patienter*.
+
+---
+
 ## Next Up
 
 **Lesson 23: Reflexive Verbs — Daily Routines and Se Faire/Se Mettre.**

@@ -173,6 +173,17 @@ Picture each word as a person at a party. Some pairs stand together all night (*
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Prendre une décision, poser une question, respecter un délai, faire attention, mettre en œuvre.
+2. A verb with little meaning of its own that forms the real predicate with a noun. For example: *faire, prendre, avoir, mettre, donner*.
+3. S'habituer **à**, penser **à**, rêver **de**.
+4. Because natives always use the fixed combination *prendre une décision*. It breaks a habit of the language, not a grammar rule.
+5. *Un échec cuisant* (or *retentissant*) and *une pluie battante* (or *torrentielle*).
+
+---
+
 ## Next Up
 
 **Lesson 50: Prepositions Revisited — Why Natives Choose One Over Another.** Lesson 14 gave you the conceptual map; this one explains the real-life choices (*à* vs. *en* vs. *dans*, *par* vs. *pour*, *depuis*, *pendant*, *il y a*) at B2/C1 depth.

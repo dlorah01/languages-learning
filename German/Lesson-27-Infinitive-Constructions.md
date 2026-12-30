@@ -85,9 +85,19 @@ Use "um...zu" out loud today to explain why you're doing something — genuinely
 
 1. Fill in: "Ich lerne Deutsch, um besser ___ verstehen." (zu placement)
 2. Um...zu or damit: "Ich koche, damit meine Familie etwas isst." — same subject or different?
-3. Fix the separable verb: "Ich rufe dich an, um zu dir Fragen stellen." (fix the zu-placement with the separable verb "anrufen" itself, if it were infinitive here)
+3. Fix the zu-placement: "Ich rufe dich an, um zu dir Fragen stellen." Then say where "zu" goes with the separable verb "anrufen" itself: "um dich ___."
 4. Build a sentence: ich / gehen / ohne / sich verabschieden
 
 ---
 
 **Phase 3 (Verbs in Depth) is now complete** — weak/strong/mixed verbs, Perfekt vs. Präteritum, Plusquamperfekt, Futur I & II, passive voice, Konjunktiv I & II, participles as adjectives, and infinitive constructions. This was the densest phase content-wise; everything from Phase 4 onward builds on a now-complete verb system.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich lerne Deutsch, um besser **zu** verstehen.
+2. Different subjects: *ich* cooks and *meine Familie* eats. That is why it needs *damit*.
+3. Ich rufe dich an, um dir Fragen **zu stellen**. With *anrufen* itself, *zu* goes between prefix and verb: um dich **anzurufen**.
+4. Ich gehe, ohne mich zu verabschieden. (*Sich* becomes *mich* to match *ich*.)

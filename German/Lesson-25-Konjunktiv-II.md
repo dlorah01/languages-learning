@@ -102,3 +102,13 @@ Use "Ich hätte gern..." or "Könntest du..." at least once today in a real inte
 2. Fix if needed: "Wenn ich würde Geld haben, würde ich reisen."
 3. Make polite: "Kannst du mir das Salz geben?"
 4. Build a wish: ich / wünschen / ich / mehr Deutsch sprechen (können)
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich hätte Zeit.
+2. Wenn ich Geld **hätte**, würde ich reisen.
+3. Könntest du mir bitte das Salz geben?
+4. Ich wünschte, ich könnte mehr Deutsch sprechen.

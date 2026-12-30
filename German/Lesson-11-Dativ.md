@@ -89,3 +89,13 @@ Use **helfen** or **danken** out loud today — "Kannst du mir helfen?" or a gen
 2. Fix if needed: "Ich helfe dich morgen." → ?
 3. Fill in: "Das Buch gehört ___ Lehrer." (der Lehrer, dative)
 4. Plural dative: "Ich danke ___ Eltern." (die Eltern → correct dative plural form)
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich helfe **der** Kollegin.
+2. Ich helfe **dir** morgen. (*Helfen* takes the dative.)
+3. Das Buch gehört **dem** Lehrer.
+4. Ich danke **den** Eltern. (*Eltern* already ends in -n, so nothing is added.)

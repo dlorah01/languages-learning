@@ -118,6 +118,15 @@ From Lesson 27: combine one sentence pair using "dont."
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Imparfait: *« Je suis fatigué »* → *Il a dit qu'il était fatigué*.
+2. *Avoir* or *être* in the imparfait + past participle: *j'avais mangé, j'étais allé(e)*.
+3. *Ce que*: *Il m'a demandé ce que je faisais*.
+
+---
+
 ## Next Up
 
 **Lesson 29: The Conditional Mood — Full Formation and Use (Si Clauses Part 1).**

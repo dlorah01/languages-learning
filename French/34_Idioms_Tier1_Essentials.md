@@ -106,6 +106,15 @@ From Lesson 33: give one academic connector for "however" and note its register.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. To not feel like doing something, out of laziness: *J'ai la flemme de cuisiner*. "To have the laziness" means nothing in English; it has to be learned as one unit.
+2. Petit à petit.
+3. *Tant pis* is resigned: "too bad, oh well". *Tant mieux* is positive: "so much the better".
+
+---
+
 ## Next Up
 
 **Lesson 35: Phase 2 Interleaved Review #2 — Passive Voice, Register, Idioms.**

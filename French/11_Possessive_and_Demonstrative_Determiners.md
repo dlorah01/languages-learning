@@ -113,6 +113,15 @@ From Lesson 10: recall the savoir/connaître distinction and give one example se
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Because *son* agrees with *livre*, which is masculine, and not with the owner.
+2. Before a feminine noun that starts with a vowel sound, *ma* becomes *mon*: *mon amie*. It avoids two vowels in a row, like liaison and elision.
+3. One form (*ce, cet, cette, ces*) covers *este, ese* and *aquel*. If needed, *-ci* and *-là* mark the distance: *ce livre-ci, ce livre-là*.
+
+---
+
 ## Next Up
 
 **Lesson 12: The Passé Composé — Talking About the Past (Part 1: Formation).**

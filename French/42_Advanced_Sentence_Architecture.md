@@ -107,6 +107,15 @@ From Lesson 41: use "en fait" and "disons que" in one combined sentence.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *En* + the *nous* form of the present without *-ons* + *-ant*: *parlons → en parlant*. It is the same base as the imparfait (Lesson 13). Irregular: *étant, ayant, sachant*.
+2. Because it only expresses simultaneity or manner (*il parle en mangeant*). For an action in progress, use the present or *être en train de*: *je suis en train de parler*.
+3. Both: time (*Une fois arrivé, il a appelé*) and cause (*Fatiguée par le voyage, elle s'est couchée tôt*).
+
+---
+
 ## Next Up
 
 **Lesson 43: Phase 3 Interleaved Review — Nuance, Fillers, Sentence Architecture.**

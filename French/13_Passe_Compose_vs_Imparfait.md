@@ -134,6 +134,15 @@ From Lesson 12: conjugate "aller" in passé composé for "elle" and "ils," check
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Passé composé shows the action as a complete, closed event (a photograph). Imparfait shows it as ongoing, habitual or background (a video).
+2. Take the *nous* form of the present and drop *-ons*: *nous parlons → parl-*. The only exception is *être*: *ét-*.
+3. *Je savais* = I knew (*sabía*). *J'ai su* = I found out (*supe*).
+
+---
+
 ## Next Up
 
 **Lesson 14: Prepositions — The Conceptual Map (à, de, en, dans, chez...).**

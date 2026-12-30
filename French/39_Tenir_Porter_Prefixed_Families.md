@@ -113,6 +113,15 @@ From **Lesson 17**: recall the verb-hub model — name one "spoke" of "mettre."
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. To tolerate or put up with: *Je ne supporte pas ce bruit*. English speakers use it for "to support", which is *soutenir*. (In sport, *supporter une équipe* does exist.)
+2. *Apporter* is to bring toward someone (*Apporte-moi le livre*). *Emporter* is to take away (*à emporter*).
+3. Any two: *obtenir* (to obtain), *retenir* (to hold back, remember), *maintenir* (to maintain), *contenir* (to contain), *appartenir* (to belong), *soutenir* (to support).
+
+---
+
 ## Next Up
 
 **Lesson 40: Nuance and Near-Synonyms — Choosing the Right Word Among Close Options.**

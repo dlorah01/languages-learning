@@ -112,6 +112,15 @@ From Lesson 31: give one example of "on" replacing a passive construction.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Because it relies on fixed formulas, *vous* and the conditional, and leaving them out can sound abrupt or rude.
+2. Any of these: *Pourriez-vous m'envoyer ce document ?*, *Serait-il possible de reporter la réunion ?*, *Je voudrais...*
+3. *Il me semble que...*, *Je comprends votre point de vue, mais...* or *Ce serait peut-être plus efficace de...*
+
+---
+
 ## Next Up
 
 **Lesson 33: Academic & Technical French — Structuring Arguments and Explaining Complex Ideas.**

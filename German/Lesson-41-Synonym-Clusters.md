@@ -88,3 +88,13 @@ Use "Ich finde..." at least once today to share a genuine opinion about somethin
 ---
 
 **Phase 6 (Vocabulary as Systems) is now complete** — word families and semantic fields, professional vocabulary, emotional vocabulary, and synonym clusters. Combined with Phase 5's native-layer content, you now have both the structural and lexical tools for sounding genuinely native, not just grammatically correct.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. **erzählen**
+2. **gering**: *eine geringe Chance*.
+3. Both are correct. *Ich finde, der Film ist gut* is more natural for a personal evaluation (also: *Ich finde den Film gut*).
+4. **reden**

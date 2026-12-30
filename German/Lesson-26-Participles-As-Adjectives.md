@@ -84,3 +84,13 @@ Spot one extended participial construction today while reading something in Germ
 2. Convert to a relative clause: "der letzte Woche geschriebene Brief"
 3. Simple adjective form: das Kind, das schläft → das ___ Kind
 4. True or false: extended participial constructions are common in casual spoken German.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. The present participle: *schlafend, spielend*.
+2. der Brief, der letzte Woche geschrieben wurde (With an agent you can use the active: der Brief, den ich letzte Woche geschrieben habe.)
+3. das **schlafende** Kind
+4. False. They belong to formal written German; in conversation a relative clause is normal.

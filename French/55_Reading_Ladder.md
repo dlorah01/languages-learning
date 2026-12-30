@@ -158,6 +158,17 @@ Every time you read a natural French sentence, your brain records **which words 
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Intensive: a short, slightly difficult text, analyzed in detail (20-30%). Extensive: a lot of easier text, read for the story (70-80%).
+2. If a page has more than five words you don't know, it is too hard for extensive reading.
+3. The passé simple. No: you only need to recognize it.
+4. For example, *Le Petit Nicolas* or *Le Petit Prince*, and *Le Monde* (or *1jour1actu* for something easier).
+5. Read for the gist, mark, look up selectively, read aloud, retell the next day from memory.
+
+---
+
 ## Next Up
 
 **Lesson 56: Immersion Ladder — Podcasts, Series, Films, and Creators by Level.** A structured listening and viewing plan: what to watch and hear at each level, expected difficulty, learning goals, and how to learn actively from audio and video.

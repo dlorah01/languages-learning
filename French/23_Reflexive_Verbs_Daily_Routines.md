@@ -127,6 +127,15 @@ From Lesson 22: give one imperative command using "tu" and one using "vous."
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Directly before the verb, like the object pronouns: *je me lave*. In the passé composé it goes before *être*: *je me suis lavé*.
+2. *Être*: *elle s'est réveillée*.
+3. "To start doing something": *Il s'est mis à pleurer*. It is *mettre* used reflexively: you "put yourself" to an activity.
+
+---
+
 ## Next Up
 
 **Lesson 24: Object Pronouns Deep-Dive — Le/La/Les, Lui/Leur, Y and En.**

@@ -85,3 +85,13 @@ If any of these four scenarios genuinely comes up for you this week (or somethin
 2. In the doctor simulation, what dative construction from Lesson 40 appears, and what does it express?
 3. What's the practical weekly suggestion for using these simulations?
 4. Try combining elements of Simulation 1 and Simulation 4 into one short narrated sequence yourself.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. You retrieve the vocabulary beforehand, so in the real moment you only have to handle the conversation itself.
+2. *Mir ist schlecht*: I feel sick. The dative marks something that happens to you, not a trait.
+3. Rehearse one per week: say both roles aloud, vary your lines, and then use it when the real situation comes up.
+4. Model: Heute war ich im Bürgeramt, um mich anzumelden. Ich hatte alle Unterlagen dabei. Danach habe ich meinen Nachbarn getroffen. Er hat gefragt: „Na, alles klar bei dir?" Ich habe gesagt: „Ja, alles gut, endlich mal Sonne!"

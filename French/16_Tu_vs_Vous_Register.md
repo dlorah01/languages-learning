@@ -99,6 +99,15 @@ From Lesson 15: say one comparative sentence using "meilleur" correctly.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. It is both the formal "you" for one person and the plural "you" for any group, formal or informal. It covers *usted* and *ustedes* together.
+2. *Vous*. Moving from *vous* to *tu* later is easy; starting with *tu* can sound disrespectful.
+3. "Can we call each other *tu*?" In much of the Spanish-speaking world the change usually happens without being announced.
+
+---
+
 ## Next Up
 
 **Lesson 17: The First Deep-Dive Verb Study — Prendre, Mettre, Donner.**

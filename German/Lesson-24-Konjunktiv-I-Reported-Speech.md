@@ -92,3 +92,13 @@ Find one German news headline or article snippet today (even just browsing) and 
 2. Which forms of Konjunktiv I usually look identical to the normal indicative?
 3. What does German do when Konjunktiv I would be indistinguishable from indicative?
 4. Translate the fixed phrase: "Es sei denn, es regnet."
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Reported speech: repeating what someone said without claiming that it is true.
+2. Usually *ich*, *wir* and *sie/Sie*. (*Sein* and the modal verbs keep more distinct forms: *ich sei, ich könne*.)
+3. It uses Konjunktiv II instead: *sie haben* → *sie hätten*.
+4. "Unless it rains."

@@ -94,3 +94,13 @@ Note the plural form of three nouns you encounter today (a shopping list, a sign
 2. What plural type is typical for recent loanwords like "Handy" or "Auto"?
 3. Dative plural: does "die Frauen" need an extra -n in the dative? Why or why not?
 4. Give the plural of "das Kind" and identify which of the five types it uses.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. -(e)n: *die Frau → die Frauen*.
+2. -s: *die Handys, die Autos*.
+3. No. The plural *Frauen* already ends in -n: *den Frauen*.
+4. die Kinder: the -er type (an umlaut is added when the vowel allows it, as in *Haus → Häuser*).

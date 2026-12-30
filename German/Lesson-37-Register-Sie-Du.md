@@ -104,3 +104,13 @@ Notice one real interaction today where Sie or du is used (by you or someone els
 ---
 
 **Phase 5 (The Native Layer) is now complete** — modal particles, collocations, idioms by frequency tier, discourse markers, Austrian/Swiss differences, and register control. This phase was specifically aimed at the "sounds native, not just correct" dimension of your goal, and it's now fully built out.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. The older or higher-status person.
+2. **duzen**. (The opposite is *siezen*.)
+3. Könnten Sie mir bitte helfen?
+4. False. The two systems are similar, but where the line falls differs by region: in parts of Colombia, for example, *usted* is used even with family and friends.

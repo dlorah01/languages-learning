@@ -103,3 +103,13 @@ Use **sich freuen auf** in a real conversation today ("Ich freue mich auf's Woch
 2. Accusative or dative reflexive? "Ich putze ___ die Zähne." Why?
 3. Build a question: du / sich interessieren / für Fußball?
 4. Combine with weil: "Ich muss mich beeilen." + "Der Bus kommt bald."
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich erinnere **mich** nicht an seinen Namen.
+2. Dative: Ich putze **mir** die Zähne. *Die Zähne* is already the accusative object, so the reflexive pronoun is dative.
+3. Interessierst du dich für Fußball?
+4. Ich muss mich beeilen, weil der Bus bald kommt.

@@ -133,6 +133,16 @@ From Lesson 13: give one example each of passé composé and imparfait describin
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *À* expresses direction, location or attachment (*je vais à Paris*). *De* expresses origin, possession or separation (*je viens de Bogotá*).
+2. *Aux*: *je parle aux enfants*.
+3. Because one word means "at someone's place", whether it is a home or a business: *chez moi, chez le dentiste*.
+4. Its gender and number. Feminine, or starting with a vowel: *en* (*en France, en Iran*). Masculine: *au* (*au Canada*). Plural: *aux* (*aux États-Unis*).
+
+---
+
 ## Next Up
 
 **Lesson 15: Comparatives and Superlatives.**

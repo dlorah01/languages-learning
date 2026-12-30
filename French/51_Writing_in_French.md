@@ -198,6 +198,17 @@ Think of writing as speech slowed down with the **dress code printed on the page
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Before the double marks (? ! : ;) and inside the guillemets: « Bonjour ».
+2. Formal: *Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.* Neutral: *Cordialement,* or *Bien cordialement,*
+3. No, days and languages are lowercase. (*Un Français*, a French person, does take a capital.)
+4. It states the subject of the email. It goes at the top, before the greeting: *Objet : Demande de report de réunion*.
+5. Any three: register, verbs, gender and agreement, pronouns, negation, prepositions and collocations, punctuation, connectors, reading aloud.
+
+---
+
 ## Next Up
 
 **Lesson 52: Phase 4 Interleaved Review #1 — Register, Idioms, Collocations, Prepositions, Writing.** A mixed retrieval checkpoint covering Lessons 47–51.

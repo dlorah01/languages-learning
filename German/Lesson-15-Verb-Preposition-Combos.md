@@ -96,3 +96,14 @@ Use one da-compound in a real conversation today — "Ich warte darauf" or "Ich 
 ---
 
 **Phase 2 (The Case System) complete.** Covered: Nominativ, Akkusativ, Dativ, Genitiv, fixed-case prepositions, two-way prepositions, and verb+preposition idioms with wo-/da-compounds.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich interessiere mich **für** Musik.
+2. Ich spreche oft **darüber**.
+3. Preposition + pronoun, because Anna is a person: **Auf wen** wartest du? (*Worauf* is only for things.)
+4. Ich habe Angst **vor** der Prüfung.
+5. **über**: the news has already arrived. *Auf* is for something still to come.

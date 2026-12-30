@@ -87,3 +87,13 @@ Tell someone (or narrate aloud) something done yesterday using at least one stro
 2. Give the past participle of "singen."
 3. Fix if needed: "Ich habe das Buch gelest." (correct participle of "lesen"?)
 4. Which category has only ~10 verbs total: weak, strong, or mixed?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Weak: *kaufen, kaufte, gekauft*. The vowel does not change and the endings are -te and ge-...-t.
+2. gesungen
+3. Ich habe das Buch **gelesen**. (*Lesen* is strong: las, gelesen.)
+4. Mixed verbs.

@@ -94,3 +94,13 @@ Order something today using an accusative masculine noun consciously — "Ich h�
 2. Fill in: "Ich sehe ___ Frau." (confirm why "die" stays "die")
 3. Pronoun swap: "Ich liebe meinen Bruder." → replace "meinen Bruder" with the correct pronoun.
 4. Front the object for emphasis: "Ich mag den Winter nicht." → rewrite starting with "Den Winter..."
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. **Der** Hund bellt. Nominative: the dog is the subject.
+2. Ich sehe **die** Frau. In the accusative only the masculine article changes (der → den); *die* stays the same.
+3. Ich liebe ihn.
+4. Den Winter mag ich nicht. (The verb stays in position 2, so *ich* moves after it.)

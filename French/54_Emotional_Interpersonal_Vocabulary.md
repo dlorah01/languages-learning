@@ -216,6 +216,17 @@ Then add a **softening or amplifying layer** (*un peu, vraiment, carrément, qua
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *Être* + adjective (*je suis triste*), *avoir* + noun (*j'ai peur*), *se sentir* + adjective (*je me sens seul*), a reflexive verb (*je m'inquiète*), and *ça me* + verb (*ça m'énerve*).
+2. Contrarié, agacé, en colère, furieux.
+3. It can have a sexual meaning. Say *J'ai hâte de partir*, *Je suis impatient de partir* or *Je suis enthousiaste*.
+4. That it is quite good. It is an understatement.
+5. Je suis content que tu **viennes**. (different subject: subjunctive) / Je suis content **de** te voir. (same subject: *de* + infinitive)
+
+---
+
 ## Next Up
 
 **Lesson 55: Reading — From Graded Readers to Your First Real French Texts.** A structured reading ladder: what to read at each level, how to read for vocabulary and structure, and how to move from intensive to extensive reading.

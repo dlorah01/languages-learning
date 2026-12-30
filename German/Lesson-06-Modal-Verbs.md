@@ -84,3 +84,13 @@ Use **möchte** (not wollen) at least once today in a real request — ordering,
 2. Build a sentence: ich / können / gut / kochen
 3. Fix if needed: "Ich will einen Kaffee" in a café, ordering politely — what should you say instead?
 4. Combine with weil: "Ich muss früh aufstehen." + "Ich habe einen Flug." (use müssen and weil together)
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. "You don't have to pay" = Du musst nicht bezahlen. "You're not allowed to pay" = Du darfst nicht bezahlen.
+2. Ich kann gut kochen.
+3. Ich möchte einen Kaffee, bitte. (*Ich will* is grammatical, but sounds blunt.)
+4. Ich muss früh aufstehen, weil ich einen Flug habe.

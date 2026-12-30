@@ -103,5 +103,15 @@ Notice one adjective+noun phrase today (a product label, a sign, a menu item) an
 
 1. Which declension type applies with no article at all: weak, strong, or mixed?
 2. Fill in: "Ich mag ___ (frisch) Brot." (no article — strong, neuter accusative)
-3. Fill in: "Das ist ___ (alt) Auto." (no article... wait, "das" is a definite article — so weak: "das alte Auto")
+3. Fill in: "Das ist ein ___ (alt) Auto." (indefinite article — mixed, neuter nominative)
 4. Why does "ein gutes Kind" use a strong ending, but "einen guten Mann" uses a weak one?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Strong.
+2. Ich mag **frisches** Brot.
+3. Das ist ein **altes** Auto.
+4. *Ein* does not show the gender, so the adjective has to: gut**es**, like *das*. *Einen* already shows masculine accusative, so the adjective takes the weak ending -en.

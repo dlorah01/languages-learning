@@ -85,3 +85,13 @@ If you ever interact with an Austrian or Swiss person (colleague, at a hostel wh
 2. What's the Austrian word for "cream"?
 3. True or false: Swiss dialect (Schwyzerdütsch) is generally understood by German speakers from Germany without prior exposure.
 4. Which region's Perfekt usage sometimes uses "sein" where standard northern German uses "haben"?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. der Erdapfel (plural: die Erdäpfel)
+2. das Obers (also *Schlagobers* for whipping cream)
+3. False. Most speakers from Germany need exposure before they can follow it.
+4. Austria and southern Germany (Switzerland too): *ich bin gesessen* instead of *ich habe gesessen*.

@@ -120,6 +120,15 @@ From Lesson 28: report one sentence someone told you, applying the correct tense
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. The stem of the futur simple + the endings of the imparfait: *je parlerais*.
+2. *Si* + imparfait, conditional: *Si j'avais le temps, je voyagerais*.
+3. Spanish uses the subjunctive after *si* (*si tuviera*). French uses the indicative, the imparfait (*si j'avais*), never the subjunctive or the conditional.
+
+---
+
 ## Next Up
 
 **Lesson 30: Phase 2 Interleaved Review — Subjunctive, Relative Clauses, Reported Speech, Conditional.**

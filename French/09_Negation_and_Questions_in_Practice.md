@@ -113,6 +113,15 @@ From Lesson 8: say "le/la" for 3 objects around you, checking gender instinct.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. In Spanish, *no* already negates, and *nada* is added after the verb. In French, *ne* and *rien* are two halves of one negation, so *pas* is not added: *Je ne vois rien*.
+2. *Est-ce que*, because it is correct in almost any situation, formal or informal.
+3. Model: Pourquoi est-ce que tu ne manges pas ?
+
+---
+
 ## Next Up
 
 **Lesson 10: The First 100 High-Frequency Words as Word Families.**

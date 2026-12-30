@@ -94,3 +94,13 @@ Use one dative emotional construction today — "Mir ist kalt," "Mir ist schlech
 2. Give one word more specific than "glücklich" for a stronger positive emotion.
 3. What does "Toll!" often mean when said sarcastically after something goes wrong?
 4. Fill in: "Ich bin sehr ___ auf das Konzert nächste Woche." (curious/excited about — collocation with auf)
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. *Mir ist kalt* = I feel cold. *Ich bin kalt* describes a trait: I am a cold person.
+2. **überglücklich** (overjoyed) or **begeistert** (thrilled)
+3. The opposite: "Oh, great...", said with a flat tone.
+4. Ich bin sehr **gespannt** auf das Konzert nächste Woche.

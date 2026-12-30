@@ -108,6 +108,15 @@ From Lesson 34: use one Tier 1 idiom in an original sentence.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *Partir* = to depart, with no object. *Quitter* = to leave a place or a person. *Laisser* = to leave something behind. The choice depends on what is being left.
+2. Affirmative: indicative (*je crois qu'il vient*). Negative: subjunctive (*je ne crois pas qu'il vienne*).
+3. To realize: *Je me suis rendu compte de mon erreur*.
+
+---
+
 ## Next Up
 
 **Lesson 37: Semantic Field Expansion — Health, Body, and Illness.**

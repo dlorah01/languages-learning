@@ -178,6 +178,17 @@ From **Lesson 2**: recall one example of a word where French diverged from Spani
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Before: *Je le vois*. Spanish does the same (*lo veo*); English puts them after (*I see it*).
+2. *Ne* and *pas*. They go around the conjugated verb and its pronouns: *Je ne le mange pas*.
+3. *Une maison blanche*. Color adjectives go after the noun; only a short list of common adjectives (beauty, age, goodness, size) goes before.
+4. Intonation (*Tu viens ?*, informal), *est-ce que* (*Est-ce que tu viens ?*, neutral), inversion (*Viens-tu ?*, formal).
+5. Moons: negation and object pronouns. Outer planets: the heavy elements, such as full nouns and prepositional phrases.
+
+---
+
 ## Next Up
 
 **Lesson 4: Nasal Vowels — Deep Practice.** We introduced nasal vowels conceptually in Lesson 1; this lesson goes deep on production, spelling patterns, and a full drill system, since this is the highest-leverage pronunciation investment you can make early on.

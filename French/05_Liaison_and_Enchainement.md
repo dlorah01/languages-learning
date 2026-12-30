@@ -165,6 +165,17 @@ You now have the full **foundational skeleton** the rest of the program hangs on
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. In liaison a normally silent consonant is pronounced because a vowel follows (*les amis*). In enchaînement a consonant that is always pronounced just moves to the next syllable (*elle arrive*).
+2. *s* → [z]: *les amis*. *d* → [t]: *grand homme*.
+3. Obligatory: determiner + noun (*les amis*) or pronoun + verb (*nous avons*). Forbidden: after *et*, or before an *h aspiré* (*les héros*).
+4. Because *et* never links to the next word. Its *t* is always silent.
+5. The more optional liaisons, the more formal or careful the speech. Casual speech drops most of them.
+
+---
+
 ## Next Up
 
 **Lesson 6: The Present Tense System — Regular Verbs and the Logic Behind French Conjugation.** This opens Phase 1 and gives you the conceptual key to French verb conjugation as a system, not a list of endings to memorize.

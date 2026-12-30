@@ -87,3 +87,13 @@ This week, add one deliberate Tier 3 stretch session (even 5 minutes) to your ex
 **Phase 7 (Skills Integration) is now complete**, and with it, the full 46-lesson curriculum as currently mapped: Foundations, the Sentence Machine, the Case System, Verbs in Depth, Nouns/Adjectives/Gender, the Native Layer, Vocabulary as Systems, and Skills Integration. Every phase from the original roadmap has been built out in full depth, with real-life missions, speaking exercises, and thinking-in-German habits woven throughout.
 
 This doesn't mean the learning journey is "finished" — German-as-second-native-language is a long-term, ongoing process, not a course with a graduation date. What exists now is a complete foundational architecture: every grammatical structure, every layer of native-sounding vocabulary and register, and a full practical system (Lesson 44) for continuing to internalize German as your default thinking language going forward. Future sessions can revisit and deepen any of these 46 lessons, add spaced-repetition review cycles, or extend into new specialized vocabulary domains as your life and interests evolve — the architecture is built to be lived in, not just completed.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Material slightly above your current level: understandable, but with something new.
+2. The topic is already familiar, so more of your attention is free for the language itself.
+3. Tier 3: serious news journalism, such as Deutschlandfunk, where statements are reported all the time. Literature and audiobooks also use it.
+4. Daily: your usual podcast, probably Tier 2. Once a week: a Tier 1 session with the three-pass method. Once a week: 5-10 minutes of Tier 3.

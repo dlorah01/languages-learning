@@ -92,3 +92,13 @@ Pick three new nouns you encounter today (a sign, a product label, a menu) and c
 2. What gender do most -ung, -heit, -keit, -schaft nouns take?
 3. Compound noun rule: which piece determines the gender — first or last?
 4. "der Käse" + "der Kuchen" → what's the gender of "der Käsekuchen" (cheesecake), and why?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Neuter: *das Mädchen, das Brötchen*.
+2. Feminine.
+3. The last one.
+4. Masculine, because the last piece is *der Kuchen*. (Here both pieces happen to be masculine, but only the last one counts.)

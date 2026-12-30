@@ -99,3 +99,14 @@ Use **seit** today to describe how long you've been doing something in Germany â
 3. Nach Hause or zu Hause? "Ich bin schon ___."
 4. Nach Hause or zu Hause? "Ich gehe jetzt ___."
 5. Combine: "Ich arbeite." + "seit" + "drei Jahre" + "hier" â†’ one sentence
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich gehe durch **die** Stadt.
+2. Nothing: Ich komme aus Kolumbien. With an article it would be dative, as *aus* always requires.
+3. Ich bin schon **zu Hause**. (location)
+4. Ich gehe jetzt **nach Hause**. (movement)
+5. Ich arbeite seit drei Jahren hier. (*Seit* + dative, with the present tense.)

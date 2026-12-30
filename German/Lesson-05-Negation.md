@@ -89,3 +89,14 @@ Choose nicht or kein, and place it correctly:
 3. Das ist ___ meine Tasche, sondern ihre.
 4. Ich habe das Auto ___ gekauft.
 5. Wir haben ___ viel Zeit.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich habe **keine** Geschwister.
+2. Ich mag das Wetter heute **nicht**.
+3. Das ist **nicht** meine Tasche, sondern ihre.
+4. Ich habe das Auto **nicht** gekauft.
+5. Wir haben **nicht** viel Zeit.

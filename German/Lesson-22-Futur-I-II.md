@@ -97,3 +97,13 @@ Use present tense + a time word to describe a real upcoming plan today ("Ich fah
 2. What does "Er wird wohl zu Hause sein" actually mean — future time, or something else?
 3. Build a genuine prediction with Futur I: es / regnen / morgen / wahrscheinlich
 4. When would you reach for Futur II instead of Futur I?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. *Ich arbeite morgen.* For a plan, present tense + time word is the default.
+2. Something else: a guess about the present. "He's probably at home."
+3. Es wird morgen wahrscheinlich regnen.
+4. For something that will be finished by a future point (*Bis Freitag werde ich das gemacht haben*), or for a guess about something already completed (*Er wird wohl schon angekommen sein*).

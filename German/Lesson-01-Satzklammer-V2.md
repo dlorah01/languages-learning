@@ -73,3 +73,12 @@ Fix the word order:
 1. Heute ich habe keine Zeit. → ?
 2. Morgen wir gehen ins Kino. → ?
 3. Café ich trinke jeden Morgen. → ?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Heute habe ich keine Zeit.
+2. Morgen gehen wir ins Kino.
+3. Café trinke ich jeden Morgen. (Normal German spelling: *Kaffee*. *Café* is the place.)

@@ -101,6 +101,15 @@ From Lesson 32: give one formal email opening and closing phrase.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. French schools teach explicit essay structure (thesis, antithesis, synthesis), so readers expect each step of the argument to be marked.
+2. Both mean "however". *Cependant* is more formal and written. *Pourtant* is more common in speech and stresses that something contradicts what you would expect: *Il a étudié, pourtant il a échoué*.
+3. *Il se peut que...* or *Il n'est pas certain que...*
+
+---
+
 ## Next Up
 
 **Lesson 34: Idioms and Fixed Expressions — Frequency Tier 1 (The Essentials).**

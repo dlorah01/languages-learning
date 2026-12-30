@@ -79,3 +79,13 @@ Next time reading something in German — a sign, a menu, a headline — activel
 2. Name one German/English cognate pair not mentioned above.
 3. Why do German and Spanish share academic vocabulary despite different language branches?
 4. What historical event pushed English's grammar to simplify relative to German's?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. English. Both are West Germanic languages; Spanish comes from Latin, a different branch of Indo-European.
+2. Any true cognate works, for example *Milch/milk*, *Brot/bread*, *Nacht/night* or *Fisch/fish*.
+3. Both took it from Latin and Greek: Spanish descends from Latin, and German borrowed those words for science, law and religion.
+4. Contact with Old Norse (Viking settlement) and then with French after the Norman Conquest of 1066.

@@ -124,6 +124,15 @@ From Lesson 5: say "les_amis" and "un garçon et une fille" aloud, checking liai
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Because the endings -e, -es and -ent are silent; only the stem is heard: [paʁl].
+2. -iss-: *nous finissons, vous finissez, ils finissent*.
+3. Because most forms sound the same, so the pronoun is what tells you who is acting. Spanish endings already show it.
+
+---
+
 ## Next Up
 
 **Lesson 7: Être, Avoir, Faire, Aller — The Four Pillar Verbs.**

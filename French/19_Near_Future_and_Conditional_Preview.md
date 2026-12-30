@@ -108,6 +108,15 @@ From Lesson 17: give one collocation with "prendre" and one with "mettre."
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Around *aller*, not around the infinitive: *Je ne vais pas partir*.
+2. *Aller* + infinitive is the everyday choice, for plans and the near future. The futur simple is more formal, or for something more distant or uncertain.
+3. Because the conditional softens the request ("I would like"). *Je veux* can sound like a demand.
+
+---
+
 ## Next Up
 
 **Lesson 20: Numbers, Time, and Dates — The Practical Toolkit.**

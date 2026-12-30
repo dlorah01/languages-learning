@@ -80,3 +80,13 @@ Right now, do one full anchor point out loud (not silently) — whichever fits t
 2. What's the "reach, don't retreat" rule, and why does it matter?
 3. Which parts of your actual day were these anchors deliberately designed to target, and why?
 4. Name one lesson/technique feeding into each of the three anchor points.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Because all day is unrealistic and exhausting. Three fixed moments are repeatable, and they expand on their own over time.
+2. When a word is missing, simplify or build a compound, but don't switch the whole thought to Spanish or English. It keeps German running as the language of the thought.
+3. The moments that were not in German yet: planning or the commute, the present moment at midday, and the evening reflection. The gap is production and inner speech, not input.
+4. Morning: questions, modal verbs and future plans (Lessons 4, 6, 22). Midday: describing place and mood (14, 17, 40). Evening: past tenses (19, 20, 21).

@@ -95,3 +95,14 @@ Physically point to or move an object today while narrating it out loud with a t
 3. Contract correctly: "in dem" → ? / "in das" → ?
 4. Fix if needed: "Ich denke an dir oft." (check the case)
 5. Build a sentence: Buch / liegen / zwischen / die Zeitschriften (location, dative)
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. *Wo?* → dative: Die Kinder spielen **im** Garten.
+2. *Wohin?* → accusative: Die Kinder laufen **in den** Garten.
+3. in dem → **im**; in das → **ins**
+4. Ich denke oft an **dich**. (*Denken an* takes the accusative, and *oft* sounds more natural before the object.)
+5. Das Buch liegt zwischen den Zeitschriften.

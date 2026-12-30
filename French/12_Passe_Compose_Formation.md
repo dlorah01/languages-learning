@@ -133,6 +133,15 @@ From Lesson 11: say "mon livre" and "ma maison" aloud, then explain why one uses
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *Avoir* is the default. *Être* goes with a group of verbs of movement or change of state (*aller, venir, naître...*) and with all reflexive verbs.
+2. With *être* it agrees with the subject: *elle est allée*. With *avoir* it does not agree with the subject: *elle a mangé*.
+3. *Fait* and *vu*.
+
+---
+
 ## Next Up
 
 **Lesson 13: Passé Composé vs. Imparfait — The Aspect Distinction (Part 2).**

@@ -95,3 +95,14 @@ Notice one passive construction today in real life — a sign, an instruction, a
 3. Von or durch: "Der Kuchen wurde ___ meine Mutter gebacken." *(active agent)*
 4. Von or durch: "Der Baum wurde ___ den Wind umgeworfen." *(impersonal cause)*
 5. Rewrite using "man": "Hier wird Englisch gesprochen." → ?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Zustandspassiv: a state. The soup is already cooked.
+2. Vorgangspassiv: a process. The soup is being cooked.
+3. Der Kuchen wurde **von meiner Mutter** gebacken. (*Von* takes the dative, so *meine* becomes *meiner*.)
+4. Der Baum wurde **durch** den Wind umgeworfen.
+5. Hier spricht man Englisch.

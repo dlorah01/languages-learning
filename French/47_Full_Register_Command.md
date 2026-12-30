@@ -101,6 +101,15 @@ From **Lesson 16**: recall the safest default register with a stranger.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Because there are many intermediate points, and grammar, vocabulary and pronunciation can each move a little. The same idea can be literary, formal, neutral, casual or slang.
+2. *Automobile* (formal), *voiture* (neutral), *bagnole* (casual).
+3. Casual, close to slang. It would be out of place in a professional email, a formal text or an interview.
+
+---
+
 ## Next Up
 
 **Lesson 48: Idioms Tier 2 — Intermediate Frequency and Domain-Specific Expressions.**

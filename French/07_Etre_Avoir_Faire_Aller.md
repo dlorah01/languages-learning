@@ -143,6 +143,15 @@ From Lesson 6: conjugate "parler" once more from memory.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Because *être* covers both: characteristics (*je suis grand*) and states (*je suis fatigué*). Context makes the difference.
+2. Any three: *avoir faim* (tener hambre), *avoir soif* (tener sed), *avoir peur* (tener miedo), *avoir raison* (tener razón), *avoir vingt ans* (tener veinte años).
+3. *Aller* in the present + infinitive: *Je vais manger*.
+
+---
+
 ## Next Up
 
 **Lesson 8: Articles, Gender, and the Noun System.**

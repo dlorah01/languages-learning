@@ -109,6 +109,15 @@ From Lesson 7: conjugate avoir once more, then say "j'ai faim" and "j'ai vingt-c
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Both become *l'* (*l'ami, l'université*). French avoids two vowels in a row, the same logic behind liaison.
+2. *La mer* (feminine) and *el mar* (normally masculine). Others: *le lait / la leche*, *la voiture / el carro*.
+3. Because the plural *-s* is silent: *livre* and *livres* sound the same, and only *le / les* shows the number.
+
+---
+
 ## Next Up
 
 **Lesson 9: Negation and Questions in Practice — Building Real Sentences.**

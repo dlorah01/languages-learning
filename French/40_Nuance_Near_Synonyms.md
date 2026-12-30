@@ -105,6 +105,15 @@ From Lesson 39: distinguish apporter and emporter with one example each.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *Petit* is small in size. *Faible* is weak or low in degree: *une faible chance*.
+2. For something cute, such as a baby, an animal or a small object. *Beau* expresses stronger admiration and also fits landscapes or works of art.
+3. Ver / mirar / observar.
+
+---
+
 ## Next Up
 
 **Lesson 41: Discourse Markers and Fillers — Sounding Natural in Spontaneous Speech.**

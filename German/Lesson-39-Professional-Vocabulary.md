@@ -87,3 +87,13 @@ If you write any work email today (even in English), mentally draft the German f
 2. Is "das Protokoll" the same as English "protocol"? What does it actually mean in a meeting context?
 3. Fill in the academic connector: "___ ist die Situation kompliziert, ___ müssen wir eine Entscheidung treffen." (on one hand... on the other hand)
 4. Why can you often guess the gender of Latin-origin words like "die Organisation" or "die Funktion" without memorizing them individually?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Mit freundlichen Grüßen
+2. Not in a meeting: there it means the minutes. (In other contexts *Protokoll* can also mean a technical or diplomatic protocol.)
+3. **Einerseits** ist die Situation kompliziert, **andererseits** müssen wir eine Entscheidung treffen.
+4. Because the ending tells you: nouns in -ion are feminine, like Spanish *-ción*.

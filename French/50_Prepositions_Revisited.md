@@ -146,6 +146,17 @@ For abstract uses (*pour* vs. *par*), ask: **purpose or path?** Once these quest
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. J'habite ici depuis trois ans. / J'ai habité là pendant trois ans.
+2. *Dans deux heures*: two hours from now. *En deux heures*: the time the task takes.
+3. *En voiture* (you sit inside it) and *à vélo* (you ride on it).
+4. Un cadeau **pour** toi / écrit **par** Marie.
+5. Malgré: *malgré la pluie*.
+
+---
+
 ## Next Up
 
 **Lesson 51: Writing in French — Emails, Messages, and Short Texts.** We begin systematic written production: structure, register, and self-correction techniques for professional and personal writing.

@@ -117,6 +117,15 @@ From Lesson 20: say today's date and the current time aloud in French.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *Content* is pleased or glad, usually about something specific. *Heureux* is happier and deeper, a more general state.
+2. It looks like "deceived", but it means "disappointed". For "deceived", say *trompé*.
+3. *La chambre* is a bedroom. *La pièce* is any room in a home.
+
+---
+
 ## Next Up
 
 **Lesson 22: The Imperative Mood — Giving Commands and Instructions.**

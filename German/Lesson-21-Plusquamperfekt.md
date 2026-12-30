@@ -84,3 +84,13 @@ Use "nachdem" + Plusquamperfekt once today, even in a simple sentence — "Nachd
 2. Fix the word order: "Nachdem ich hatte gefrühstückt, ging ich zur Arbeit."
 3. Which tense marks the earlier of two past events: Präteritum or Plusquamperfekt?
 4. Build a sentence: ich / schon / einschlafen (sein) / als / du / anrufen (Präteritum)
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich hatte das Buch gelesen.
+2. Nachdem ich gefrühstückt hatte, ging ich zur Arbeit.
+3. Plusquamperfekt.
+4. Ich war schon eingeschlafen, als du anriefst. (In conversation also: ..., als du angerufen hast.)

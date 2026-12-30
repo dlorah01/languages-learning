@@ -100,3 +100,13 @@ Ask a real W-question out loud to someone today — e.g. "Wo ist der Ausgang?" o
 2. Fill the W-word: "___ ist das? — Das ist meine Kollegin."
 3. Fix the embedded question: "Ich weiß nicht, was machst du heute." → ?
 4. Ask "where are you going" using **wohin**, not wo.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Kommst du morgen?
+2. **Wer** ist das? — Das ist meine Kollegin.
+3. Ich weiß nicht, was du heute machst.
+4. Wohin gehst du? (Also: Wo gehst du hin?)

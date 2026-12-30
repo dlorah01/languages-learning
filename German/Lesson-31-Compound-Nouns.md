@@ -94,3 +94,13 @@ Spot one compound noun today (a sign, a product, a menu) and decompose it out lo
 ---
 
 **Phase 4 (Nouns, Adjectives, Gender) is now complete** — grammatical gender patterns, plural formation, adjective endings unified under one principle, and compound noun decomposition/construction. This phase turned a lot of "arbitrary memorization" reputation into genuine pattern recognition.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. The last one: a *Kühlschrank* is a kind of *Schrank*.
+2. The first one: **KÜHL**schrank.
+3. A linking sound between the pieces, such as the -s- in *Arbeitszimmer*. It has no meaning of its own.
+4. **der Regenschirmständer** (Regenschirm + Ständer). In practice it is often shortened to *Schirmständer*.

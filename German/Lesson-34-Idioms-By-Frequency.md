@@ -86,3 +86,13 @@ Use one Tier 1 phrase you don't already say often — "Wie bitte?" instead of yo
 2. Translate: "That's not my problem" using the colorful Tier 3 idiom from this lesson.
 3. Give a more polished professional alternative to "weil" for introducing a reason.
 4. What does "die Daumen drücken" literally mean, and what does it actually express?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Tier 1, the everyday phrases, followed by Tier 2 for professional situations.
+2. Das ist nicht mein Bier.
+3. **Es liegt daran, dass...**
+4. Literally "to press the thumbs". It means to keep your fingers crossed for someone: *Ich drücke dir die Daumen!*

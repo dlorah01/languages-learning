@@ -98,3 +98,13 @@ Use "Es kommt darauf an" out loud today when answering a question that genuinely
 2. Fix if needed: "Ich habe eine Entscheidung gemacht."
 3. Which intensifier is more casual: "sehr" or "echt"?
 4. Translate using a fixed phrase: "It depends."
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. eine Frage **stellen**
+2. Ich habe eine Entscheidung **getroffen**.
+3. **echt**
+4. Es kommt darauf an. (Casual: Kommt drauf an.)

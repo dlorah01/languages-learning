@@ -92,3 +92,13 @@ Listen for one ö or ü word in today's podcast and pause to repeat it immediate
 ---
 
 **Phase 0 (Foundations) complete.** Covered: history of German & the Germanic family, how German organizes ideas, and the sound system — alongside the Satzklammer already covered in Lesson 1.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. *Ofen* is long and *offen* is short. A single consonant followed by a vowel usually signals a long vowel; a double consonant signals a short one.
+2. Round your lips as for Spanish *u* and, without moving them, try to say *i*.
+3. *München* has the soft ich-sound [ç], after ü or a consonant. *Auch* has the hard ach-sound [x], after a, o or u.
+4. **AUF**stehen and ver**STEH**en. Separable prefixes are stressed; inseparable ones are not, so the stress stays on the root.

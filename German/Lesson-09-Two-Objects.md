@@ -96,3 +96,13 @@ Say a two-object sentence out loud today — handing something to someone, expla
 ---
 
 **Phase 1 (The Sentence Machine) complete.** Covered: V2, subordinate clauses, coordinating conjunctions, questions, negation, modals, separable verbs, reflexives, two-object order — the full syntactic backbone of German. Everything ahead builds on top of this skeleton.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich gebe meinem Bruder das Auto. (Two nouns: dative before accusative.)
+2. Ich zeige es ihr. (Two pronouns: accusative before dative.)
+3. Ich gebe es ihr.
+4. Ich kann dir das nicht erklären, weil ich keine Zeit habe.

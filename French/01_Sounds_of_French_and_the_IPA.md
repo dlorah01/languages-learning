@@ -175,6 +175,17 @@ Nothing to review yet — this is Lesson 1. Starting from Lesson 2, this section
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. an, am, en, em → [ɑ̃] (*dans, temps*); in, ain, ein → [ɛ̃] (*vin, pain*); on, om → [ɔ̃] (*bon, nom*); un, um → [œ̃] (*un, parfum*).
+2. The lips are rounded in both. For [u] the tongue is at the back; for [y] it is at the front, as for [i].
+3. False. The Spanish *r* is made with the tip of the tongue; the French [ʁ] is made at the back of the throat.
+4. French spelling was largely fixed centuries ago while the pronunciation kept changing. Spanish spelling stayed much closer to speech.
+5. [boku]
+
+---
+
 ## Next Up
 
 **Lesson 2: A Brief History of French — Latin, Spanish's Cousin, English's Secret Donor.** This gives you the historical "why" behind everything you just learned (why French spelling is so out of sync with pronunciation, why French and Spanish share so much vocabulary, and why English secretly has more French in it than you'd expect).

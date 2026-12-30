@@ -98,3 +98,12 @@ Fix these:
 3. Wenn ich war zwölf Jahre alt, ich zog nach Bogotá um. → ?
 
 (Hint on #3: tests both wenn vs als, and verb placement after a fronted subordinate clause.)
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich gehe nicht raus, weil es heute regnet.
+2. Ich weiß nicht, ob er zu Hause ist.
+3. Als ich zwölf Jahre alt war, zog ich nach Bogotá um. (*Als*, because it happened once in the past; the verb goes to the end of the clause, and the main clause then starts with its verb.)

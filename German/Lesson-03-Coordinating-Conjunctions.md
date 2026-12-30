@@ -93,3 +93,13 @@ In a real conversation today, use **denn** instead of your default `weil` at lea
 2. Fix the word order if needed: "Ich bin zu Hause, denn ich habe Fieber."
 3. Combine using `weil`: "Ich bin glücklich." + "Ich habe eine neue Arbeit."
 4. Combine the same two sentences using `denn` instead — what changes in word order?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. **sondern**: Ich esse kein Fleisch, sondern Gemüse.
+2. It is already correct. *Denn* does not count as a position, so the main clause keeps its normal order.
+3. Ich bin glücklich, weil ich eine neue Arbeit habe.
+4. Ich bin glücklich, denn ich habe eine neue Arbeit. With *denn* the verb stays in position 2; with *weil* it goes to the end.

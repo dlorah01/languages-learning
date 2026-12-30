@@ -105,3 +105,13 @@ Use **abholen** or **anrufen** today in a real sentence, out loud — e.g., "Ich
 2. Rewrite as a weil-clause: "Ich stehe früh auf." → "..., weil..."
 3. Add a modal: "Ich rufe dich an." + müssen → ?
 4. Is "verkaufen" (to sell) separable or inseparable? How do you know just from the sound of it?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich kaufe heute Nachmittag ein.
+2. ..., weil ich früh aufstehe. (The prefix and the verb join again at the end.)
+3. Ich muss dich anrufen.
+4. Inseparable. The stress falls on the root (ver**KAU**fen), not on the prefix: Ich verkaufe das Auto.

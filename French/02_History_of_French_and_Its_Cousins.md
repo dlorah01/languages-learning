@@ -144,6 +144,16 @@ From **Lesson 1**, revisit: the nasal vowels [ɑ̃] [ɛ̃] [ɔ̃] [œ̃] and the
 
 ---
 
+## Answer Key
+
+1. (c) Both: Spanish *hospital* and English *hospital*. The *ô* marks the *s* that French lost.
+2. Neither is obvious. The word comes from *formaticum*, "(cheese) made in a mould". Spanish *queso* and English *cheese* come from another Latin word, *caseus*. The Spanish relative is *forma*; compare Italian *formaggio*.
+3. (b) English: *chief* and *chef* are both borrowed from French. The Spanish relative is *jefe*, also from French, and the Latin root is *caput*, "head".
+4. (a) Spanish *tiempo*: both come from Latin *tempus*. English only has it in words like *temporary* or *tempo*.
+5. (a) Spanish *escuchar*: both come from Latin *auscultare*. The *é-* corresponds to Spanish *es-*, as in *école / escuela*.
+
+---
+
 ## Next Up
 
 **Lesson 3: How French Builds a Sentence — the Mental Model.** We'll look at French word order, why French sentences "feel" different from Spanish/English ones even when the grammar is similar, and set up the syntactic skeleton that every future grammar lesson will hang on.

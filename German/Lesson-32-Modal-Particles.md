@@ -96,3 +96,13 @@ Use one modal particle out loud today in a real conversation — "mal" is the ea
 2. Which particle expresses probability, connecting to Lesson 22's Futur I usage?
 3. Which two particles are near-synonyms meaning "that's just how it is"?
 4. Add a particle to soften this: "Warte hier." → ?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Gentle contradiction or insistence: *Das stimmt doch nicht!*
+2. **wohl**: *Er ist wohl schon zu Hause.*
+3. **eben** and **halt**.
+4. Warte mal hier. (*Warte doch hier* also works, and sounds more like an invitation.)

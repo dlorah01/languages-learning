@@ -158,6 +158,15 @@ From Lesson 9: negate one sentence using "ne...jamais" aloud.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *Saber / conocer*: *savoir* for facts and skills, *connaître* for people and places.
+2. The discourse connectors. They are very frequent and join isolated sentences into real conversation.
+3. *Toujours* means "always", not "every day" (*tous les jours*). Another: *les parents* can also mean "relatives".
+
+---
+
 ## Next Up
 
 **Lesson 11: Possessive and Demonstrative Determiners.**

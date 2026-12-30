@@ -102,6 +102,15 @@ From Lesson 14: say one sentence using "chez" correctly.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. *Que*: *plus grand que, aussi grand que*.
+2. *Meilleur* is the adjective (better than *bon*) and goes with nouns. *Mieux* is the adverb (better than *bien*) and goes with verbs: *un meilleur vin, elle chante mieux*.
+3. *De*: *le plus grand de la classe*.
+
+---
+
 ## Next Up
 
 **Lesson 16: Formal vs. Informal Register — Tu vs. Vous and the Social Logic Behind It.**

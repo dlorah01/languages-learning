@@ -122,6 +122,15 @@ From Lesson 19: say one sentence using "je voudrais" for a polite request.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Four-twenty-ten: 4 × 20 + 10 = 90.
+2. It is usually attributed to Celtic (Gaulish) influence: counting in twenties.
+3. The first of the month: *le premier mai*. All the others use cardinal numbers: *le deux mai*.
+
+---
+
 ## Next Up
 
 **Lesson 21: The First 200 Words — Expanding the Semantic Web (Emotions, Work, House).**

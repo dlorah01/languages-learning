@@ -199,6 +199,17 @@ Pick material **in your own field**: French-language documentation and technical
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Define, explain how it works, give an example or analogy, state limits and consequences.
+2. Mettre en œuvre (or mettre en place), reposer sur, consister à, permettre de.
+3. *Actuellement* means "currently". "Actually" is *en fait*.
+4. French cannot stack nouns as English does. The main noun comes first and the rest is joined with prepositions.
+5. To support or handle: *Le système prend en charge ce format*.
+
+---
+
 ## Next Up
 
 **Lesson 54: Emotional and Interpersonal Vocabulary — Nuance, Intensity, and Subtext.** How educated speakers express feelings, soften or intensify statements, and read subtext in everyday conversation.

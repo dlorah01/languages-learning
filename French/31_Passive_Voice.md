@@ -101,6 +101,15 @@ From Lesson 29: complete one "si j'avais..." hypothetical aloud.
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. Because the auxiliary is always *être*, so the participle behaves like an adjective of the subject: *la lettre est écrite*. With *avoir* it does not agree with the subject.
+2. *On* + active verb: *On parle français ici*. It avoids naming who does the action and sounds lighter.
+3. In formal or written French, such as news, official documents and academic texts, or when the focus is on the result: *Le musée a été construit en 1900*.
+
+---
+
 ## Next Up
 
 **Lesson 32: Business & Professional French — Vocabulary and Register for Work Contexts.**

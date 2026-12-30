@@ -156,6 +156,17 @@ From **Lesson 3**: recall the "verb as planet" model — where do object pronoun
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. In *dans* the vowel itself is nasal and the tongue touches nothing. In *san* there is an oral vowel followed by a full [n], with the tip of the tongue touching behind the teeth.
+2. [œ̃] and [ɛ̃]: *brun* sounds almost like *brin*.
+3. [ɑ̃] *dans*, [ɛ̃] *vin*, [ɔ̃] *bon*, [œ̃] *un*.
+4. Because in oral vowels the soft palate is raised and no air goes through the nose, so there is nothing to block.
+5. un [œ̃], bon [ɔ̃], vin [ɛ̃], blanc [ɑ̃].
+
+---
+
 ## Next Up
 
 **Lesson 5: Liaison & Enchaînement — Why French "Runs Together."** This closes out Phase 0's pronunciation foundation by explaining why French sentences sound like one continuous stream of sound rather than separate words — directly relevant to your listening comprehension going forward.

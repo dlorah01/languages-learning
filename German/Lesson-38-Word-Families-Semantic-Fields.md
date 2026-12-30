@@ -90,3 +90,13 @@ Next time you deal with any German bureaucracy (even just reading a letter or fo
 2. Give one word-family member of "sprechen" and its meaning.
 3. What's "die Frist," and in what context would you use it?
 4. Build a sentence: ich / müssen / einen Antrag / stellen (with um...zu for a purpose of your choosing)
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. To be responsible for something or in charge of it. Useful in offices: *Wer ist dafür zuständig?*
+2. For example: *versprechen* (to promise), *besprechen* (to discuss), *die Sprache* (language), *der Spruch* (saying), *die Sprechstunde* (office hours).
+3. The deadline, for example for an application, a registration or a task at work.
+4. Model: Ich muss einen Antrag stellen, um eine Bescheinigung zu bekommen.

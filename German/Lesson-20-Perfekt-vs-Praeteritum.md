@@ -91,3 +91,13 @@ Tell someone about your day today/yesterday using this mixed Perfekt/Präteritum
 2. Sein or haben: "Ich ___ einen Film gesehen."
 3. Perfekt or Präteritum (spoken default): "Ich ___ (müssen) gestern arbeiten." — which, and why?
 4. Fix if needed: "Ich habe nach Hause gegangen." → ?
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Ich **bin** ins Kino gegangen. (movement)
+2. Ich **habe** einen Film gesehen. (it has a direct object)
+3. Präteritum: Ich **musste** gestern arbeiten. Modals, *sein* and *haben* normally use it even in conversation.
+4. Ich **bin** nach Hause gegangen.

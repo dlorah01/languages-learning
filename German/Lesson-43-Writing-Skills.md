@@ -105,3 +105,13 @@ Write one real German sentence today in whichever register fits — a text to a 
 2. What's commonly dropped in casual German texting that wouldn't be dropped in formal writing?
 3. Give one formal transition phrase meaning "furthermore."
 4. Rewrite formally: "Ich denke, das ist gut." → using "Meiner Meinung nach..."
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. **da**: ..., da ich müde bin. The verb still goes to the end.
+2. The subject pronoun, above all *ich*: *Bin gleich da!* Endings are shortened too: *hab, grad*.
+3. **Darüber hinaus** (or *Außerdem*, a little less formal).
+4. Meiner Meinung nach ist das gut. More formal: Meiner Meinung nach ist dies positiv zu bewerten. (The verb comes right after *nach*, in position 2.)

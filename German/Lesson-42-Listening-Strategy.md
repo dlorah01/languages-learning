@@ -79,3 +79,13 @@ Apply the three-pass listening method from section 6 to five minutes of your reg
 2. What generally happens to unstressed "e" in casual speech (e.g., in "habe")?
 3. Why does chunking (recognizing fixed phrases as units) help listening comprehension?
 4. Name one connected-speech reduction pattern from this lesson.
+
+---
+
+## Answer Key
+
+**Mini Quiz**
+1. Using context, grammar and expectations to predict what comes next. Fast speech drops and merges sounds, so some of them are simply not there to catch.
+2. It disappears: *habe → hab'*.
+3. Because you recognize a whole phrase such as *es kommt darauf an* at once, so there is less to decode in real time.
+4. For example: *nicht → nich'*, *ist → is'*, *habe → hab'*, *haben wir → ham wa*, or the *n* of *ein Apfel* joining the next word.

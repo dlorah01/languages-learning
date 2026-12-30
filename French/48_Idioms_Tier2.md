@@ -134,6 +134,17 @@ Two rules of thumb keep idiom use natural:
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. To stand someone up. In Spanish: *dejar plantado* or *dar plantón*.
+2. Mettre la main à la pâte.
+3. It is an English idiom translated word for word. French says *Il pleut des cordes*.
+4. Revenons à nos moutons.
+5. Neutral to casual. Avoid them in formal emails and academic essays.
+
+---
+
 ## Next Up
 
 **Lesson 49: Collocations — Why Native Speech Sounds Natural.** Collocations are the hidden skeleton of fluency, and the fastest route from "correct" to "native-sounding."

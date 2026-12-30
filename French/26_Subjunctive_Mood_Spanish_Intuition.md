@@ -124,6 +124,15 @@ From **Lesson 13**: recall the imparfait ending pattern — how does it relate t
 
 ---
 
+## Answer Key
+
+**Mini Quiz**
+1. The indicative states something as a fact. The subjunctive presents it as wished, doubted, felt or required.
+2. In most verbs the *je/tu/il/ils* forms sound like the present indicative. *Nous* and *vous* take *-ions* and *-iez*, so the difference can be heard.
+3. *Être*: soi-/soy- (*que je sois, que nous soyons*). *Avoir*: ai-/ay- (*que j'aie, que nous ayons*).
+
+---
+
 ## Next Up
 
 **Lesson 27: Relative Clauses — Qui, Que, Dont, Où.**
